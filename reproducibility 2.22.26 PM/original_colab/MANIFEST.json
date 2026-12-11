@@ -1,0 +1,104 @@
+{
+  "figure4_chemical_quality.py.txt": {
+    "cell_index_zero_based": 22,
+    "cell_source_sha256": "d286fce654b2a7e59fb8604ba408c74349068366cc65158a03581ec90e9858dd",
+    "notebook": "My Drive/Colab Notebooks/Untitled76.ipynb",
+    "notebook_sha256": "59db90eb81d0da6be51da354d8a00b5c831ef8d3610265b19f19f453eacca603"
+  },
+  "figure5_simplified_correction.py.txt": {
+    "cell_index_zero_based": 20,
+    "cell_source_sha256": "5957fdde84c652fdb5928b3039c98a868e877ff5d8020ad442befc47b4e05809",
+    "notebook": "My Drive/Colab Notebooks/Untitled76.ipynb",
+    "notebook_sha256": "59db90eb81d0da6be51da354d8a00b5c831ef8d3610265b19f19f453eacca603"
+  },
+  "figures_4_5_29g_27.py.txt": {
+    "cell_index_zero_based": 18,
+    "cell_source_sha256": "1f4a82924ee00763199155379b7f4d5caf8851be84e50801addde570b5cd4a25",
+    "notebook": "My Drive/Colab Notebooks/Untitled76.ipynb",
+    "notebook_sha256": "59db90eb81d0da6be51da354d8a00b5c831ef8d3610265b19f19f453eacca603"
+  },
+  "figures_4_5_final_six_panel.py.txt": {
+    "cell_index_zero_based": 23,
+    "cell_source_sha256": "c1d71f8d478537c322c0b44051208ac951df4171b32c619f5dba056e156bab73",
+    "notebook": "My Drive/Colab Notebooks/Untitled76.ipynb",
+    "notebook_sha256": "59db90eb81d0da6be51da354d8a00b5c831ef8d3610265b19f19f453eacca603"
+  },
+  "figures_main_v2.py.txt": {
+    "cell_index_zero_based": 15,
+    "cell_source_sha256": "b5361a96f7f210a42f66eed4cfa502a5856820d00819b89be61b125e28451eaa",
+    "notebook": "My Drive/Colab Notebooks/Untitled75.ipynb",
+    "notebook_sha256": "b1bf66b790759ae56d29b2a11b9a648168280f3fa561310d88ef5716a07c9445"
+  },
+  "figures_main_v3.py.txt": {
+    "cell_index_zero_based": 16,
+    "cell_source_sha256": "619aa5778c69a8f9562c112c7d7fee508d7efc372e482bc27841a71fa6b5e91c",
+    "notebook": "My Drive/Colab Notebooks/Untitled75.ipynb",
+    "notebook_sha256": "b1bf66b790759ae56d29b2a11b9a648168280f3fa561310d88ef5716a07c9445"
+  },
+  "figures_supplementary_s01_s12.py.txt": {
+    "cell_index_zero_based": 18,
+    "cell_source_sha256": "233023f440f5b65c2594ddf3316655556247a2b6a36f48312bf83bb0dbfa9114",
+    "notebook": "My Drive/Colab Notebooks/Untitled75.ipynb",
+    "notebook_sha256": "b1bf66b790759ae56d29b2a11b9a648168280f3fa561310d88ef5716a07c9445"
+  },
+  "module30a_30f_final_validation.py.txt": {
+    "cell_index_zero_based": 21,
+    "cell_source_sha256": "7574dcc5a4891560f3e6b9793b86649aa3c8a6f4b66ab334d350f4f9ff3e6b46",
+    "notebook": "My Drive/Colab Notebooks/Untitled76.ipynb",
+    "notebook_sha256": "59db90eb81d0da6be51da354d8a00b5c831ef8d3610265b19f19f453eacca603"
+  },
+  "step2_optimizer_distillation.py.txt": {
+    "cell_index_zero_based": 4,
+    "cell_source_sha256": "e7e25480c554d5d0f0def662c0038365f4ad0ad93c1327bb9351cfe1f550fe1b",
+    "notebook": "My Drive/Colab Notebooks/Untitled75.ipynb",
+    "notebook_sha256": "b1bf66b790759ae56d29b2a11b9a648168280f3fa561310d88ef5716a07c9445"
+  },
+  "step3_matched_decoding.py.txt": {
+    "cell_index_zero_based": 5,
+    "cell_source_sha256": "9f2e9a6264191942ce1c1a182100a05caf49042314a0b89682ac3319d5579cf7",
+    "notebook": "My Drive/Colab Notebooks/Untitled75.ipynb",
+    "notebook_sha256": "b1bf66b790759ae56d29b2a11b9a648168280f3fa561310d88ef5716a07c9445"
+  },
+  "step4a_chembl37_source_audit.py.txt": {
+    "cell_index_zero_based": 6,
+    "cell_source_sha256": "ccc898e2578ec3d7342bee9d8a23ec5d66194282b4e04362a97f7751f4b096f3",
+    "notebook": "My Drive/Colab Notebooks/Untitled75.ipynb",
+    "notebook_sha256": "b1bf66b790759ae56d29b2a11b9a648168280f3fa561310d88ef5716a07c9445"
+  },
+  "step4b_condition_adaptation.py.txt": {
+    "cell_index_zero_based": 7,
+    "cell_source_sha256": "bdd95ebbee3d9f0ba0ed222c017b81a43d6c099523b61f5d05abcadf6ecbe8fd",
+    "notebook": "My Drive/Colab Notebooks/Untitled75.ipynb",
+    "notebook_sha256": "b1bf66b790759ae56d29b2a11b9a648168280f3fa561310d88ef5716a07c9445"
+  },
+  "step4c_aligned_teacher.py.txt": {
+    "cell_index_zero_based": 8,
+    "cell_source_sha256": "9519bfdc8aaaa37a5d1a28f729b422b59cefe27429989e903fcc2a8ee217a104",
+    "notebook": "My Drive/Colab Notebooks/Untitled75.ipynb",
+    "notebook_sha256": "b1bf66b790759ae56d29b2a11b9a648168280f3fa561310d88ef5716a07c9445"
+  },
+  "step4c_direction_diagnostic.py.txt": {
+    "cell_index_zero_based": 9,
+    "cell_source_sha256": "6e8f2f679063b522b83493909715d0e34d82987b10d61e9a9363a0334cfc139d",
+    "notebook": "My Drive/Colab Notebooks/Untitled75.ipynb",
+    "notebook_sha256": "b1bf66b790759ae56d29b2a11b9a648168280f3fa561310d88ef5716a07c9445"
+  },
+  "step4d_aligned_residual_distillation.py.txt": {
+    "cell_index_zero_based": 10,
+    "cell_source_sha256": "ecc6490dd8ccbf0f2ab793f054676f5a63adec59cba0481a6edfe3e6af530cea",
+    "notebook": "My Drive/Colab Notebooks/Untitled75.ipynb",
+    "notebook_sha256": "b1bf66b790759ae56d29b2a11b9a648168280f3fa561310d88ef5716a07c9445"
+  },
+  "step4d_readonly_diversity.py.txt": {
+    "cell_index_zero_based": 11,
+    "cell_source_sha256": "00fd4994e02c25ab00802ac347b5cfb1109c5758c7c6324aa9ce4df1d25ca52e",
+    "notebook": "My Drive/Colab Notebooks/Untitled75.ipynb",
+    "notebook_sha256": "b1bf66b790759ae56d29b2a11b9a648168280f3fa561310d88ef5716a07c9445"
+  },
+  "step4e_frozen_external_evaluation.py.txt": {
+    "cell_index_zero_based": 12,
+    "cell_source_sha256": "917db33546d5c1d8b1ed201573c0995b3deade6ba4530de0b2e367656c4bd816",
+    "notebook": "My Drive/Colab Notebooks/Untitled75.ipynb",
+    "notebook_sha256": "b1bf66b790759ae56d29b2a11b9a648168280f3fa561310d88ef5716a07c9445"
+  }
+}

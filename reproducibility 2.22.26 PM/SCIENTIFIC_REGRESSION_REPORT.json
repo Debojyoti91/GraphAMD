@@ -1,0 +1,1086 @@
+{
+  "checkpoints": {
+    "cvae": {
+      "epoch": 3,
+      "strict_cpu_state_dict_load": "passed"
+    },
+    "direct_residual_mlp": {
+      "strict_cpu_state_dict_load": "passed"
+    },
+    "graphdit": {
+      "epoch": 60,
+      "new_gpu_generation": "not run",
+      "sha256": "verified"
+    }
+  },
+  "comparison_base": "dcf53ee",
+  "independent_molecular_replay": {
+    "SA_implementation_sha256": "8c191920cb9d011994e5f77a0b54924d20d92967052bf6f6903f6f40c0a6e3a2",
+    "canonicalization_reapplied_to_source_and_module21_products": true,
+    "donor_reference_scope": "union of the ten Module 27 donor banks",
+    "exact_fingerprint_queries": 12352,
+    "figure5_exact_products_checked_against_archive_and_motif_predicates": 10,
+    "fingerprint_definition": "Morgan radius 2, 2048 bits, without chirality",
+    "per_identity_SA_and_exact_source_similarity": "matched archived records",
+    "raw_zinc_graph_eligible_identity_count": 93814,
+    "source_subsampling": false,
+    "starting_source_reference_count": 93814
+  },
+  "latent_replay": {
+    "direct_student_mean_direction_cosine_rounded": 0.9468,
+    "direct_student_mean_projection_recovery_rounded": 0.936,
+    "mean_standardized_endpoint_rmse_rounded": {
+      "direct_residual_mlp": 0.0309,
+      "residual_cfm": 0.05338,
+      "unoptimized": 0.09614
+    },
+    "paired_rows": 50000
+  },
+  "phase2_publication_checks": {
+    "figure1": {
+      "byte_identical_export_formats": [
+        "SVG",
+        "PDF",
+        "PNG",
+        "TIFF"
+      ],
+      "byte_identical_sdf_count": 5,
+      "byte_identical_standard_PyMOL_crop_count": 5
+    },
+    "figure4": {
+      "archive_common_budget_rows_compared_to_attempt_and_timing_records": 4,
+      "scope": "two separate benchmark timing protocols; 2500 calls or attempts per request"
+    },
+    "figure5": {
+      "archived_arms_verified": 4,
+      "attempts_per_arm": 5000,
+      "secondary_screen_identities_checked": 10,
+      "secondary_screen_passes": 7,
+      "table_S34_scope": "archive caption cross-reference; definitive final table layout pending"
+    },
+    "table1": {
+      "attempts_per_arm": 50000,
+      "historical_arms_verified": 6,
+      "reference": "Independent Step 3 overall summary"
+    }
+  },
+  "phase3": {
+    "audit_inputs": {
+      "expected": [
+        "manuscript/Manuscript.docx",
+        "manuscript/SI.docx",
+        "manuscript/SI_inventory.csv",
+        "matched_depth/SOURCE_POSITIVITY_PER_MOTIF.csv"
+      ],
+      "manuscript_reference_count_reported_by_author": 90,
+      "sha256_verified": false,
+      "status": "blocked; designated directories empty at verification",
+      "supplementary_inventory_counts_reported_by_author": {
+        "figures": 18,
+        "notes": 24,
+        "tables": 34
+      }
+    },
+    "base_commit": "9403c33",
+    "coverage": {
+      "archive_regression": {
+        "covered_branches": 203,
+        "covered_lines": 949,
+        "num_branches": 1460,
+        "num_statements": 5227,
+        "percent_branches_covered": 13.904109589041095,
+        "percent_statements_covered": 18.155729864166826
+      },
+      "cpu_unit_integration": {
+        "covered_branches": 639,
+        "covered_lines": 2968,
+        "num_branches": 1460,
+        "num_statements": 5227,
+        "percent_branches_covered": 43.76712328767123,
+        "percent_statements_covered": 56.78209297876411
+      },
+      "figure_table_commands": {
+        "covered_branches": 140,
+        "covered_lines": 949,
+        "num_branches": 1460,
+        "num_statements": 5227,
+        "percent_branches_covered": 9.58904109589041,
+        "percent_statements_covered": 18.155729864166826
+      }
+    },
+    "local_distribution_sha256": {
+      "amortized_molecular_generation-0.1.0-py3-none-any.whl": "a182417a01cc7464bb1325daa17712cd8a0936748fb24153d4d38557a9c27f7e",
+      "amortized_molecular_generation-0.1.0.tar.gz": "1437af8a940cf681870fe727bda108cc122d691827b9fa0080b32308c6042e05"
+    },
+    "matched_depth": {
+      "aggregate_status": "four Module 26 arms matched reported reference aggregate data",
+      "phase2_output_byte_identical": true,
+      "replay": {
+        "archive_sha256": "77551978177e3b27dd88f3d7990bd3a49619cf573ad29cd80fa2922d1cba0787",
+        "depth_per_request": 200,
+        "method": "B_fixed_MLP",
+        "qualification": "archived flags",
+        "repetitions": 1000,
+        "seed": 20261231,
+        "summary": {
+          "M26_diagonal": {
+            "lower_95_pct": 26.05,
+            "mean_pct": 27.3612,
+            "pool_attempts": 5000,
+            "upper_95_pct": 28.7
+          },
+          "M26_source_negative": {
+            "lower_95_pct": 1.25,
+            "mean_pct": 1.6967999999999999,
+            "pool_attempts": 22438,
+            "upper_95_pct": 2.101249999999999
+          },
+          "M26_source_positive": {
+            "lower_95_pct": 25.348750000000003,
+            "mean_pct": 26.892599999999998,
+            "pool_attempts": 27562,
+            "upper_95_pct": 28.6
+          },
+          "M26_switched_all": {
+            "lower_95_pct": 16.65,
+            "mean_pct": 17.936349999999997,
+            "pool_attempts": 45000,
+            "upper_95_pct": 19.2
+          }
+        }
+      },
+      "row_regression": {
+        "actual_repository_replay_rows": 40,
+        "atol": 1e-12,
+        "floating_fields": [
+          "mean_pct",
+          "lower_95_pct",
+          "upper_95_pct"
+        ],
+        "integer_fields": [
+          "pool_attempts"
+        ],
+        "keys": [
+          "arm",
+          "request"
+        ],
+        "reference_arms_expected": 6,
+        "reference_rows_expected": 60,
+        "rows_verified_against_historical_reference": 0,
+        "rtol": 1e-12,
+        "selected_rows_expected": 40,
+        "status": "skipped because historical reference CSV unavailable",
+        "test": "tests/regression/test_module26_archive.py::test_matched_depth_against_historical_per_motif_records"
+      }
+    },
+    "original_source": {
+      "experiment_cells_recovered": 10,
+      "experimental_scopes_recovered": [
+        "Step 2",
+        "Step 3",
+        "Step 4A ChEMBL37",
+        "Step 4B",
+        "Step 4C aligned teacher and direction audit",
+        "Step 4D aligned residual and archive audit",
+        "Step 4E",
+        "Module 30A",
+        "Module 30B",
+        "Module 30C",
+        "Module 30D",
+        "Module 30E",
+        "Module 30F"
+      ],
+      "gpu_retraining_performed": false,
+      "manifest": "reproducibility/original_colab/MANIFEST.json",
+      "original_rendering_cells_recovered": 7,
+      "unrecovered": [
+        "Step 4A initial ZINC registry generation",
+        "superseded Step 4C and 4D pilot drivers"
+      ]
+    },
+    "publication": {
+      "archive_svg_copies_verified": 17,
+      "expected_main_figures": 5,
+      "expected_main_tables": 1,
+      "expected_supplementary_figures": 18,
+      "expected_supplementary_tables": 34,
+      "figure1_byte_identical_formats": [
+        "SVG",
+        "PDF",
+        "PNG",
+        "TIFF"
+      ],
+      "figure1_byte_identical_publication_pymol_crops": 5,
+      "figure1_byte_identical_sdfs": 5,
+      "figure1_byte_identical_standard_pymol_crops": 5,
+      "final_edition_verified_items": 0,
+      "original_renderer_command_variants_executed": 7,
+      "package_visual_redraws_executed": 4,
+      "regenerated_renderer_csvs_numerically_equivalent": 54,
+      "renderer_csv_atol": 1e-10,
+      "renderer_csv_rtol": 1e-10,
+      "staged_prior_figure4_csvs_compared": 2,
+      "step4a_zinc_support": {
+        "integer_counts": "exact",
+        "qed_atol": 5e-08,
+        "rows": 10,
+        "source": "STEP4A_ELIGIBLE_MOLECULE_REGISTRY.csv.gz"
+      },
+      "step4d_readonly_diversity": {
+        "atol": 1e-10,
+        "exclusive_comparison_rows": 100,
+        "overall_rows": 8,
+        "per_target_rows": 80,
+        "rtol": 1e-10
+      },
+      "table1_scope": "six rows and core archive counts and rates, final edition not available"
+    },
+    "step2_checkpoint_reconstruction": {
+      "array_shape": [
+        50000,
+        128
+      ],
+      "atol": 1e-06,
+      "checkpoint_step": 2750,
+      "heldout_pairs": 50000,
+      "maximum_absolute_endpoint_error_observed": 7.152557373046875e-07,
+      "maximum_absolute_residual_error_observed": 6.556510925292969e-07,
+      "overall_metrics": {
+        "mean_correction_cosine": 0.6341601014137268,
+        "mean_endpoint_rmse": 0.07418430596590042,
+        "mean_teacher_projection_recovery": 0.4451271593570709,
+        "median_endpoint_rmse": 0.07390342652797699
+      },
+      "rtol": 0,
+      "status": "numeric CPU inference against the independent archived arrays and summary passed",
+      "target_count": 10
+    },
+    "tests": {
+      "failed": 0,
+      "passed": 154,
+      "phase2_tests_preserved": 150,
+      "skipped": 1
+    }
+  },
+  "recomputed_from_archived_experimental_records": {
+    "canonicalization": {
+      "audited_qualified": 9330,
+      "audited_source_identities": 93814,
+      "historical_novel_attempts_now_source_members": 0,
+      "historical_qualified": 9331,
+      "source_identity_changes": 15
+    },
+    "chemical_characterization": {
+      "CVAE_MLP": {
+        "globally_distinct_products": 5782,
+        "median_max_source_tanimoto": 0.3243243243243243,
+        "median_sa": 3.1013155205216663,
+        "within_request_distinct_products": 6737
+      },
+      "Graph_DiT": {
+        "globally_distinct_products": 6598,
+        "median_max_source_tanimoto": 0.4634146341463415,
+        "median_sa": 3.665628965312811,
+        "within_request_distinct_products": 6744
+      }
+    },
+    "common_origin": {
+      "all_ten_origins": 185,
+      "attempts": 5000,
+      "donor_novel_hit_pct": 4.4,
+      "motif_compliance_pct": 90.3,
+      "origins": 500,
+      "selected_exact_products": 10,
+      "selected_origin": 30082
+    },
+    "dataset": {
+      "identities": 93814,
+      "motif_positive": 44700,
+      "multi_motif": 26771,
+      "rows": 93814
+    },
+    "failure_modes": {
+      "counts": {
+        "failure_modes": {
+          "CVAE_MLP": [
+            {
+              "count": 282,
+              "failure_reason": "empty_smiles",
+              "raw_output_diagnostic": "empty_or_none_return"
+            },
+            {
+              "count": 24718,
+              "failure_reason": "ok",
+              "raw_output_diagnostic": "sanitizable_connected"
+            }
+          ],
+          "Graph_DiT": [
+            {
+              "count": 13560,
+              "failure_reason": "empty_smiles",
+              "raw_output_diagnostic": "empty_or_none_return"
+            },
+            {
+              "count": 11148,
+              "failure_reason": "ok",
+              "raw_output_diagnostic": "sanitizable_connected"
+            },
+            {
+              "count": 70,
+              "failure_reason": "ok",
+              "raw_output_diagnostic": "sanitizable_disconnected"
+            },
+            {
+              "count": 119,
+              "failure_reason": "parse_failed",
+              "raw_output_diagnostic": "sanitization_failure:SANITIZE_KEKULIZE"
+            },
+            {
+              "count": 103,
+              "failure_reason": "parse_failed",
+              "raw_output_diagnostic": "sanitization_failure:SANITIZE_PROPERTIES"
+            }
+          ]
+        }
+      },
+      "implementation": "B / independent parser, sanitizer and connectedness replay",
+      "reference": "Module 30C FAILURE_REASON_COUNTS.csv",
+      "returned_strings_or_empty_attempts": 50000
+    },
+    "graphdit": {
+      "CVAE_MLP": {
+        "attempts": 25000,
+        "generation_seconds": 145.67274844200813,
+        "qualified": 6737,
+        "qualified_per_minute_end_to_end": 1772.0691885263825,
+        "qualified_per_minute_generation": 2774.849821419541,
+        "screening_seconds": 82.43346920299325
+      },
+      "Graph_DiT": {
+        "attempts": 25000,
+        "generation_seconds": 4261.393035144004,
+        "qualified": 6744,
+        "qualified_per_minute_end_to_end": 94.00342052414061,
+        "qualified_per_minute_generation": 94.95486491457274,
+        "screening_seconds": 43.13118050500202
+      }
+    },
+    "guidance": {
+      "0.0": {
+        "attempts": 500,
+        "motif_hits": 98,
+        "qualified": 86,
+        "scaffolds": 86,
+        "valid": 233
+      },
+      "1.0": {
+        "attempts": 500,
+        "motif_hits": 149,
+        "qualified": 131,
+        "scaffolds": 131,
+        "valid": 245
+      },
+      "2.0": {
+        "attempts": 500,
+        "motif_hits": 155,
+        "qualified": 132,
+        "scaffolds": 132,
+        "valid": 217
+      },
+      "3.0": {
+        "attempts": 500,
+        "motif_hits": 171,
+        "qualified": 146,
+        "scaffolds": 146,
+        "valid": 229
+      }
+    },
+    "initialization": {
+      "heldout": {
+        "attempts": 5000,
+        "motif_hits": 1685,
+        "qualified": 1324,
+        "scaffolds": 881,
+        "valid": 4953
+      },
+      "training_bank": {
+        "attempts": 5000,
+        "motif_hits": 1689,
+        "qualified": 1437,
+        "scaffolds": 986,
+        "valid": 4942
+      }
+    },
+    "matched_depth": {
+      "archive_selected_attempts": 50000,
+      "arm_order": [
+        "M26_source_positive",
+        "M26_source_negative",
+        "M26_diagonal",
+        "M26_switched_all"
+      ],
+      "chemical_predicates": "Archived source positivity, qualification and identity fields replayed; independently recalculated inputs are covered by other analyses",
+      "comparison": {
+        "aggregate_reference_rows_matched": 4,
+        "per_motif_reference_status": "Specified input directory was empty",
+        "per_motif_rows_compared_to_independent_reference": 0,
+        "per_motif_rows_computed": 40
+      },
+      "historical_executable": "Original executable unavailable",
+      "matched_depth": {
+        "archive_sha256": "77551978177e3b27dd88f3d7990bd3a49619cf573ad29cd80fa2922d1cba0787",
+        "depth_per_request": 200,
+        "method": "B_fixed_MLP",
+        "per_motif": {
+          "M26_diagonal": {
+            "aromatic_n": {
+              "lower_95_pct": 23.0,
+              "mean_pct": 27.3745,
+              "pool_attempts": 500,
+              "upper_95_pct": 32.0
+            },
+            "azole": {
+              "lower_95_pct": 18.5,
+              "mean_pct": 22.935,
+              "pool_attempts": 500,
+              "upper_95_pct": 27.5
+            },
+            "diazine": {
+              "lower_95_pct": 15.0,
+              "mean_pct": 18.9505,
+              "pool_attempts": 500,
+              "upper_95_pct": 23.0
+            },
+            "fused_aza": {
+              "lower_95_pct": 13.4875,
+              "mean_pct": 16.908,
+              "pool_attempts": 500,
+              "upper_95_pct": 21.0
+            },
+            "n_rich": {
+              "lower_95_pct": 75.5,
+              "mean_pct": 79.773,
+              "pool_attempts": 500,
+              "upper_95_pct": 84.0
+            },
+            "n_rich_diazine": {
+              "lower_95_pct": 15.5,
+              "mean_pct": 19.5575,
+              "pool_attempts": 500,
+              "upper_95_pct": 23.5
+            },
+            "pyridine": {
+              "lower_95_pct": 24.0,
+              "mean_pct": 28.8165,
+              "pool_attempts": 500,
+              "upper_95_pct": 33.5
+            },
+            "pyrimidine": {
+              "lower_95_pct": 16.0,
+              "mean_pct": 20.114,
+              "pool_attempts": 500,
+              "upper_95_pct": 24.5
+            },
+            "strict_n_rich": {
+              "lower_95_pct": 22.5,
+              "mean_pct": 26.455,
+              "pool_attempts": 500,
+              "upper_95_pct": 31.5
+            },
+            "triazine": {
+              "lower_95_pct": 10.0,
+              "mean_pct": 12.728,
+              "pool_attempts": 500,
+              "upper_95_pct": 15.5
+            }
+          },
+          "M26_source_negative": {
+            "aromatic_n": {
+              "lower_95_pct": 1.0,
+              "mean_pct": 1.7695,
+              "pool_attempts": 226,
+              "upper_95_pct": 2.0
+            },
+            "azole": {
+              "lower_95_pct": 0.0,
+              "mean_pct": 1.4785,
+              "pool_attempts": 2749,
+              "upper_95_pct": 3.0
+            },
+            "diazine": {
+              "lower_95_pct": 0.0,
+              "mean_pct": 0.9195,
+              "pool_attempts": 2655,
+              "upper_95_pct": 2.5
+            },
+            "fused_aza": {
+              "lower_95_pct": 0.0,
+              "mean_pct": 1.499,
+              "pool_attempts": 1716,
+              "upper_95_pct": 3.0
+            },
+            "n_rich": {
+              "lower_95_pct": 4.5,
+              "mean_pct": 6.6215,
+              "pool_attempts": 368,
+              "upper_95_pct": 8.5
+            },
+            "n_rich_diazine": {
+              "lower_95_pct": 0.0,
+              "mean_pct": 0.781,
+              "pool_attempts": 3087,
+              "upper_95_pct": 2.0
+            },
+            "pyridine": {
+              "lower_95_pct": 0.5,
+              "mean_pct": 2.1215,
+              "pool_attempts": 3514,
+              "upper_95_pct": 4.0
+            },
+            "pyrimidine": {
+              "lower_95_pct": 0.0,
+              "mean_pct": 0.2885,
+              "pool_attempts": 3193,
+              "upper_95_pct": 1.0
+            },
+            "strict_n_rich": {
+              "lower_95_pct": 0.0,
+              "mean_pct": 0.9605,
+              "pool_attempts": 594,
+              "upper_95_pct": 2.0
+            },
+            "triazine": {
+              "lower_95_pct": 0.0,
+              "mean_pct": 0.5285,
+              "pool_attempts": 4336,
+              "upper_95_pct": 1.5
+            }
+          },
+          "M26_source_positive": {
+            "aromatic_n": {
+              "lower_95_pct": 25.0,
+              "mean_pct": 30.8835,
+              "pool_attempts": 4774,
+              "upper_95_pct": 36.5
+            },
+            "azole": {
+              "lower_95_pct": 10.5,
+              "mean_pct": 14.917,
+              "pool_attempts": 2251,
+              "upper_95_pct": 20.0
+            },
+            "diazine": {
+              "lower_95_pct": 13.5,
+              "mean_pct": 18.313,
+              "pool_attempts": 2345,
+              "upper_95_pct": 23.0
+            },
+            "fused_aza": {
+              "lower_95_pct": 15.0,
+              "mean_pct": 20.517,
+              "pool_attempts": 3284,
+              "upper_95_pct": 26.0
+            },
+            "n_rich": {
+              "lower_95_pct": 76.0,
+              "mean_pct": 81.261,
+              "pool_attempts": 4632,
+              "upper_95_pct": 86.0
+            },
+            "n_rich_diazine": {
+              "lower_95_pct": 13.0,
+              "mean_pct": 17.3735,
+              "pool_attempts": 1913,
+              "upper_95_pct": 22.0
+            },
+            "pyridine": {
+              "lower_95_pct": 22.5,
+              "mean_pct": 27.3885,
+              "pool_attempts": 1486,
+              "upper_95_pct": 33.0
+            },
+            "pyrimidine": {
+              "lower_95_pct": 13.5,
+              "mean_pct": 17.9435,
+              "pool_attempts": 1807,
+              "upper_95_pct": 23.0
+            },
+            "strict_n_rich": {
+              "lower_95_pct": 22.5,
+              "mean_pct": 28.773,
+              "pool_attempts": 4406,
+              "upper_95_pct": 34.5
+            },
+            "triazine": {
+              "lower_95_pct": 9.0,
+              "mean_pct": 11.556,
+              "pool_attempts": 664,
+              "upper_95_pct": 14.5
+            }
+          },
+          "M26_switched_all": {
+            "aromatic_n": {
+              "lower_95_pct": 23.5,
+              "mean_pct": 29.978,
+              "pool_attempts": 4500,
+              "upper_95_pct": 36.5
+            },
+            "azole": {
+              "lower_95_pct": 3.0,
+              "mean_pct": 5.886,
+              "pool_attempts": 4500,
+              "upper_95_pct": 9.0
+            },
+            "diazine": {
+              "lower_95_pct": 5.0,
+              "mean_pct": 8.31,
+              "pool_attempts": 4500,
+              "upper_95_pct": 12.0
+            },
+            "fused_aza": {
+              "lower_95_pct": 9.5,
+              "mean_pct": 13.9965,
+              "pool_attempts": 4500,
+              "upper_95_pct": 18.5
+            },
+            "n_rich": {
+              "lower_95_pct": 69.5,
+              "mean_pct": 75.1815,
+              "pool_attempts": 4500,
+              "upper_95_pct": 81.0
+            },
+            "n_rich_diazine": {
+              "lower_95_pct": 3.0,
+              "mean_pct": 6.0375,
+              "pool_attempts": 4500,
+              "upper_95_pct": 9.5
+            },
+            "pyridine": {
+              "lower_95_pct": 4.5,
+              "mean_pct": 8.0555,
+              "pool_attempts": 4500,
+              "upper_95_pct": 11.5
+            },
+            "pyrimidine": {
+              "lower_95_pct": 3.0,
+              "mean_pct": 5.471,
+              "pool_attempts": 4500,
+              "upper_95_pct": 8.5
+            },
+            "strict_n_rich": {
+              "lower_95_pct": 20.0,
+              "mean_pct": 25.469,
+              "pool_attempts": 4500,
+              "upper_95_pct": 31.5
+            },
+            "triazine": {
+              "lower_95_pct": 0.0,
+              "mean_pct": 0.9785,
+              "pool_attempts": 4500,
+              "upper_95_pct": 2.5
+            }
+          }
+        },
+        "qualification": "archived flags",
+        "repetitions": 1000,
+        "seed": 20261231,
+        "summary": {
+          "M26_diagonal": {
+            "lower_95_pct": 26.05,
+            "mean_pct": 27.3612,
+            "pool_attempts": 5000,
+            "upper_95_pct": 28.7
+          },
+          "M26_source_negative": {
+            "lower_95_pct": 1.25,
+            "mean_pct": 1.6967999999999999,
+            "pool_attempts": 22438,
+            "upper_95_pct": 2.101249999999999
+          },
+          "M26_source_positive": {
+            "lower_95_pct": 25.348750000000003,
+            "mean_pct": 26.892599999999998,
+            "pool_attempts": 27562,
+            "upper_95_pct": 28.6
+          },
+          "M26_switched_all": {
+            "lower_95_pct": 16.65,
+            "mean_pct": 17.936349999999997,
+            "pool_attempts": 45000,
+            "upper_95_pct": 19.2
+          }
+        }
+      },
+      "reconstruction_class": "B",
+      "requested_motif_order": [
+        "aromatic_n",
+        "pyridine",
+        "pyrimidine",
+        "diazine",
+        "triazine",
+        "azole",
+        "n_rich",
+        "strict_n_rich",
+        "n_rich_diazine",
+        "fused_aza"
+      ],
+      "sampling": "one NumPy default_rng stream, arm then requested motif then repetition, without replacement"
+    },
+    "matched_generation": {
+      "baseline_bank_std_jitter": {
+        "attempts": 50000,
+        "motif_hits": 16069,
+        "qualified": 8719,
+        "qualified_scaffolds": 4407,
+        "valid": 49998
+      },
+      "direct_residual_mlp": {
+        "attempts": 50000,
+        "motif_hits": 16901,
+        "qualified": 9331,
+        "qualified_scaffolds": 4758,
+        "valid": 49997
+      },
+      "optimized_bank_jitter_teacher": {
+        "attempts": 50000,
+        "motif_hits": 16814,
+        "qualified": 9296,
+        "qualified_scaffolds": 4754,
+        "valid": 49999
+      },
+      "residual_cfm_student": {
+        "attempts": 50000,
+        "motif_hits": 16764,
+        "qualified": 9089,
+        "qualified_scaffolds": 4618,
+        "valid": 50000
+      }
+    },
+    "oxygen_sulfur": {
+      "heldout_zinc": {
+        "baseline_bank_std_jitter": {
+          "attempts": 50000,
+          "motif_hits": 15179,
+          "qualified": 3562,
+          "scaffolds": 1750,
+          "valid": 49987
+        },
+        "direct_residual_mlp": {
+          "attempts": 50000,
+          "motif_hits": 16007,
+          "qualified": 3837,
+          "scaffolds": 1889,
+          "valid": 49964
+        },
+        "random_norm_matched_7101": {
+          "attempts": 50000,
+          "motif_hits": 15066,
+          "qualified": 4016,
+          "scaffolds": 1946,
+          "valid": 49985
+        },
+        "random_norm_matched_7102": {
+          "attempts": 50000,
+          "motif_hits": 14993,
+          "qualified": 4052,
+          "scaffolds": 1958,
+          "valid": 49984
+        },
+        "random_norm_matched_7103": {
+          "attempts": 50000,
+          "motif_hits": 15058,
+          "qualified": 4054,
+          "scaffolds": 1993,
+          "valid": 49981
+        },
+        "surrogate_optimized_teacher": {
+          "attempts": 50000,
+          "motif_hits": 15948,
+          "qualified": 3894,
+          "scaffolds": 1921,
+          "valid": 49970
+        },
+        "target_mean_residual_control": {
+          "attempts": 50000,
+          "motif_hits": 15344,
+          "qualified": 3593,
+          "scaffolds": 1839,
+          "valid": 49962
+        },
+        "within_target_shuffled_mlp": {
+          "attempts": 50000,
+          "motif_hits": 15282,
+          "qualified": 3621,
+          "scaffolds": 1852,
+          "valid": 49958
+        }
+      },
+      "scaffold_disjoint_chembl37": {
+        "baseline_bank_std_jitter": {
+          "attempts": 50000,
+          "motif_hits": 5207,
+          "qualified": 3619,
+          "scaffolds": 2889,
+          "valid": 50000
+        },
+        "direct_residual_mlp": {
+          "attempts": 50000,
+          "motif_hits": 5205,
+          "qualified": 3724,
+          "scaffolds": 2847,
+          "valid": 50000
+        },
+        "random_norm_matched_7101": {
+          "attempts": 50000,
+          "motif_hits": 5127,
+          "qualified": 3663,
+          "scaffolds": 3004,
+          "valid": 50000
+        },
+        "random_norm_matched_7102": {
+          "attempts": 50000,
+          "motif_hits": 5137,
+          "qualified": 3715,
+          "scaffolds": 3016,
+          "valid": 50000
+        },
+        "random_norm_matched_7103": {
+          "attempts": 50000,
+          "motif_hits": 5131,
+          "qualified": 3690,
+          "scaffolds": 2939,
+          "valid": 50000
+        },
+        "surrogate_optimized_teacher": {
+          "attempts": 50000,
+          "motif_hits": 5224,
+          "qualified": 3777,
+          "scaffolds": 2886,
+          "valid": 50000
+        },
+        "target_mean_residual_control": {
+          "attempts": 50000,
+          "motif_hits": 5219,
+          "qualified": 3670,
+          "scaffolds": 2916,
+          "valid": 50000
+        },
+        "within_target_shuffled_mlp": {
+          "attempts": 50000,
+          "motif_hits": 5175,
+          "qualified": 3610,
+          "scaffolds": 2888,
+          "valid": 50000
+        }
+      }
+    },
+    "reconstruction": {
+      "plain_argmax": {
+        "attempts": 5000,
+        "valid": 363,
+        "validity_pct": 7.26
+      },
+      "ringfirst": {
+        "attempts": 5000,
+        "valid": 4942,
+        "validity_pct": 98.84
+      }
+    },
+    "reinvent_scaling": {
+      "1000": {
+        "FINAL_CVAE_DIRECT_RESIDUAL_MLP_EQUAL_TOTAL_BUDGET": {
+          "adaptation_calls": 0,
+          "attempts": 10000,
+          "online_seconds": 74.83272024599955,
+          "qualified": 2928,
+          "qualified_per_online_minute": 2347.6361599910115,
+          "sampling_calls": 10000
+        },
+        "REINVENT4_EQUAL_TOTAL_ORACLE_BUDGET": {
+          "adaptation_calls": 8000,
+          "attempts": 10000,
+          "online_seconds": 437.23547815399934,
+          "qualified": 2498,
+          "qualified_per_online_minute": 342.7901153693904,
+          "sampling_calls": 2000
+        }
+      },
+      "10000": {
+        "FINAL_CVAE_DIRECT_RESIDUAL_MLP_EQUAL_TOTAL_BUDGET": {
+          "adaptation_calls": 0,
+          "attempts": 100000,
+          "online_seconds": 561.6873788449984,
+          "qualified": 23571,
+          "qualified_per_online_minute": 2517.8774764498935,
+          "sampling_calls": 100000
+        },
+        "REINVENT4_EQUAL_TOTAL_ORACLE_BUDGET": {
+          "adaptation_calls": 80000,
+          "attempts": 100000,
+          "online_seconds": 3041.905464866002,
+          "qualified": 67392,
+          "qualified_per_online_minute": 1329.2720785384827,
+          "sampling_calls": 20000
+        }
+      },
+      "2500": {
+        "FINAL_CVAE_DIRECT_RESIDUAL_MLP_EQUAL_TOTAL_BUDGET": {
+          "adaptation_calls": 0,
+          "attempts": 25000,
+          "online_seconds": 160.13607811099882,
+          "qualified": 6972,
+          "qualified_per_online_minute": 2612.278288157152,
+          "sampling_calls": 25000
+        },
+        "REINVENT4_EQUAL_TOTAL_ORACLE_BUDGET": {
+          "adaptation_calls": 20000,
+          "attempts": 25000,
+          "online_seconds": 866.2811906120005,
+          "qualified": 9082,
+          "qualified_per_online_minute": 629.033627770483,
+          "sampling_calls": 5000
+        }
+      },
+      "5000": {
+        "FINAL_CVAE_DIRECT_RESIDUAL_MLP_EQUAL_TOTAL_BUDGET": {
+          "adaptation_calls": 0,
+          "attempts": 50000,
+          "online_seconds": 300.3058927459988,
+          "qualified": 13212,
+          "qualified_per_online_minute": 2639.7084411210312,
+          "sampling_calls": 50000
+        },
+        "REINVENT4_EQUAL_TOTAL_ORACLE_BUDGET": {
+          "adaptation_calls": 40000,
+          "attempts": 50000,
+          "online_seconds": 1589.8591330970003,
+          "qualified": 25687,
+          "qualified_per_online_minute": 969.406639818301,
+          "sampling_calls": 10000
+        }
+      }
+    },
+    "reinvent_three_seeds": {
+      "Direct MLP": {
+        "42": {
+          "attempts": 50000,
+          "online_seconds": 314.705698081003,
+          "qualified": 13053,
+          "qualified_per_online_minute": 2488.610802968096
+        },
+        "43": {
+          "attempts": 50000,
+          "online_seconds": 318.2716371690003,
+          "qualified": 13085,
+          "qualified_per_online_minute": 2466.7608052775267
+        },
+        "44": {
+          "attempts": 50000,
+          "online_seconds": 318.4720181529974,
+          "qualified": 13169,
+          "qualified_per_online_minute": 2481.034298028683
+        }
+      },
+      "REINVENT4": {
+        "42": {
+          "attempts": 50000,
+          "online_seconds": 1550.280350863999,
+          "qualified": 25854,
+          "qualified_per_online_minute": 1000.6190165123786
+        },
+        "43": {
+          "attempts": 50000,
+          "online_seconds": 1556.7460321529925,
+          "qualified": 25143,
+          "qualified_per_online_minute": 969.0598009192428
+        },
+        "44": {
+          "attempts": 50000,
+          "online_seconds": 1560.2654182270016,
+          "qualified": 24946,
+          "qualified_per_online_minute": 959.2983235511522
+        }
+      }
+    },
+    "six_methods": {
+      "baseline_bank_std_jitter": {
+        "attempts": 50000,
+        "motif_hits": 16069,
+        "qualified": 8719,
+        "scaffolds": 4407,
+        "valid": 49998
+      },
+      "direct_residual_mlp": {
+        "attempts": 50000,
+        "motif_hits": 16901,
+        "qualified": 9331,
+        "scaffolds": 4758,
+        "valid": 49997
+      },
+      "optimized_bank_jitter_teacher": {
+        "attempts": 50000,
+        "motif_hits": 16814,
+        "qualified": 9296,
+        "scaffolds": 4754,
+        "valid": 49999
+      },
+      "residual_cfm_student": {
+        "attempts": 50000,
+        "motif_hits": 16764,
+        "qualified": 9089,
+        "scaffolds": 4618,
+        "valid": 50000
+      },
+      "target_mean_residual_control": {
+        "attempts": 50000,
+        "motif_hits": 16281,
+        "qualified": 8909,
+        "scaffolds": 4406,
+        "valid": 49999
+      },
+      "within_target_shuffled_mlp": {
+        "attempts": 50000,
+        "motif_hits": 16290,
+        "qualified": 8892,
+        "scaffolds": 4440,
+        "valid": 49999
+      }
+    },
+    "source_positivity": {
+      "module21_heldout": {
+        "source_negative": 0,
+        "source_positive": 50000
+      },
+      "module26_crossed": {
+        "A_fixed_CVAE": {
+          "source_negative": 22438,
+          "source_positive": 27562
+        },
+        "B_fixed_MLP": {
+          "source_negative": 22438,
+          "source_positive": 27562
+        },
+        "C_transport_MLP": {
+          "source_negative": 22438,
+          "source_positive": 27562
+        }
+      }
+    }
+  },
+  "reproduction_mode": "A",
+  "schema_version": 2,
+  "unverified": [
+    {
+      "outcome": "Module 26 per-motif matched-depth values against independent results and original executable identity",
+      "status": "The requested audit CSVs and script were absent in the designated input directory"
+    },
+    {
+      "outcome": "End-to-end Mode B training, sampling and original benchmarking",
+      "status": "pending"
+    },
+    {
+      "outcome": "Final manuscript and supplement mapping and citation comparison",
+      "status": "Latest manuscript and SI absent; author-reported inventory and earlier-edition mapping recorded"
+    }
+  ]
+}

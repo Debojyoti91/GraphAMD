@@ -1,0 +1,982 @@
+{
+  "artifacts": {
+    "archive:FINAL_MultiMotif_OneCell_Colab.ipynb": {
+      "bytes": 1135595,
+      "path": "FINAL_MultiMotif_OneCell_Colab.ipynb",
+      "role": "notebook source",
+      "root": "archive",
+      "sha256": "3241b682c280f227f91815510c7d611ffcaa408ab773c0fc5a88ad593c3d5e22"
+    },
+    "archive:MANUSCRIPT_FIGURES_4_5_FINAL_SIX_PANEL/Figure4_Final.svg": {
+      "bytes": 138416,
+      "path": "MANUSCRIPT_FIGURES_4_5_FINAL_SIX_PANEL/Figure4_Final.svg",
+      "role": "latest historical figure",
+      "root": "archive",
+      "sha256": "d4671fa12ef1138592dbd3a1ff87145d4af4509511762257fab21e6520c76083"
+    },
+    "archive:MANUSCRIPT_FIGURES_4_5_FINAL_SIX_PANEL/Figure4_chemical_source.csv.gz": {
+      "bytes": 280322,
+      "path": "MANUSCRIPT_FIGURES_4_5_FINAL_SIX_PANEL/Figure4_chemical_source.csv.gz",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "34dc3750923f4be61febb888bf7c16888ccb50886039fbb45e7ef20582c8cb55"
+    },
+    "archive:MANUSCRIPT_FIGURES_4_5_FINAL_SIX_PANEL/Figure4_common_budget_source.csv": {
+      "bytes": 381,
+      "path": "MANUSCRIPT_FIGURES_4_5_FINAL_SIX_PANEL/Figure4_common_budget_source.csv",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "a4fcf2c3826e3cfd548154ea52bb822c5d542bfc1ab4a039413f1365a214985f"
+    },
+    "archive:MANUSCRIPT_FIGURES_4_5_FINAL_SIX_PANEL/Figure4_scaling_source.csv": {
+      "bytes": 991,
+      "path": "MANUSCRIPT_FIGURES_4_5_FINAL_SIX_PANEL/Figure4_scaling_source.csv",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "e8f5fffa4864e1a0b9adda0c6f98f22e7cf61ef930348f914a6a2f5db06846b3"
+    },
+    "archive:MANUSCRIPT_FIGURES_4_5_FINAL_SIX_PANEL/Figure5_Final.svg": {
+      "bytes": 169122,
+      "path": "MANUSCRIPT_FIGURES_4_5_FINAL_SIX_PANEL/Figure5_Final.svg",
+      "role": "latest historical figure",
+      "root": "archive",
+      "sha256": "868e7bba3941f38974b7d275672d44bc9c2c3710788140349dbe9cea97a95601"
+    },
+    "archive:MANUSCRIPT_FIGURES_4_5_FINAL_SIX_PANEL/Figure5_quantitative_source.csv": {
+      "bytes": 268,
+      "path": "MANUSCRIPT_FIGURES_4_5_FINAL_SIX_PANEL/Figure5_quantitative_source.csv",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "9b6ed4161281cefc2b29507bdf1a91431e7fc1771d78cd4564cc3bce3a359855"
+    },
+    "archive:MANUSCRIPT_FIGURES_4_5_FINAL_SIX_PANEL/Figure5_selected_molecules.csv": {
+      "bytes": 3613,
+      "path": "MANUSCRIPT_FIGURES_4_5_FINAL_SIX_PANEL/Figure5_selected_molecules.csv",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "1f16201bb2124446dac4f580668b7839721fe7d503fa9869053e1026742d6e44"
+    },
+    "archive:MANUSCRIPT_FIGURES_4_5_FINAL_SIX_PANEL/Figure_provenance.json": {
+      "bytes": 4291,
+      "path": "MANUSCRIPT_FIGURES_4_5_FINAL_SIX_PANEL/Figure_provenance.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "5c03e6f0342c5a04d5fe3f1a2d1ee8537c6cc47f62edf9cb1b38e22f56b6c742"
+    },
+    "archive:MULTIMOTIF_CVAE_ONLY_PRODUCTION_V1/seed_42/CVAE_ONLY_production_config.json": {
+      "bytes": 1119,
+      "path": "MULTIMOTIF_CVAE_ONLY_PRODUCTION_V1/seed_42/CVAE_ONLY_production_config.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "0d0a9e8e69d9634a974174ac558ba7ab5267895fddb82c9a3a644449473421f6"
+    },
+    "archive:MULTIMOTIF_CVAE_ONLY_PRODUCTION_V1/seed_42/CVAE_ONLY_production_manifest.json": {
+      "bytes": 4824,
+      "path": "MULTIMOTIF_CVAE_ONLY_PRODUCTION_V1/seed_42/CVAE_ONLY_production_manifest.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "8d0444ea8c42cbd3335916b13b3616831e6722a8e4768b885aa2d16a124e6a42"
+    },
+    "archive:MULTIMOTIF_CVAE_ONLY_PRODUCTION_V1/seed_42/model_checkpoints/cvae_only_best_validation_checkpoint.pt": {
+      "bytes": 106487043,
+      "path": "MULTIMOTIF_CVAE_ONLY_PRODUCTION_V1/seed_42/model_checkpoints/cvae_only_best_validation_checkpoint.pt",
+      "role": "selected CVAE epoch 3",
+      "root": "archive",
+      "sha256": "9964de394e84b996718c18e7c1105c4c8c0a64de59d8d381715278559075202c"
+    },
+    "archive:MULTIMOTIF_GENERATOR_PACKAGE/artifacts/decoder_calibration_v1/SELECTED_DECODER_CONFIG.json": {
+      "bytes": 2471,
+      "path": "MULTIMOTIF_GENERATOR_PACKAGE/artifacts/decoder_calibration_v1/SELECTED_DECODER_CONFIG.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "11898594cdee1b1b734ea52c9919b1f16152fb3919a760ba76bfa7acfea1946a"
+    },
+    "archive:MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/anchor_sampling.py": {
+      "bytes": 8505,
+      "path": "MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/anchor_sampling.py",
+      "ported_to": "src/amortized_molgen/generation/anchor_sampling.py",
+      "role": "original Python source",
+      "root": "archive",
+      "sha256": "e5d981e8d66b36f5103609ab4440024c5d9257a5358558dad6cc87eba972da46"
+    },
+    "archive:MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/condition_expansion.py": {
+      "bytes": 42934,
+      "path": "MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/condition_expansion.py",
+      "ported_to": "src/amortized_molgen/data/condition_expansion.py",
+      "role": "original Python source",
+      "root": "archive",
+      "sha256": "95be8182dacfa1deee09ca667394b7eb4cd1dc399bd5dcad82d40f66ddb910d4"
+    },
+    "archive:MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/cvae_model.py": {
+      "bytes": 10258,
+      "path": "MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/cvae_model.py",
+      "ported_to": "src/amortized_molgen/models/cvae_model.py",
+      "role": "original Python source",
+      "root": "archive",
+      "sha256": "0f753057b44b6c713055655a4456d2a48bc54c7f58064557c1e6aa21e2d550f3"
+    },
+    "archive:MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/cvae_training.py": {
+      "bytes": 9526,
+      "path": "MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/cvae_training.py",
+      "ported_to": "src/amortized_molgen/models/cvae_training.py",
+      "role": "original Python source",
+      "root": "archive",
+      "sha256": "55973a0a305a6f29d4b2ffdab2a25fa1eafbf0ffb2368c42b97794e0f6ffa0c5"
+    },
+    "archive:MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/dataset_split.py": {
+      "bytes": 29617,
+      "path": "MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/dataset_split.py",
+      "ported_to": "src/amortized_molgen/data/dataset_split.py",
+      "role": "original Python source",
+      "root": "archive",
+      "sha256": "d61bd2db617653ea349a30d8dbe2971602ef492039409dc093543e7a95353d2c"
+    },
+    "archive:MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/decoder_calibration.py": {
+      "bytes": 15749,
+      "path": "MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/decoder_calibration.py",
+      "ported_to": "src/amortized_molgen/generation/decoder_calibration.py",
+      "role": "original Python source",
+      "root": "archive",
+      "sha256": "e79e90f8dcf6ce28964348ccf370efdeb97bba2ac046ac749018b451cc7e52ab"
+    },
+    "archive:MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/generation_evaluation.py": {
+      "bytes": 4830,
+      "path": "MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/generation_evaluation.py",
+      "ported_to": "src/amortized_molgen/evaluation/generation_evaluation.py",
+      "role": "original Python source",
+      "root": "archive",
+      "sha256": "d95f3061c7fb1ff3716c6c78d8580cea07228f563a3551d65d19e4b74bbea21a"
+    },
+    "archive:MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/motif_prior.py": {
+      "bytes": 9585,
+      "path": "MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/motif_prior.py",
+      "ported_to": "src/amortized_molgen/generation/motif_prior.py",
+      "role": "original Python source",
+      "root": "archive",
+      "sha256": "774e369b41d299c5e8692a1699ccc9adee27f658f636c54925a4fb016a991cf5"
+    },
+    "archive:MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/patched_decoder.py": {
+      "bytes": 23081,
+      "path": "MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/patched_decoder.py",
+      "ported_to": "src/amortized_molgen/generation/patched_decoder.py",
+      "role": "original Python source",
+      "root": "archive",
+      "sha256": "af9cc95f25b2b8430e7d8edc3877213aa2a37638672b3827c02157c89fadb827"
+    },
+    "archive:MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/preprocessing.py": {
+      "bytes": 47426,
+      "path": "MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/preprocessing.py",
+      "ported_to": "src/amortized_molgen/chemistry/preprocessing.py",
+      "role": "original Python source",
+      "root": "archive",
+      "sha256": "0bc7ee557d9d5bf130798291a731ffb575962b52fa85287f027b3487be1a6d6a"
+    },
+    "archive:MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/pytorch_interface.py": {
+      "bytes": 15983,
+      "path": "MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/pytorch_interface.py",
+      "ported_to": "src/amortized_molgen/data/pytorch_interface.py",
+      "role": "original Python source",
+      "root": "archive",
+      "sha256": "e96ecc8907ad2af8f38ee89f273ee6d56e60d6b2fae309207f905408490befca"
+    },
+    "archive:MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/training_policy.py": {
+      "bytes": 26439,
+      "path": "MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/training_policy.py",
+      "ported_to": "src/amortized_molgen/data/training_policy.py",
+      "role": "original Python source",
+      "root": "archive",
+      "sha256": "8dfaed0ad6e7fbaf4622228b27687d7896e3ba464dfd261a496c931ce186639e"
+    },
+    "archive:MULTIMOTIF_MODULE14_OPTIMIZED_BANK_JITTER_TEACHER_V1/seed_42/MODULE14_OPTIMIZATION_RULE_LOCK_PRETEST.json": {
+      "bytes": 2138,
+      "path": "MULTIMOTIF_MODULE14_OPTIMIZED_BANK_JITTER_TEACHER_V1/seed_42/MODULE14_OPTIMIZATION_RULE_LOCK_PRETEST.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "d21e457456f9273cede90fdf873f369e1b6446a597fe141e826b3b0b1f6edf14"
+    },
+    "archive:MULTIMOTIF_MODULE15_INTERNAL_RESIDUAL_CFM_V1/seed_42/MODULE15_FINAL_SUMMARY.json": {
+      "bytes": 14653,
+      "path": "MULTIMOTIF_MODULE15_INTERNAL_RESIDUAL_CFM_V1/seed_42/MODULE15_FINAL_SUMMARY.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "ba6d9dae05bdfcd49c9f68232b03ae231f5ca395f5a2e2038dff852f394cf8ce"
+    },
+    "archive:MULTIMOTIF_MODULE21_DIRECT_RESIDUAL_MLP_BASELINE_V1/seed_42/MODULE21_DIRECT_RESIDUAL_MLP_BEST.pt": {
+      "bytes": 26982869,
+      "path": "MULTIMOTIF_MODULE21_DIRECT_RESIDUAL_MLP_BASELINE_V1/seed_42/MODULE21_DIRECT_RESIDUAL_MLP_BEST.pt",
+      "role": "selected direct residual MLP",
+      "root": "archive",
+      "sha256": "60c41fd7d6fa45f2d5f9198ff61ccbf73d43fb8ede9a6073d23e7e272399d9c5"
+    },
+    "archive:MULTIMOTIF_MODULE21_DIRECT_RESIDUAL_MLP_BASELINE_V1/seed_42/MODULE21_FINAL_HELDOUT_LATENTS.npz": {
+      "bytes": 120892816,
+      "path": "MULTIMOTIF_MODULE21_DIRECT_RESIDUAL_MLP_BASELINE_V1/seed_42/MODULE21_FINAL_HELDOUT_LATENTS.npz",
+      "role": "archived held-out endpoint replay input",
+      "root": "archive",
+      "sha256": "d9a4c292794fa54819b5f11bd38a0a39378dc3563a7984621dceefb79741fde0"
+    },
+    "archive:MULTIMOTIF_MODULE21_DIRECT_RESIDUAL_MLP_BASELINE_V1/seed_42/MODULE21_SELECTED_INFERENCE_PRETEST.json": {
+      "bytes": 1226,
+      "path": "MULTIMOTIF_MODULE21_DIRECT_RESIDUAL_MLP_BASELINE_V1/seed_42/MODULE21_SELECTED_INFERENCE_PRETEST.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "ee86f048b45f77ba8fafce4a2f39f2e981dce7692b8b51f950fb6c64cfaadf67"
+    },
+    "archive:MULTIMOTIF_MODULE21_DIRECT_RESIDUAL_MLP_BASELINE_V1/seed_42/MODULE21_TARGET_NORMALIZATION.npz": {
+      "bytes": 15160,
+      "path": "MULTIMOTIF_MODULE21_DIRECT_RESIDUAL_MLP_BASELINE_V1/seed_42/MODULE21_TARGET_NORMALIZATION.npz",
+      "role": "archived held-out endpoint replay input",
+      "root": "archive",
+      "sha256": "d91745d080f3f2aad21c86d2d5445dc5e5a87f4459c17790d96eebdceda0574b"
+    },
+    "archive:MULTIMOTIF_MODULE21_DIRECT_RESIDUAL_MLP_BASELINE_V1/seed_42/MODULE21_TEST_ALL_METHODS_MATCHED_ATTEMPTS.csv.gz": {
+      "bytes": 11468017,
+      "path": "MULTIMOTIF_MODULE21_DIRECT_RESIDUAL_MLP_BASELINE_V1/seed_42/MODULE21_TEST_ALL_METHODS_MATCHED_ATTEMPTS.csv.gz",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "3fd81d24f4d8fe9d01d5890f9784c5e0dcb19dd48d8953dd889ffe988f936efb"
+    },
+    "archive:MULTIMOTIF_MODULE26_FIXED_LATENT_TRANSPORT_V1/run_20261208_090415/ALL_150000_ATTEMPTS.csv.gz": {
+      "bytes": 1337000,
+      "path": "MULTIMOTIF_MODULE26_FIXED_LATENT_TRANSPORT_V1/run_20261208_090415/ALL_150000_ATTEMPTS.csv.gz",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "77551978177e3b27dd88f3d7990bd3a49619cf573ad29cd80fa2922d1cba0787"
+    },
+    "archive:MULTIMOTIF_MODULE26_FIXED_LATENT_TRANSPORT_V1/run_20261208_090415/FINAL_SCIENTIFIC_REPORT.json": {
+      "bytes": 17875,
+      "path": "MULTIMOTIF_MODULE26_FIXED_LATENT_TRANSPORT_V1/run_20261208_090415/FINAL_SCIENTIFIC_REPORT.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "9e3197a29bb52ec8dbd5ac9d792621281930c541531be0de67414d9072043558"
+    },
+    "archive:MULTIMOTIF_MODULE27_DECODER_AWARE_TRANSPORT_V1/run_20261208_092442/ALL_ATTEMPTS.csv.gz": {
+      "bytes": 1150141,
+      "path": "MULTIMOTIF_MODULE27_DECODER_AWARE_TRANSPORT_V1/run_20261208_092442/ALL_ATTEMPTS.csv.gz",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "711f05e72c61a0a23291cf0efcbaad7f90eafbca024aa8dff2b7e0bfc42d223a"
+    },
+    "archive:MULTIMOTIF_MODULE27_DECODER_AWARE_TRANSPORT_V1/run_20261208_092442/CONFIG.json": {
+      "bytes": 966,
+      "path": "MULTIMOTIF_MODULE27_DECODER_AWARE_TRANSPORT_V1/run_20261208_092442/CONFIG.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "49a2d1a686847622de28b315c7b6b1bd636649f71ebdf48b93c41d70148ee0cd"
+    },
+    "archive:MULTIMOTIF_MODULE27_DECODER_AWARE_TRANSPORT_V1/run_20261208_092442/DONOR_METADATA.csv": {
+      "bytes": 544773,
+      "path": "MULTIMOTIF_MODULE27_DECODER_AWARE_TRANSPORT_V1/run_20261208_092442/DONOR_METADATA.csv",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "a886e152a49f5ffb46fcd79ecfb2fff7b04fb5e5417477f8e37319d43ab9f987"
+    },
+    "archive:MULTIMOTIF_MODULE28_FINAL_REWARD_EXTENSION/run_20261208_073547/FINAL_SCIENTIFIC_REPORT.json": {
+      "bytes": 59924,
+      "path": "MULTIMOTIF_MODULE28_FINAL_REWARD_EXTENSION/run_20261208_073547/FINAL_SCIENTIFIC_REPORT.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "916b704be4fe369c5cf0e832b5d47dd620996b74c5f87b84ef497a0dc02aa3b9"
+    },
+    "archive:MULTIMOTIF_MODULE28_FINAL_REWARD_EXTENSION/run_20261208_093732/FINAL_SCIENTIFIC_REPORT.json": {
+      "bytes": 60141,
+      "path": "MULTIMOTIF_MODULE28_FINAL_REWARD_EXTENSION/run_20261208_093732/FINAL_SCIENTIFIC_REPORT.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "a3ff3da558d744809fba4934327b1f390559e9b4a04c7bcec34569ca899238fe"
+    },
+    "archive:MULTIMOTIF_MODULE29E_GRAPHDIT_STRONG_V1/seed_42/epoch_060/GRAPHDIT_MODEL.pt": {
+      "bytes": 125114271,
+      "path": "MULTIMOTIF_MODULE29E_GRAPHDIT_STRONG_V1/seed_42/epoch_060/GRAPHDIT_MODEL.pt",
+      "role": "selected Graph DiT epoch 60",
+      "root": "archive",
+      "sha256": "763a1b4fec8ae73baf1fb8a0a0542d8b2b9c99e15409ce9ca686373b54127d3d"
+    },
+    "archive:MULTIMOTIF_MODULE29G_A100_SCALING_V1/seed_20261215/CVAE_ARCHITECTURE_COMPATIBILITY_AUDIT.json": {
+      "bytes": 3358,
+      "path": "MULTIMOTIF_MODULE29G_A100_SCALING_V1/seed_20261215/CVAE_ARCHITECTURE_COMPATIBILITY_AUDIT.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "1b8753bfb17c7690ff678b817532c5a51c2d4f923b7cd2356f86d4cefe7be378"
+    },
+    "archive:MULTIMOTIF_MODULE29G_A100_SCALING_V1/seed_20261215/LOCKED_CONFIG.json": {
+      "bytes": 1969,
+      "path": "MULTIMOTIF_MODULE29G_A100_SCALING_V1/seed_20261215/LOCKED_CONFIG.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "eaed9984f6d23d84e1dd7c0492dacd0c05f174d8f64635f9ec2c89ad391b2723"
+    },
+    "archive:MULTIMOTIF_MODULE29G_A100_SCALING_V1/seed_20261215/PER_MOTIF_SCALING.csv": {
+      "bytes": 9051,
+      "path": "MULTIMOTIF_MODULE29G_A100_SCALING_V1/seed_20261215/PER_MOTIF_SCALING.csv",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "0e62d40ec172800677ba7fd22acff49414f908de94880d0c79bc284780700923"
+    },
+    "archive:MULTIMOTIF_MODULE29G_A100_SCALING_V1/seed_20261215/VERIFIED_BENCHMARK_CONTINUATION.py": {
+      "bytes": 24939,
+      "path": "MULTIMOTIF_MODULE29G_A100_SCALING_V1/seed_20261215/VERIFIED_BENCHMARK_CONTINUATION.py",
+      "role": "original Graph DiT continuation",
+      "root": "archive",
+      "sha256": "aebc85d08321589413f15d21ce8851f8992ce16abd096e35d349db4ec635d065"
+    },
+    "archive:MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/30A_CANONICALIZATION/MODULE21_NOVELTY_AUDIT.csv.gz": {
+      "bytes": 3036049,
+      "path": "MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/30A_CANONICALIZATION/MODULE21_NOVELTY_AUDIT.csv.gz",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "6388661763c69153da7378ba39a339dbcfe51d3cc26a9f6454b4d6a61188fe59"
+    },
+    "archive:MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/30A_CANONICALIZATION/SOURCE_CANONICALIZATION.csv.gz": {
+      "bytes": 1173044,
+      "path": "MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/30A_CANONICALIZATION/SOURCE_CANONICALIZATION.csv.gz",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "5e43e9dfb7a7cc598f6fe07b8fbb589c1b7f6df373cef9f26e47b994ff86635a"
+    },
+    "archive:MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/30B_CHEMICAL_QUALITY/QUALIFIED_MOLECULE_CHEMISTRY.csv.gz": {
+      "bytes": 1718546,
+      "path": "MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/30B_CHEMICAL_QUALITY/QUALIFIED_MOLECULE_CHEMISTRY.csv.gz",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "585bc1387f838a5f5e3540408b7df262ff13a4f5815feddada8f7ab57aa8a1c6"
+    },
+    "archive:MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/30D_GRAPHDIT_GUIDANCE/ALL_GUIDANCE_ATTEMPTS.csv.gz": {
+      "bytes": 58971,
+      "path": "MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/30D_GRAPHDIT_GUIDANCE/ALL_GUIDANCE_ATTEMPTS.csv.gz",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "79bcdadf6b91f2fbd27205459fb511bed629ea3de5aaddfcd93b7838de4cf329"
+    },
+    "archive:MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/30E_DECODER_ABLATION/ALL_DECODER_ATTEMPTS.csv.gz": {
+      "bytes": 400843,
+      "path": "MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/30E_DECODER_ABLATION/ALL_DECODER_ATTEMPTS.csv.gz",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "62f471575412041ef728d661e5eb381e713a76d9ca2435b589627aff5f38fedd"
+    },
+    "archive:MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/30F_INITIALIZATION_CONTROL/ALL_INITIALIZATION_ATTEMPTS.csv.gz": {
+      "bytes": 612243,
+      "path": "MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/30F_INITIALIZATION_CONTROL/ALL_INITIALIZATION_ATTEMPTS.csv.gz",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "b94e3edb5957dc52b0caea3664b00c2941a48f11c034888c14add17d96d61f1b"
+    },
+    "archive:MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/LOCKED_CONFIG.json": {
+      "bytes": 2339,
+      "path": "MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/LOCKED_CONFIG.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "1ba07244540493ef6d20796ad2c62c3177ce05690c136cccc81b99cffbf9e9da"
+    },
+    "archive:MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/MODULE30_FINAL_SCIENTIFIC_REPORT.json": {
+      "bytes": 5346,
+      "path": "MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/MODULE30_FINAL_SCIENTIFIC_REPORT.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "8997e43cd17a3206e6580b39bffa355c8a612122e866aeffc4693ffa8467cdb7"
+    },
+    "archive:MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/ORIGINAL_BENCHMARK_ATTEMPTS.csv.gz": {
+      "bytes": 1741831,
+      "path": "MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/ORIGINAL_BENCHMARK_ATTEMPTS.csv.gz",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "62d08f9ede11b3627e5eee205bf974d5a3ab2e6d994eba9e96c33af6141f9852"
+    },
+    "archive:MULTIMOTIF_PACKAGE_PREPROCESSING_V1/PREPROCESSING_graph_dataset.csv": {
+      "bytes": 42106893,
+      "path": "MULTIMOTIF_PACKAGE_PREPROCESSING_V1/PREPROCESSING_graph_dataset.csv",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "f0de2adee0bac9b18be240b594b71b9cc85b7dcd21648529716e2215bf030b2e"
+    },
+    "archive:MULTIMOTIF_PACKAGE_PREPROCESSING_V1/PREPROCESSING_manifest.json": {
+      "bytes": 3423,
+      "path": "MULTIMOTIF_PACKAGE_PREPROCESSING_V1/PREPROCESSING_manifest.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "dfecaa621777bc8a515b27ff9bc145ad4f7761b45f4e06ae8825e48e158799a4"
+    },
+    "archive:MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/_runtime/MODULE25_PATCHED_V4_EQUAL_BUDGET_BENCHMARK.py": {
+      "bytes": 162879,
+      "path": "MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/_runtime/MODULE25_PATCHED_V4_EQUAL_BUDGET_BENCHMARK.py",
+      "role": "patched executed REINVENT4 driver",
+      "root": "archive",
+      "sha256": "37b4f57c2a18e70f4a6ddb877a9cc5c6dceea410bcaa823ad3c98af3e463fe3a"
+    },
+    "archive:MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/STRICT_TOTAL_BUDGET_PER_TARGET_COMPARISON.csv": {
+      "bytes": 6057,
+      "path": "MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/STRICT_TOTAL_BUDGET_PER_TARGET_COMPARISON.csv",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "2d983528ee6b41d633095a69118c21f78af13b43df78f5774530c5ada2d8eee8"
+    },
+    "archive:MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/STRICT_TOTAL_BUDGET_PER_TARGET_COMPARISON.csv": {
+      "bytes": 5652,
+      "path": "MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/STRICT_TOTAL_BUDGET_PER_TARGET_COMPARISON.csv",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "e7497d190cb50c489e57a1481fb5886b979e7cd28f208db50327465fcfe90e5a"
+    },
+    "archive:MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/STRICT_TOTAL_BUDGET_PER_TARGET_COMPARISON.csv": {
+      "bytes": 5822,
+      "path": "MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/STRICT_TOTAL_BUDGET_PER_TARGET_COMPARISON.csv",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "efde146c0e1af8f98ba038c882ea1d23cc23e38132a98808a38b65fe1bb5214d"
+    },
+    "archive:MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/STRICT_TOTAL_BUDGET_PER_TARGET_COMPARISON.csv": {
+      "bytes": 5912,
+      "path": "MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/STRICT_TOTAL_BUDGET_PER_TARGET_COMPARISON.csv",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "de24cd8d354622213539e0cac34635188e107d4bbb35320d1a81c48881582e07"
+    },
+    "archive:MULTIMOTIF_STEP2_OPTIMIZER_DISTILLATION_ABLATION_V1/STEP2_PROTOCOL.json": {
+      "bytes": 2796,
+      "path": "MULTIMOTIF_STEP2_OPTIMIZER_DISTILLATION_ABLATION_V1/STEP2_PROTOCOL.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "a954cc17f8a8889be91664a5ff204f5ab6478f4109c8e87c0b9c548b2b01c53c"
+    },
+    "archive:MULTIMOTIF_STEP3_SHUFFLED_DECODER_CHEMICAL_ABLATION_V1/PROTOCOL_LOCK.json": {
+      "bytes": 1933,
+      "path": "MULTIMOTIF_STEP3_SHUFFLED_DECODER_CHEMICAL_ABLATION_V1/PROTOCOL_LOCK.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "7c758ea9b05db971baed5507c03eddb5772398de738e97b86d489262504d3df7"
+    },
+    "archive:MULTIMOTIF_STEP3_SHUFFLED_DECODER_CHEMICAL_ABLATION_V1/SIX_METHODS_MATCHED_ATTEMPTS.csv.gz": {
+      "bytes": 17204039,
+      "path": "MULTIMOTIF_STEP3_SHUFFLED_DECODER_CHEMICAL_ABLATION_V1/SIX_METHODS_MATCHED_ATTEMPTS.csv.gz",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "78a2a38465f6fc9d5445efe14fe638cf990fee4cdb9de5eb1780cea2669b5928"
+    },
+    "archive:MULTIMOTIF_STEP4C_OXO_THIO_MODULE14_ALIGNED_V2/STEP4_V2_COMMON.py": {
+      "bytes": 8006,
+      "path": "MULTIMOTIF_STEP4C_OXO_THIO_MODULE14_ALIGNED_V2/STEP4_V2_COMMON.py",
+      "role": "aligned O/S source",
+      "root": "archive",
+      "sha256": "f599458002f987560926e0e572edcf9e0feca726339939a467035e7786d6eae1"
+    },
+    "archive:MULTIMOTIF_STEP4D_OXO_THIO_MODULE21_ALIGNED_V2/STEP4D_PROTOCOL_LOCK.json": {
+      "bytes": 1547,
+      "path": "MULTIMOTIF_STEP4D_OXO_THIO_MODULE21_ALIGNED_V2/STEP4D_PROTOCOL_LOCK.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "3b37360259fb90f883b011baebc51ce39069e73cc97cf058e768859595d7f803"
+    },
+    "archive:MULTIMOTIF_STEP4D_OXO_THIO_MODULE21_ALIGNED_V2/STEP4D_ZINC_HELDOUT_MATCHED_ATTEMPTS.csv.gz": {
+      "bytes": 8885936,
+      "path": "MULTIMOTIF_STEP4D_OXO_THIO_MODULE21_ALIGNED_V2/STEP4D_ZINC_HELDOUT_MATCHED_ATTEMPTS.csv.gz",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "be823e71f69f65d77de743a18237f7052725e7e0250f222b273a2faaaf0643ae"
+    },
+    "archive:MULTIMOTIF_STEP4E_CHEMBL37_FROZEN_EXTERNAL_EVALUATION_V1/STEP4E_CHEMBL37_STRICT_EXTERNAL_MATCHED_ATTEMPTS.csv.gz": {
+      "bytes": 20501299,
+      "path": "MULTIMOTIF_STEP4E_CHEMBL37_FROZEN_EXTERNAL_EVALUATION_V1/STEP4E_CHEMBL37_STRICT_EXTERNAL_MATCHED_ATTEMPTS.csv.gz",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "a50a6b9e569441b42f8d4b0e3e17ad983daf4ae9c65dbbc34bb091e1bff183d1"
+    },
+    "archive:MULTIMOTIF_STEP4E_CHEMBL37_FROZEN_EXTERNAL_EVALUATION_V1/STEP4E_EXTERNAL_PROTOCOL_PREDECODE_LOCK.json": {
+      "bytes": 3122,
+      "path": "MULTIMOTIF_STEP4E_CHEMBL37_FROZEN_EXTERNAL_EVALUATION_V1/STEP4E_EXTERNAL_PROTOCOL_PREDECODE_LOCK.json",
+      "role": "locked settings or scientific provenance",
+      "root": "archive",
+      "sha256": "a1dc8a254892ca15f4a374c7e3af8c81fee5f3dac102121e5686b2d2fbf5772e"
+    },
+    "archive:MultiMotif_Final_Colab_Package.zip": {
+      "bytes": 751643,
+      "path": "MultiMotif_Final_Colab_Package.zip",
+      "role": "frozen extracted code bundle",
+      "root": "archive",
+      "sha256": "8bfbda66845de89d773617ccafe9d5b51d55d724febc1dd05461d82a8dfbe18e"
+    },
+    "archive:NCS_CHEMISTRY_MAIN_FIGURES_V2/Fig02_class_conditioning_and_chemical_space_chemical_descriptors.csv": {
+      "bytes": 516222,
+      "path": "NCS_CHEMISTRY_MAIN_FIGURES_V2/Fig02_class_conditioning_and_chemical_space_chemical_descriptors.csv",
+      "role": "main figure data",
+      "root": "archive",
+      "sha256": "f4b2ec1c3359ce237a659f8438f6f1cf9a26627d296df3f51d207314b0e05c88"
+    },
+    "archive:NCS_CHEMISTRY_MAIN_FIGURES_V2/Fig02_class_conditioning_and_chemical_space_per_target.csv": {
+      "bytes": 3383,
+      "path": "NCS_CHEMISTRY_MAIN_FIGURES_V2/Fig02_class_conditioning_and_chemical_space_per_target.csv",
+      "role": "main figure data",
+      "root": "archive",
+      "sha256": "0d65ba835c22c012823a00894eac12879808adc95e01b8d570f76c9d959bea91"
+    },
+    "archive:NCS_CHEMISTRY_MAIN_FIGURES_V2/Fig03_amortized_latent_point_recovery_chemical_fidelity.csv": {
+      "bytes": 531,
+      "path": "NCS_CHEMISTRY_MAIN_FIGURES_V2/Fig03_amortized_latent_point_recovery_chemical_fidelity.csv",
+      "role": "main figure data",
+      "root": "archive",
+      "sha256": "678f5bea533b76610f67929a1a74d366a92046d3d623271f2d81dcaebc32ddda"
+    },
+    "archive:NCS_CHEMISTRY_MAIN_FIGURES_V2/Fig03_amortized_latent_point_recovery_method_controls.csv": {
+      "bytes": 761,
+      "path": "NCS_CHEMISTRY_MAIN_FIGURES_V2/Fig03_amortized_latent_point_recovery_method_controls.csv",
+      "role": "main figure data",
+      "root": "archive",
+      "sha256": "1e4a38735d9b68a20d2bf33a7319475646ee193fecc4d0cda522d74d3d89d683"
+    },
+    "archive:NCS_CHEMISTRY_MAIN_FIGURES_V2/Fig03_amortized_latent_point_recovery_per_target.csv": {
+      "bytes": 2078,
+      "path": "NCS_CHEMISTRY_MAIN_FIGURES_V2/Fig03_amortized_latent_point_recovery_per_target.csv",
+      "role": "main figure data",
+      "root": "archive",
+      "sha256": "bc4083d4393fa3894519810a19a09a30fa7cd83ad2b5b229b35c92958dfec71f"
+    },
+    "archive:NCS_CHEMISTRY_MAIN_FIGURES_V3_OPTION03/Fig02.svg": {
+      "bytes": 81566,
+      "path": "NCS_CHEMISTRY_MAIN_FIGURES_V3_OPTION03/Fig02.svg",
+      "role": "historical figure",
+      "root": "archive",
+      "sha256": "b5733b288161565d13d8e00fbd5d06fab6dbc051aaa9b7969b929916ef21ee9a"
+    },
+    "archive:NCS_CHEMISTRY_MAIN_FIGURES_V3_OPTION03/Fig03.svg": {
+      "bytes": 78655,
+      "path": "NCS_CHEMISTRY_MAIN_FIGURES_V3_OPTION03/Fig03.svg",
+      "role": "historical figure",
+      "root": "archive",
+      "sha256": "cbcb5f8c38924c6d0cba3b7eedd3068928eedec82830f9792bef9a6be346aa6b"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS01.svg": {
+      "bytes": 64075,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS01.svg",
+      "role": "historical supplementary figure",
+      "root": "archive",
+      "sha256": "d469a1b50e3028a2c1e09048bfa8b9f171cf010553936ddb0e2b1aa13b863544"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS01_cardinality.csv": {
+      "bytes": 95,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS01_cardinality.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "d8fb777fff58174f2f8b06bfdcc155bac007a2825ab60b86779a5639d69dde0f"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS01_directional_overlap.csv": {
+      "bytes": 5178,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS01_directional_overlap.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "e27190569fad137da8614213819c830c9fe3660a86898ab49c36cf6ebaa091cf"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS01_motif_training.csv": {
+      "bytes": 619,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS01_motif_training.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "48e98cecbfb68fb452c4ddb2a1466f579651a38fc26c915197a6baab56b0da3d"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS02.svg": {
+      "bytes": 378421,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS02.svg",
+      "role": "historical supplementary figure",
+      "root": "archive",
+      "sha256": "e1a93e10389c23df1c2cfeb64d16d660e926d3a975be8b4ccc19475181513652"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS02_selected_molecules.csv": {
+      "bytes": 1050,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS02_selected_molecules.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "7e36e41865a1adca00e60319a11057817d349dbc9a662d3d9c3137e083a3a507"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS03.svg": {
+      "bytes": 47189,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS03.svg",
+      "role": "historical supplementary figure",
+      "root": "archive",
+      "sha256": "cd1dc8dc6a517b492e002d5c4969bf9c91d5d613def131f67c047f203fcee972"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS03_source.csv": {
+      "bytes": 5203,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS03_source.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "672f689f2ccd01e3a1ed68c1264928ef7bfb99ae819c825ddb0fcaae2a51b6de"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS04.svg": {
+      "bytes": 133335,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS04.svg",
+      "role": "historical supplementary figure",
+      "root": "archive",
+      "sha256": "0b5d091ae17422dc9596519719df308836b2b7d2202573f7e88f659bf8db6684"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS04_cosine_by_target.csv": {
+      "bytes": 509,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS04_cosine_by_target.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "ff04ac173ec669ac7dee5f868522ff2ff574de9f8eac1cbfcaa430e237b1c554"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS04_latent_per_attempt.csv": {
+      "bytes": 4673404,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS04_latent_per_attempt.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "fbaf7c0c01cf1da75100deac54c66dd6c65f732efabdad804302b581d9ea0a74"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS05.svg": {
+      "bytes": 41170,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS05.svg",
+      "role": "historical supplementary figure",
+      "root": "archive",
+      "sha256": "42492288365cdc6be12f26ea9a3c17910faabeb36f76f332546731ea523cb461"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS05_bootstrap.csv": {
+      "bytes": 531,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS05_bootstrap.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "678f5bea533b76610f67929a1a74d366a92046d3d623271f2d81dcaebc32ddda"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS05_target_fidelity.csv": {
+      "bytes": 775,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS05_target_fidelity.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "604069557c9d5456cb547862d97c60a1fd96013bc126082dc1aa1525d28d460d"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS06.svg": {
+      "bytes": 32569,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS06.svg",
+      "role": "historical supplementary figure",
+      "root": "archive",
+      "sha256": "e28de937fa434b03f179ad963728b61354c9ff94c0571eefec84ac911656d072"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS06_comparisons.csv": {
+      "bytes": 439,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS06_comparisons.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "a9ebf2115ac680f00dbe7f2698e3fd0ddf610aebfb3a896c529ecd31a0724970"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS06_per_target.csv": {
+      "bytes": 5203,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS06_per_target.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "672f689f2ccd01e3a1ed68c1264928ef7bfb99ae819c825ddb0fcaae2a51b6de"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS07.svg": {
+      "bytes": 39647,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS07.svg",
+      "role": "historical supplementary figure",
+      "root": "archive",
+      "sha256": "0223f2e6206ae3a85671305e4a18d53caf87cd79185eae8d4832b940b636ebcf"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS07_fits.csv": {
+      "bytes": 539,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS07_fits.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "11d8c5173870bce203ebabe94f10d9ab618ddae500ee23dced038916af94044f"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS07_generation.csv": {
+      "bytes": 7257,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS07_generation.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "fbe357feb74281b99a973574d60793febffeafbb78f31f1e30f29f1adcd2cb6c"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS07_latent.csv": {
+      "bytes": 820,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS07_latent.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "6ef5b017907796168f9f1cded390a85cf8d4456b4f47ebd763a17e3361e95b50"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS08.svg": {
+      "bytes": 41080,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS08.svg",
+      "role": "historical supplementary figure",
+      "root": "archive",
+      "sha256": "3f0b1e2bd8f08a7a72200c2dc891665c524944f25a0fe5d8f0438693ddaa03bd"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS08_per_target_5000.csv": {
+      "bytes": 8032,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS08_per_target_5000.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "ed3cfd021f00f3ed5aa82fa58f1a3951cce71e4889b835700c0fb1bad931fe6c"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS09.svg": {
+      "bytes": 40643,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS09.svg",
+      "role": "historical supplementary figure",
+      "root": "archive",
+      "sha256": "a07fb52f2b6e27614b01f377e3ccc2c39113fd009603051a6febf484ead30cbd"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS09_external_coverage.csv": {
+      "bytes": 471,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS09_external_coverage.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "138e08259fd8cf7099aa5688fc9421a163ccff366b8401f542b77343c6e52602"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS09_os_support.csv": {
+      "bytes": 1154,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS09_os_support.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "b8a7d15ba1189d82b660c660cbb2848beab16b46c64c7673589ccbfa83ec08a2"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS10.svg": {
+      "bytes": 37670,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS10.svg",
+      "role": "historical supplementary figure",
+      "root": "archive",
+      "sha256": "785a8d502b4d0398bed3515277c208a57d85ee499f03b8472e490858c224d072"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS10_baseline_effects.csv": {
+      "bytes": 1570,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS10_baseline_effects.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "864d29febacd20df80193347953b5f82c96eebf354337a77a74bd1a1c4da4b41"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS10_source.csv": {
+      "bytes": 6352,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS10_source.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "333c81bac3cd6b371e8559cbb3779f7429205b3e0a4cbedb7a5bd7c3b1f40f88"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS11.svg": {
+      "bytes": 48070,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS11.svg",
+      "role": "historical supplementary figure",
+      "root": "archive",
+      "sha256": "087352e9e89891073e5f98ca644e292e1f571657a70e5aff79aa081fd6600bb6"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS11_anchor_reservoir.csv": {
+      "bytes": 471,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS11_anchor_reservoir.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "138e08259fd8cf7099aa5688fc9421a163ccff366b8401f542b77343c6e52602"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS11_external.csv": {
+      "bytes": 6201,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS11_external.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "2f064e63bb67e99af56dbbe5bfe2ecb2e505c106fa3ad5a8d9717df5bbb03be3"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS12.svg": {
+      "bytes": 35840,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS12.svg",
+      "role": "historical supplementary figure",
+      "root": "archive",
+      "sha256": "6166489bc45b53fba90be9c9a3badbe0cf4c34d7a9adfd2e8b2194f033482c55"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS12_aza_training.csv": {
+      "bytes": 42225,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS12_aza_training.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "5fea0f1e8abaab0f886883b955012a90d72315c75c7ef795b2cedd8ac15dcae9"
+    },
+    "archive:NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS12_os_adaptation.csv": {
+      "bytes": 2822,
+      "path": "NCS_SUPPLEMENTARY_CHEMISTRY_REVISED/FigS12_os_adaptation.csv",
+      "role": "supplementary figure data",
+      "root": "archive",
+      "sha256": "084273b4915f0b512b9500ecfc98ab8f97e13492118e187e0d63d2acdb0e96a8"
+    },
+    "archive:STEP1_3Seed_PerSeed_Results_Confirmed.csv": {
+      "bytes": 754,
+      "path": "STEP1_3Seed_PerSeed_Results_Confirmed.csv",
+      "role": "primary experimental record",
+      "root": "archive",
+      "sha256": "f946a39352766111463775a49b87a88a2d2b8c750868da391486fa5c266dc1cc"
+    },
+    "archive:structural_control_extension.py": {
+      "bytes": 260758,
+      "path": "structural_control_extension.py",
+      "role": "original structural-control source",
+      "root": "archive",
+      "sha256": "1581c9af81af5940d4471be44e24cc5f2fce3d4adff9d484f4f47539fde3e82a"
+    },
+    "figure1:assets/conformers/common_origin.sdf": {
+      "bytes": 1525,
+      "path": "assets/conformers/common_origin.sdf",
+      "role": "selected display conformer",
+      "root": "figure1",
+      "sha256": "6e950803aaafaaf3246455b4459f13dc4b1e44f1545b21ddbf15eceb6d673bf5"
+    },
+    "figure1:assets/conformers/source_1.sdf": {
+      "bytes": 2276,
+      "path": "assets/conformers/source_1.sdf",
+      "role": "selected display conformer",
+      "root": "figure1",
+      "sha256": "ec4dbbb1869538147c7712363ffa3b7c099401ffbb3bc8e0525f75becd4d5eba"
+    },
+    "figure1:assets/conformers/source_2.sdf": {
+      "bytes": 1583,
+      "path": "assets/conformers/source_2.sdf",
+      "role": "selected display conformer",
+      "root": "figure1",
+      "sha256": "fd3766adcf517102abc6cf0da7abe5ebf0f1abea123b7ef4738054feb3ed6cac"
+    },
+    "figure1:assets/conformers/student_1.sdf": {
+      "bytes": 2337,
+      "path": "assets/conformers/student_1.sdf",
+      "role": "selected display conformer",
+      "root": "figure1",
+      "sha256": "e6971efcc3192f60a04c1094953449ca9caa8d2b372334f10e161cddbb872cf5"
+    },
+    "figure1:assets/conformers/student_2.sdf": {
+      "bytes": 1616,
+      "path": "assets/conformers/student_2.sdf",
+      "role": "selected display conformer",
+      "root": "figure1",
+      "sha256": "34e6310c578a3dd52b4627210741158d7f801b5a1e230e9c5b1675474650e6cd"
+    },
+    "figure1:assets/molecules_3d_publication/common_origin.png": {
+      "bytes": 155629,
+      "path": "assets/molecules_3d_publication/common_origin.png",
+      "role": "PyMOL ray-trace",
+      "root": "figure1",
+      "sha256": "b91fa770d2cda3f28c73a8cfaeaf4091f7ed7475c101dd4ff9cce04de507f383"
+    },
+    "figure1:assets/molecules_3d_publication/source_1.png": {
+      "bytes": 199335,
+      "path": "assets/molecules_3d_publication/source_1.png",
+      "role": "PyMOL ray-trace",
+      "root": "figure1",
+      "sha256": "208a10fe61846ce6ce8919b201797a777dea1935676a1f58505a871f366c8a68"
+    },
+    "figure1:assets/molecules_3d_publication/source_2.png": {
+      "bytes": 145806,
+      "path": "assets/molecules_3d_publication/source_2.png",
+      "role": "PyMOL ray-trace",
+      "root": "figure1",
+      "sha256": "82bff270cc8b371df136adc74f531bac6c38d54561f9dcce45c2d4e7efea75fa"
+    },
+    "figure1:assets/molecules_3d_publication/student_1.png": {
+      "bytes": 203668,
+      "path": "assets/molecules_3d_publication/student_1.png",
+      "role": "PyMOL ray-trace",
+      "root": "figure1",
+      "sha256": "33642dd55f854214d5eaf13f68c24fe1619bb663b3e101fc55fd30c5c424947b"
+    },
+    "figure1:assets/molecules_3d_publication/student_2.png": {
+      "bytes": 140133,
+      "path": "assets/molecules_3d_publication/student_2.png",
+      "role": "PyMOL ray-trace",
+      "root": "figure1",
+      "sha256": "120b395c3d7af6e83fccb094018b62202c1f2907d40d8fa9de6743e9347cb108"
+    },
+    "figure1:assets/source_graph_8031.npz": {
+      "bytes": 786,
+      "path": "assets/source_graph_8031.npz",
+      "role": "local Figure 1 evidence",
+      "root": "figure1",
+      "sha256": "2827e6b68a832ed204f9c8b3f3866808f0126e5ffe6755f0620e05f49363f430"
+    },
+    "figure1:outputs/Figure1_Final.pdf": {
+      "bytes": 978107,
+      "path": "outputs/Figure1_Final.pdf",
+      "role": "local Figure 1 evidence",
+      "root": "figure1",
+      "sha256": "e77694bd5532c3b9283e7ad22263dda1dc5ed7f18b15e896ed8148986418da1f"
+    },
+    "figure1:outputs/Figure1_Final.png": {
+      "bytes": 1609108,
+      "path": "outputs/Figure1_Final.png",
+      "role": "local Figure 1 evidence",
+      "root": "figure1",
+      "sha256": "87197b0e9c0c2ab09813793f31aeaa3f32859829b5c27719eb8eb7eb3c1d2957"
+    },
+    "figure1:outputs/Figure1_Final.svg": {
+      "bytes": 1956031,
+      "path": "outputs/Figure1_Final.svg",
+      "role": "local Figure 1 evidence",
+      "root": "figure1",
+      "sha256": "43c9ea8b8fb46e5966904d19adc3b82442b97c074a38595454f63c4e3a459f1b"
+    },
+    "figure1:outputs/Figure1_Final.tiff": {
+      "bytes": 3156392,
+      "path": "outputs/Figure1_Final.tiff",
+      "role": "local Figure 1 evidence",
+      "root": "figure1",
+      "sha256": "b09828459f1afc9cced6b4ddfa21d167d17b36aa18135e0ef7614b60a09b56ba"
+    },
+    "figure1:provenance/conformer_generation.csv": {
+      "bytes": 1874,
+      "path": "provenance/conformer_generation.csv",
+      "role": "local Figure 1 evidence",
+      "root": "figure1",
+      "sha256": "500aca032d26f66ed38f414d7efdc8789793e2dc79df4dbb2fbe5e1fe6c9bf96"
+    },
+    "figure1:provenance/figure_integrity.json": {
+      "bytes": 9438,
+      "path": "provenance/figure_integrity.json",
+      "role": "local Figure 1 evidence",
+      "root": "figure1",
+      "sha256": "36fe4a9c0de6af2c996c268ae4b41bb3301889b95f934582a093f2c281b4c375"
+    },
+    "figure1:provenance/molecular_identities.csv": {
+      "bytes": 6095,
+      "path": "provenance/molecular_identities.csv",
+      "role": "local Figure 1 evidence",
+      "root": "figure1",
+      "sha256": "564668ba5cbeff114e4e54f25d074efed75007ac0e133c1f5be686437cd6bdea"
+    },
+    "figure1:provenance/source_manifest.json": {
+      "bytes": 7101,
+      "path": "provenance/source_manifest.json",
+      "role": "local Figure 1 evidence",
+      "root": "figure1",
+      "sha256": "447db3a2b4764c43c8f81f2fdf3ac5319646993694fd3995fdca64dbbfdff55c"
+    },
+    "figure1:scripts/make_figure1.py": {
+      "bytes": 29830,
+      "path": "scripts/make_figure1.py",
+      "role": "local Figure 1 evidence",
+      "root": "figure1",
+      "sha256": "56f7c2b395fd1c1209bf3a003d0ca68dcc4f5ad38e3a3fb9491e11794c820b96"
+    },
+    "figure1:scripts/rebuild.sh": {
+      "bytes": 414,
+      "path": "scripts/rebuild.sh",
+      "role": "local Figure 1 evidence",
+      "root": "figure1",
+      "sha256": "9b17659f9113f334e5a99152c9a29d5b429e11fed0f0951cf0a85a40f629da53"
+    },
+    "figure1:scripts/render_molecules.py": {
+      "bytes": 23352,
+      "path": "scripts/render_molecules.py",
+      "role": "local Figure 1 evidence",
+      "root": "figure1",
+      "sha256": "1d663ea4b3ebe7b7308ddac220fbe9fe844ab6f0be9c930a4601ecac7ca6fd0b"
+    },
+    "raw-zinc:zinc_ring_descriptors.csv": {
+      "path": "zinc_ring_descriptors.csv",
+      "role": "original ZINC input CSV",
+      "root": "raw-zinc",
+      "sha256": "a0de95420e3ef06505d7b8558a1bf00a4e09d5e48ea4db5cafb91231a31d2f60"
+    },
+    "workspace:NCS_MultiMotif_Manuscript_Results_Figure_First_Revised.docx": {
+      "bytes": 1405329,
+      "path": "NCS_MultiMotif_Manuscript_Results_Figure_First_Revised.docx",
+      "role": "authorized local historical manuscript evidence",
+      "root": "workspace",
+      "sha256": "b406b5ade64ccc2c3f1608f91763778daa11a2c455c4281a8e725bfae7e64050"
+    },
+    "workspace:NCS_MultiMotif_SI_NCS_Submission_Formatted.docx": {
+      "bytes": 4965619,
+      "path": "NCS_MultiMotif_SI_NCS_Submission_Formatted.docx",
+      "role": "authorized local historical manuscript evidence",
+      "root": "workspace",
+      "sha256": "c370e10fd664ae1137832b8eef7d1d0c455effa894f4046de6f1d302204c59cc"
+    }
+  },
+  "schema_version": 1
+}
