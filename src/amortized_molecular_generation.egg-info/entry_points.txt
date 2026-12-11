@@ -1,0 +1,2 @@
+[console_scripts]
+amortized-molgen = amortized_molgen.cli:main

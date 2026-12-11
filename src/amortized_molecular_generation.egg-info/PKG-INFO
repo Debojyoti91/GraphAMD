@@ -1,0 +1,108 @@
+Metadata-Version: 2.4
+Name: amortized-molecular-generation
+Version: 0.1.0
+Summary: Research software for property-guided aza-heterocycle generation and archival analyses
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE.PROPOSED.md
+Requires-Dist: numpy>=1.24
+Requires-Dist: pandas>=2
+Requires-Dist: rdkit>=2025.3.1
+Provides-Extra: training
+Requires-Dist: torch>=2.2; extra == "training"
+Requires-Dist: scikit-learn>=1.3; extra == "training"
+Provides-Extra: benchmarks
+Requires-Dist: torch>=2.2; extra == "benchmarks"
+Requires-Dist: torch-molecule==0.2.1; extra == "benchmarks"
+Provides-Extra: visualization
+Requires-Dist: matplotlib>=3.8; extra == "visualization"
+Requires-Dist: pillow>=10; extra == "visualization"
+Requires-Dist: contourpy>=1.2; extra == "visualization"
+Requires-Dist: fonttools>=4.49; extra == "visualization"
+Provides-Extra: development
+Requires-Dist: pytest>=8; extra == "development"
+Requires-Dist: pytest-cov>=5; extra == "development"
+Requires-Dist: ruff>=0.9; extra == "development"
+Requires-Dist: build>=1; extra == "development"
+Requires-Dist: twine>=5; extra == "development"
+Requires-Dist: torch>=2.2; extra == "development"
+Requires-Dist: scikit-learn>=1.3; extra == "development"
+Dynamic: license-file
+
+# Amortized molecular generation
+
+Research software for **Structural controllability and molecular novelty in property-guided de novo generation of drug-like aza-heterocycles**.
+
+A shared conditional graph variational autoencoder (CVAE) represents molecules for ten overlapping aza-heterocycle requests. An offline ensemble of surrogate rankers guides bounded optimization of class-associated latent starts. A residual MLP learns the teacher’s endpoint corrections and applies them in a single forward pass. The same decoder converts either endpoint to atom and bond probabilities, and the selected ring-first reconstruction builds candidate molecules for chemical evaluation.
+
+The latest Figure 1 shows the archived molecular graphs, encoded request, offline teacher search, student fit, and online qualification. The teacher landscape illustrates the optimization procedure. Its surface and trajectory are schematic. The separate prototype-assisted pathway in Figure 1 and Figure 5 tests whether a common origin can serve ten different single-class requests. Its result uses donor lookup and a FiLM-adapted decoder.
+
+## Install and try the chemistry interface
+
+```sh
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -e .
+```
+
+```python
+from amortized_molgen.chemistry.identity import get_molecule
+from amortized_molgen.chemistry.preprocessing import (
+    motif_labels_from_summary,
+    motif_summary_from_mol,
+)
+
+molecule = get_molecule("n1cnccc1")
+labels = motif_labels_from_summary(motif_summary_from_mol(molecule))
+print([motif for motif, present in labels.items() if present])
+```
+
+Use `.[training]` for PyTorch and the original model interfaces, `.[visualization]` for plotting, `.[benchmarks]` for the Graph DiT dependency, and `.[development]` for the test and build stack. Normal installation uses no research archive or model weights.
+
+On macOS arm64 with Python 3.11, use `python -m pip install 'rdkit==2025.9.6' -e .` for ordinary use. Use the recorded conda-forge RDKit 2026.09.3 build for historical chemistry. The PyPI 2026.9.3 wheel fails Murcko scaffold extraction on the tested macOS builds. [Environment compatibility and installation instructions](reproducibility/ENVIRONMENT_COMPATIBILITY.md).
+
+## Checkpoint-based generation
+
+With authorized copies of the frozen epoch-three CVAE, Module 21 student, target normalization and graph-eligible source CSV, run:
+
+```sh
+python -m pip install -e ".[training]"
+python examples/generate_from_starts.py \
+  --cvae "$CVAE_CHECKPOINT" --student "$MLP_CHECKPOINT" \
+  --normalization "$TARGET_NORMALIZATION" --starts "$STARTS_NPY" \
+  --source "$SOURCE_GRAPHS" --request pyrimidine --output outputs/attempts.jsonl
+```
+
+`STARTS_NPY` is a NumPy `(N, 128)` array of base coordinates. The example applies the historical student and reconstruction to the supplied starts. Use the recorded target-associated bank with the locked initialization settings for historical generation. It emits one qualification record per attempt, including invalid outputs. The scientific analyses deduplicate by canonical identity within each request.
+
+## Qualification and interpretation
+
+| Quantity | Operational meaning |
+| --- | --- |
+| Chemical validity | Successful sanitization and molecular representation |
+| Motif compliance | The requested predicate is present in a valid product |
+| Drug-likeness | QED ≥ 0.25, molecular weight ≤ 500 Da, logP ≤ 5, HBD ≤ 5, and HBA ≤ 10 |
+| Exact source-relative novelty | Canonical graph identity is absent from the graph-eligible ZINC reference |
+| Distinct qualified yield | Valid, motif-compliant, drug-like and source-novel identities counted once per request and divided by all attempts |
+| Scaffold richness | Number of distinct Bemis–Murcko scaffolds within the stated scope |
+| Donor-relative novelty | Product identity is absent from the union of the prototype donor banks |
+| Productivity | Distinct qualified output per minute within the stated timing boundary |
+
+The historical model uses a non-isomeric graph identity. A later restandardization audit reduces the historical student’s within-request count from 9,331 to 9,330. PAINS, Brenk and synthetic accessibility are secondary diagnostics. These computed criteria provide no evidence of biological efficacy, synthesis success or safety.
+
+## Reproduce and test
+
+Mode A reads an authorized local archive and reaggregates row-level outcomes. Mode B uses the original compatible models, input data and runtime. See the [reproduction guide](reproducibility/REPRODUCTION_GUIDE.md) for both modes, checkpoint checksums, archive layouts, figure and table commands, and runtime boundaries.
+
+```sh
+amortized-molgen audit "$AMG_ARCHIVE_ROOT" --output outputs/scientific-results.json
+python -m pip install -e ".[development,visualization]"
+python -m pytest tests/unit tests/integration -v
+python -m pytest tests/regression -v
+```
+
+The regression suite uses the archive when `AMG_ARCHIVE_ROOT` is set. The Graph DiT A100 comparison, REINVENT4 equal-total scaling, and REINVENT4 three-seed online comparison use separate protocols. Their budgets and timing scopes are documented in the [benchmark notes](docs/benchmarks.md).
+
+The [release checklist](reproducibility/RELEASE_CHECKLIST.md) records the remaining archival and approval requirements. The [test report](reproducibility/TEST_REPORT.md) and [regression results](reproducibility/SCIENTIFIC_REGRESSION_REPORT.json) report the local verification. See [CITATION.cff](CITATION.cff) for draft software citation metadata and [software citations](reproducibility/SOFTWARE_CITATIONS.md) for dependencies and methods.
+
+Research archives, draft manuscripts, checkpoint weights, and rendered publication assets are accessed locally from authorized copies. A public software license and data release require author approval.

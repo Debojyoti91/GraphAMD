@@ -1,0 +1,118 @@
+{
+  "dataset": {
+    "identities": 93814,
+    "rows": 93814,
+    "motif_positive": 44700,
+    "multi_motif": 26771
+  },
+  "matched_generation": {
+    "baseline_bank_std_jitter": {
+      "attempts": 50000,
+      "valid": 49998,
+      "motif_hits": 16069,
+      "qualified": 8719,
+      "qualified_scaffolds": 4407
+    },
+    "direct_residual_mlp": {
+      "attempts": 50000,
+      "valid": 49997,
+      "motif_hits": 16901,
+      "qualified": 9331,
+      "qualified_scaffolds": 4758
+    },
+    "optimized_bank_jitter_teacher": {
+      "attempts": 50000,
+      "valid": 49999,
+      "motif_hits": 16814,
+      "qualified": 9296,
+      "qualified_scaffolds": 4754
+    },
+    "residual_cfm_student": {
+      "attempts": 50000,
+      "valid": 50000,
+      "motif_hits": 16764,
+      "qualified": 9089,
+      "qualified_scaffolds": 4618
+    }
+  },
+  "canonicalization": {
+    "audited_source_identities": 93814,
+    "source_identity_changes": 15,
+    "historical_qualified": 9331,
+    "audited_qualified": 9330,
+    "historical_novel_attempts_now_source_members": 0
+  },
+  "graphdit": {
+    "CVAE_MLP": {
+      "attempts": 25000,
+      "qualified": 6737,
+      "generation_seconds": 145.67274844200813,
+      "screening_seconds": 82.43346920299325,
+      "qualified_per_minute_generation": 2774.849821419541,
+      "qualified_per_minute_end_to_end": 1772.0691885263825
+    },
+    "Graph_DiT": {
+      "attempts": 25000,
+      "qualified": 6744,
+      "generation_seconds": 4261.393035144004,
+      "screening_seconds": 43.13118050500202,
+      "qualified_per_minute_generation": 94.95486491457274,
+      "qualified_per_minute_end_to_end": 94.00342052414061
+    }
+  },
+  "chemical_characterization": {
+    "CVAE_MLP": {
+      "within_request_distinct_products": 6737,
+      "globally_distinct_products": 5782,
+      "median_max_source_tanimoto": 0.324324,
+      "median_sa": 3.101316
+    },
+    "Graph_DiT": {
+      "within_request_distinct_products": 6744,
+      "globally_distinct_products": 6598,
+      "median_max_source_tanimoto": 0.463415,
+      "median_sa": 3.665629
+    }
+  },
+  "reconstruction": {
+    "plain_argmax": {
+      "attempts": 5000,
+      "valid": 363,
+      "validity_pct": 7.26
+    },
+    "ringfirst": {
+      "attempts": 5000,
+      "valid": 4942,
+      "validity_pct": 98.84
+    }
+  },
+  "common_origin": {
+    "attempts": 5000,
+    "origins": 500,
+    "motif_compliance_pct": 90.3,
+    "donor_novel_hit_pct": 4.4,
+    "all_ten_origins": 185,
+    "selected_origin": 30082,
+    "selected_exact_products": 10
+  },
+  "source_positivity": {
+    "module21_heldout": {
+      "source_positive": 50000,
+      "source_negative": 0
+    },
+    "module26_crossed": {
+      "A_fixed_CVAE": {
+        "source_positive": 27562,
+        "source_negative": 22438
+      },
+      "B_fixed_MLP": {
+        "source_positive": 27562,
+        "source_negative": 22438
+      },
+      "C_transport_MLP": {
+        "source_positive": 27562,
+        "source_negative": 22438
+      }
+    }
+  }
+}

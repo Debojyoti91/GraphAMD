@@ -1,0 +1,8 @@
+include CHANGELOG.md CONTRIBUTING.md environment.yml
+recursive-include configs *.json
+recursive-include docs *.md
+recursive-include reproducibility *.md *.csv *.json
+include reproducibility/original_colab/*.py.txt
+include scripts/probe_rdkit_murcko.py scripts/replay_original_figures.py scripts/reproduce_figures.sh scripts/verify_artifacts.py
+recursive-include tests *.py *.json *.md
+recursive-include examples *.py

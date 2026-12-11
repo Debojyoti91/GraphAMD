@@ -1,0 +1,42 @@
+{
+  "source": {
+    "standardization": "cleanup_parent_uncharge",
+    "graph_identity": "non-isomeric SMILES",
+    "maximum_atoms": 37,
+    "atom_channels": 13,
+    "bond_channels": 5
+  },
+  "cvae": {
+    "training_seed": 42,
+    "selected_epoch": 3,
+    "latent_dimensions": 128,
+    "checkpoint_sha256": "9964de394e84b996718c18e7c1105c4c8c0a64de59d8d381715278559075202c"
+  },
+  "student": {
+    "checkpoint_sha256": "60c41fd7d6fa45f2d5f9198ff61ccbf73d43fb8ede9a6073d23e7e272399d9c5",
+    "blend_alpha": 1.0
+  },
+  "reconstruction": {
+    "threshold": 0.5,
+    "decode_mode": "patched_arom1_ringfirst",
+    "budget_mode": "atom_count",
+    "budget_multiplier": 1.0
+  },
+  "teacher": {
+    "jitter_scale": 0.15,
+    "ranker_ensemble_size": 3,
+    "candidate_count": 16,
+    "maximum_correction_rms": 0.1,
+    "gradient_steps": 8,
+    "gradient_step_size": 0.025,
+    "candidate_local_scales": [0.025, 0.05, 0.075, 0.1]
+  },
+  "graphdit": {
+    "selected_epoch": 60,
+    "checkpoint_sha256": "763a1b4fec8ae73baf1fb8a0a0542d8b2b9c99e15409ce9ca686373b54127d3d",
+    "diffusion_steps": 500,
+    "guidance": 2.0,
+    "restore_training_timestep_scale": true,
+    "batch_size": 100
+  }
+}
