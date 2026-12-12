@@ -2,6 +2,7 @@
 
 ## 0.2.0
 
+- Adopted GraphAMD (Graph-based Amortized Molecular Design) as the software name, with `graphamd` for installation, Python imports and command-line use. Kept the `amortized_molgen` namespace and `amortized-molgen` command.
 - Added the archive-independent JSON workflow and Python API for CSV preprocessing, CVAE training, surrogate fitting, bounded teacher optimization, residual training, generation and evaluation.
 - Added configurable ordered motif and property registries, graph vocabularies, partitioned latent banks and portable, restricted-load checkpoints.
 - Added explicit novelty references and evaluation that retains every attempt.

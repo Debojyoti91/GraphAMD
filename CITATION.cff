@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use GraphAMD, please cite this software release."
+title: "GraphAMD (Graph-based Amortized Molecular Design)"
+type: software
+authors:
+  - family-names: Das
+    given-names: Debojyoti
+version: 0.2.0
+repository-code: "https://github.com/Debojyoti91/amortized-molecular-generation"

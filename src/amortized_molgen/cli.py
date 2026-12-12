@@ -1,4 +1,4 @@
-"""Archive-independent molecular generation and historical reproduction."""
+"""GraphAMD molecular generation and historical reproduction."""
 
 from __future__ import annotations
 
@@ -188,7 +188,7 @@ def main(argv=None) -> None:
     except ModuleNotFoundError as exc:
         if exc.name == "torch":
             parser.error(
-                "Install amortized-molecular-generation[training] for model commands"
+                "Install graphamd[training] for model commands"
             )
         raise
     except (ValueError, OSError, RuntimeError, FloatingPointError) as exc:

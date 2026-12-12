@@ -1,6 +1,6 @@
-# Historical manuscript artifacts for Zenodo
+# GraphAMD historical manuscript artifacts for Zenodo
 
-The deposit is staged for author review. Its DOI and distribution terms are pending. The software release and general-purpose CSV workflow are available independently of this data bundle.
+The historical deposit accompanying GraphAMD (Graph-based Amortized Molecular Design) is staged for author review. Its DOI and distribution terms are pending. The software release and general-purpose CSV workflow are available independently of this data bundle.
 
 The staging manifest lists the verified research files in their historical archive-relative paths. The five core files total 296,484,781 bytes and match the SHA-256 digests in the [historical artifact manifest](../reproducibility/ARTIFACT_MANIFEST.json) from commit `307a039`.
 
@@ -23,5 +23,5 @@ python scripts/verify_artifacts.py \
   --manifest "$AMG_ARCHIVE_ROOT/ARTIFACT_MANIFEST.json" \
   --archive "$AMG_ARCHIVE_ROOT"
 
-amortized-molgen reproduce "$AMG_ARCHIVE_ROOT" --analysis common_origin
+graphamd reproduce "$AMG_ARCHIVE_ROOT" --analysis common_origin
 ```
