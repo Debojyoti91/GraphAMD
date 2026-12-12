@@ -1,12 +1,12 @@
-# Train a generator from your own dataset
+# Train GraphAMD from your own dataset
 
 Install with `python -m pip install '.[training]'` from a source checkout. The [worked JSON configuration](../examples/general-purpose/config.json) uses a 30-molecule illustrative dataset and an 8-dimensional latent space. Its measurements are synthetic. All paths in the configuration resolve relative to the JSON file.
 
 ```sh
-amortized-molgen run --config examples/general-purpose/config.json
+graphamd run --config examples/general-purpose/config.json
 ```
 
-Use the following stages to fit and inspect the models independently. They share the configuration and its `workdir`.
+Use `graphamd run --config config.json` with your own configuration. The individual stages share the configuration and its `workdir`. The legacy `amortized-molgen` command also accepts these stages and options.
 
 | CLI command | Main files in the working directory |
 | --- | --- |
@@ -58,7 +58,7 @@ The built-in properties are `mw`, `logp`, `qed`, `hbd`, `hba`, `tpsa` and `heavy
 ## Python API
 
 ```python
-from amortized_molgen.workflow import (
+from graphamd.workflow import (
     evaluate, generate, load_checkpoint, load_config, optimize, preprocess,
     train_cvae, train_student, train_surrogates,
 )
