@@ -1,0 +1,8 @@
+Claim,Evidence already recorded,Interpretive boundary
+One model for ten nitrogen-heterocycle requests,"One CVAE, one shared graph decoder and direct condition-indexed MLP across ten predefined targets",Does not prove arbitrary unseen categories or hard motif preservation
+Multiple requests within shared inference machinery,Batched latent student accepts different target indices; same decoder parameters used for all classes,Heterogeneous full-decoder batch time not separately measured
+High-throughput correction,latent endpoint-refinement benchmark up to 1.58 million latent MLP corrections/s,Not chemically decoded molecules/s
+Near-linear measured molecular generation,generation/readout timing study four budgets; linear-fit R²=0.99959,Fixed tested graph bounds; not asymptotic proof or class-count scaling
+Online advantage versus REINVENT4,"5.30-fold paired time speedup at 5,000 calls; 2.54-fold productivity in three-seed runs",REINVENT4 has greater qualified yield per nominal call; training excluded
+Portability beyond original nitrogen-heterocycle vocabulary,Partial oxygen/sulfur CVAE adaptation and frozen scaffold-disjoint ChEMBL37 study,Not zero-shot; random controls weaken superiority claims
+Published other-model throughput context,MoLeR 34.2 molecules/s K80; cG-SchNet 9 ms/structure A100,"Different tasks, chemical sizes, screening, hardware and timing units"

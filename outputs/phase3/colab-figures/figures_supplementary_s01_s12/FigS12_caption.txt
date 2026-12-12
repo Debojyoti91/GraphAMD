@@ -1,0 +1,1 @@
+Original ten-condition CVAE and later oxygen/sulfur model adaptation. Each panel plots the objective saved in the executed training history; the loss weights and validation definitions differ between models. The 192/200 decoder audit should appear in a supplementary reproducibility table rather than as an uninformative bar plot.

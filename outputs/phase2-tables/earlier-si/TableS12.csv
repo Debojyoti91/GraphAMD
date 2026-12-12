@@ -1,0 +1,9 @@
+Method,Distinct qualified molecules (n),Distinct qualified molecules (% of attempts),Raw chemically qualified hits (%)
+Unoptimized anchor,"3,562",7.124,24.142
+Direct residual MLP,"3,837",7.674,24.984
+Optimization teacher,"3,894",7.788,24.812
+"Random perturbation, replicate 1","4,016",8.032,23.970
+"Random perturbation, replicate 2","4,052",8.104,23.930
+"Random perturbation, replicate 3","4,054",8.108,24.060
+Target-mean control,"3,593",7.186,23.998
+Shuffled-label MLP,"3,621",7.242,23.892

@@ -1,0 +1,8 @@
+Comparison (distinct qualified rate),Mean gain (pp),Bootstrap 95% CI (pp),Exact sign-flip P,Targets improved
+Optimization teacher − baseline,+1.154,+0.662 to +1.704,0.00195,10/10
+Direct MLP − baseline,+1.224,+0.736 to +1.764,0.00195,10/10
+Residual CFM − baseline,+0.740,+0.372 to +1.110,0.00781,8/10 (1 tied)
+Direct MLP − residual CFM,+0.484,+0.220 to +0.756,0.00977,9/10
+Direct MLP − optimization teacher,+0.070,−0.020 to +0.166,0.22070,6/10
+Direct MLP − shuffled MLP,+0.878,+0.504 to +1.274,0.00195,10/10
+Direct MLP − target-mean correction,+0.844,+0.504 to +1.236,0.00195,10/10

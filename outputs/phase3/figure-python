@@ -1,0 +1,2 @@
+#!/bin/sh
+exec .venv-phase2-historical/bin/python -m coverage run --append --branch --source=amortized_molgen "$@"

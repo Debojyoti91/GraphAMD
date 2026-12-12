@@ -1,0 +1,6 @@
+metric,label,macro_mean_percent,ci95_low_percent,ci95_high_percent
+exact_molecule_identity,Exact molecule,78.621010489733,78.26288765349709,78.94110091837896
+same_murcko_scaffold,Murcko scaffold,83.61523695855617,83.29217092352445,83.92326144665107
+same_generic_scaffold,Generic scaffold,86.18537980393197,85.87936316832395,86.47844068767336
+morgan_tanimoto,Morgan similarity,84.3605321979435,84.09070654723493,84.61124199483201
+requested_success_agreement,Target-hit agreement,96.06578513413766,95.8917761908244,96.22284738905763

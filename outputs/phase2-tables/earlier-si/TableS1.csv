@@ -1,0 +1,11 @@
+Condition index,Requested ring class,Chemical interpretation,Overlap with other classes
+0,aromatic nitrogen,Aromatic ring containing nitrogen,Broad class; overlaps multiple subclasses
+1,pyridine,Pyridine ring motif,Can overlap broader aromatic nitrogen-containing class
+2,pyrimidine,Pyrimidine-type ring,Subclass of diazines
+3,diazine,Diazine ring family,Includes multiple positional isomers
+4,triazine,Triazine ring family,Also aromatic nitrogen
+5,azole,Five-membered nitrogen-containing aromatic rings,Can overlap nitrogen-rich classes
+6,nitrogen-rich heterocycles,Broader nitrogen-rich ring rule,Overlaps azoles/diazines/triazines
+7,more restrictive nitrogen-rich heterocycles,More restrictive nitrogen-rich rule,Related to broad nitrogen-rich
+8,nitrogen-rich diazines,Combined diazine/nitrogen-rich rule,Explicitly hierarchical/composite
+9,fused nitrogen-containing heterocycles,Fused nitrogen-containing ring class,Often overlaps aromatic nitrogen

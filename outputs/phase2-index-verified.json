@@ -1,0 +1,414 @@
+{
+  "tracked_files": 102,
+  "files": [
+    {
+      "path": ".github/workflows/cpu.yml",
+      "bytes": 1006
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 325
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 497
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 434
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 836
+    },
+    {
+      "path": "LICENSE.PROPOSED.md",
+      "bytes": 2050
+    },
+    {
+      "path": "MANIFEST.in",
+      "bytes": 220
+    },
+    {
+      "path": "README.md",
+      "bytes": 5793
+    },
+    {
+      "path": "configs/historical.json",
+      "bytes": 1181
+    },
+    {
+      "path": "docs/benchmarks.md",
+      "bytes": 1603
+    },
+    {
+      "path": "environment.yml",
+      "bytes": 167
+    },
+    {
+      "path": "examples/generate_from_starts.py",
+      "bytes": 2946
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 1162
+    },
+    {
+      "path": "reproducibility/ARTIFACT_MANIFEST.json",
+      "bytes": 49257
+    },
+    {
+      "path": "reproducibility/KNOWN_LIMITATIONS.md",
+      "bytes": 2568
+    },
+    {
+      "path": "reproducibility/MANUSCRIPT_MAPPING.csv",
+      "bytes": 52542
+    },
+    {
+      "path": "reproducibility/RELEASE_CHECKLIST.md",
+      "bytes": 2305
+    },
+    {
+      "path": "reproducibility/REPOSITORY_AUDIT.json",
+      "bytes": 6057
+    },
+    {
+      "path": "reproducibility/REPRODUCTION_GUIDE.md",
+      "bytes": 7267
+    },
+    {
+      "path": "reproducibility/SCIENTIFIC_REGRESSION_REPORT.json",
+      "bytes": 26513
+    },
+    {
+      "path": "reproducibility/SOFTWARE_CITATIONS.md",
+      "bytes": 11549
+    },
+    {
+      "path": "reproducibility/SOURCE_INVENTORY.csv",
+      "bytes": 1281756
+    },
+    {
+      "path": "reproducibility/SOURCE_INVENTORY.md",
+      "bytes": 11411
+    },
+    {
+      "path": "reproducibility/TEST_REPORT.md",
+      "bytes": 5510
+    },
+    {
+      "path": "scripts/audit_repository.py",
+      "bytes": 2437
+    },
+    {
+      "path": "scripts/inventory_sources.py",
+      "bytes": 7183
+    },
+    {
+      "path": "scripts/reproduce_figures.sh",
+      "bytes": 733
+    },
+    {
+      "path": "scripts/verify_artifacts.py",
+      "bytes": 1980
+    },
+    {
+      "path": "src/amortized_molgen/__init__.py",
+      "bytes": 63
+    },
+    {
+      "path": "src/amortized_molgen/benchmarks/__init__.py",
+      "bytes": 40
+    },
+    {
+      "path": "src/amortized_molgen/benchmarks/graphdit.py",
+      "bytes": 2234
+    },
+    {
+      "path": "src/amortized_molgen/benchmarks/protocols.py",
+      "bytes": 1610
+    },
+    {
+      "path": "src/amortized_molgen/benchmarks/reinvent.py",
+      "bytes": 7228
+    },
+    {
+      "path": "src/amortized_molgen/chemistry/__init__.py",
+      "bytes": 39
+    },
+    {
+      "path": "src/amortized_molgen/chemistry/identity.py",
+      "bytes": 1340
+    },
+    {
+      "path": "src/amortized_molgen/chemistry/oxygen_sulfur.py",
+      "bytes": 4297
+    },
+    {
+      "path": "src/amortized_molgen/chemistry/preprocessing.py",
+      "bytes": 47525
+    },
+    {
+      "path": "src/amortized_molgen/chemistry/quality.py",
+      "bytes": 2967
+    },
+    {
+      "path": "src/amortized_molgen/cli.py",
+      "bytes": 1732
+    },
+    {
+      "path": "src/amortized_molgen/data/__init__.py",
+      "bytes": 34
+    },
+    {
+      "path": "src/amortized_molgen/data/condition_expansion.py",
+      "bytes": 33548
+    },
+    {
+      "path": "src/amortized_molgen/data/dataset_split.py",
+      "bytes": 31145
+    },
+    {
+      "path": "src/amortized_molgen/data/pytorch_interface.py",
+      "bytes": 16101
+    },
+    {
+      "path": "src/amortized_molgen/data/training_policy.py",
+      "bytes": 24205
+    },
+    {
+      "path": "src/amortized_molgen/evaluation/__init__.py",
+      "bytes": 40
+    },
+    {
+      "path": "src/amortized_molgen/evaluation/archive.py",
+      "bytes": 22160
+    },
+    {
+      "path": "src/amortized_molgen/evaluation/failure_modes.py",
+      "bytes": 680
+    },
+    {
+      "path": "src/amortized_molgen/evaluation/generation_evaluation.py",
+      "bytes": 5685
+    },
+    {
+      "path": "src/amortized_molgen/evaluation/matched_depth.py",
+      "bytes": 3801
+    },
+    {
+      "path": "src/amortized_molgen/evaluation/qualification.py",
+      "bytes": 4582
+    },
+    {
+      "path": "src/amortized_molgen/evaluation/statistics.py",
+      "bytes": 2691
+    },
+    {
+      "path": "src/amortized_molgen/generation/__init__.py",
+      "bytes": 40
+    },
+    {
+      "path": "src/amortized_molgen/generation/anchor_sampling.py",
+      "bytes": 8958
+    },
+    {
+      "path": "src/amortized_molgen/generation/decoder_calibration.py",
+      "bytes": 16715
+    },
+    {
+      "path": "src/amortized_molgen/generation/motif_prior.py",
+      "bytes": 9845
+    },
+    {
+      "path": "src/amortized_molgen/generation/patched_decoder.py",
+      "bytes": 24358
+    },
+    {
+      "path": "src/amortized_molgen/generation/pipeline.py",
+      "bytes": 4317
+    },
+    {
+      "path": "src/amortized_molgen/models/__init__.py",
+      "bytes": 36
+    },
+    {
+      "path": "src/amortized_molgen/models/checkpoints.py",
+      "bytes": 1958
+    },
+    {
+      "path": "src/amortized_molgen/models/cvae_model.py",
+      "bytes": 10210
+    },
+    {
+      "path": "src/amortized_molgen/models/cvae_training.py",
+      "bytes": 9564
+    },
+    {
+      "path": "src/amortized_molgen/optimization/__init__.py",
+      "bytes": 42
+    },
+    {
+      "path": "src/amortized_molgen/optimization/residual.py",
+      "bytes": 11077
+    },
+    {
+      "path": "src/amortized_molgen/optimization/teacher.py",
+      "bytes": 15859
+    },
+    {
+      "path": "src/amortized_molgen/optimization/transport.py",
+      "bytes": 14560
+    },
+    {
+      "path": "src/amortized_molgen/optimization/vocabulary.py",
+      "bytes": 263
+    },
+    {
+      "path": "src/amortized_molgen/visualization/__init__.py",
+      "bytes": 43
+    },
+    {
+      "path": "src/amortized_molgen/visualization/figure1.py",
+      "bytes": 32680
+    },
+    {
+      "path": "src/amortized_molgen/visualization/manuscript.py",
+      "bytes": 12766
+    },
+    {
+      "path": "src/amortized_molgen/visualization/render_molecules.py",
+      "bytes": 22523
+    },
+    {
+      "path": "src/amortized_molgen/visualization/tables.py",
+      "bytes": 4065
+    },
+    {
+      "path": "tests/fixtures/README.md",
+      "bytes": 449
+    },
+    {
+      "path": "tests/fixtures/expected_results.json",
+      "bytes": 2985
+    },
+    {
+      "path": "tests/fixtures/figure5_identity_hashes.json",
+      "bytes": 833
+    },
+    {
+      "path": "tests/integration/test_cpu_generation.py",
+      "bytes": 2407
+    },
+    {
+      "path": "tests/integration/test_preprocessing_pipeline.py",
+      "bytes": 3006
+    },
+    {
+      "path": "tests/regression/test_archive.py",
+      "bytes": 3163
+    },
+    {
+      "path": "tests/regression/test_controls.py",
+      "bytes": 3185
+    },
+    {
+      "path": "tests/regression/test_exact_chemistry.py",
+      "bytes": 2187
+    },
+    {
+      "path": "tests/regression/test_latent_endpoints.py",
+      "bytes": 1777
+    },
+    {
+      "path": "tests/regression/test_module26_archive.py",
+      "bytes": 1635
+    },
+    {
+      "path": "tests/regression/test_module30c_failure_modes.py",
+      "bytes": 895
+    },
+    {
+      "path": "tests/regression/test_publication_records.py",
+      "bytes": 5125
+    },
+    {
+      "path": "tests/regression/test_selected_checkpoints.py",
+      "bytes": 1138
+    },
+    {
+      "path": "tests/unit/test_anchor_sampling.py",
+      "bytes": 4591
+    },
+    {
+      "path": "tests/unit/test_condition_expansion.py",
+      "bytes": 4790
+    },
+    {
+      "path": "tests/unit/test_cvae_model.py",
+      "bytes": 3422
+    },
+    {
+      "path": "tests/unit/test_cvae_training.py",
+      "bytes": 1327
+    },
+    {
+      "path": "tests/unit/test_dataset_split.py",
+      "bytes": 2998
+    },
+    {
+      "path": "tests/unit/test_decoder_calibration.py",
+      "bytes": 3865
+    },
+    {
+      "path": "tests/unit/test_evaluation_science.py",
+      "bytes": 5254
+    },
+    {
+      "path": "tests/unit/test_generation_evaluation.py",
+      "bytes": 2598
+    },
+    {
+      "path": "tests/unit/test_latent_optimization.py",
+      "bytes": 5309
+    },
+    {
+      "path": "tests/unit/test_matched_depth.py",
+      "bytes": 2835
+    },
+    {
+      "path": "tests/unit/test_motif_prior.py",
+      "bytes": 3813
+    },
+    {
+      "path": "tests/unit/test_oxygen_sulfur.py",
+      "bytes": 1412
+    },
+    {
+      "path": "tests/unit/test_patched_decoder.py",
+      "bytes": 2646
+    },
+    {
+      "path": "tests/unit/test_preprocessing.py",
+      "bytes": 2547
+    },
+    {
+      "path": "tests/unit/test_pytorch_interface.py",
+      "bytes": 4081
+    },
+    {
+      "path": "tests/unit/test_ring_reconstruction.py",
+      "bytes": 4674
+    },
+    {
+      "path": "tests/unit/test_scientific_boundaries.py",
+      "bytes": 14992
+    },
+    {
+      "path": "tests/unit/test_training_policy.py",
+      "bytes": 3638
+    }
+  ],
+  "findings": []
+}

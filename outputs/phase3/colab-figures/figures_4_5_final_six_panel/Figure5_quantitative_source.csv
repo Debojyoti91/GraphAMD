@@ -1,0 +1,5 @@
+method,absent_hit_pct,hit_pct,donor_novel_hit_pct
+A_frozen_CVAE,1.5220700152207,18.5,15.260000000000002
+B_residual_FiLM,22.488584474885844,31.919999999999998,21.54
+C_nearest_prototype,100.0,100.0,0.0
+D_prototype_residual_FiLM,88.20395738203958,90.3,4.3999999999999995

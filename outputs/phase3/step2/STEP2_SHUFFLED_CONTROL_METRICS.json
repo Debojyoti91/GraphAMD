@@ -1,0 +1,68 @@
+{
+  "mean_endpoint_rmse": 0.07418430596590042,
+  "median_endpoint_rmse": 0.07390342652797699,
+  "mean_correction_cosine": 0.6341601014137268,
+  "mean_teacher_projection_recovery": 0.4451271593570709,
+  "per_target": {
+    "aromatic_n": {
+      "n": 5000,
+      "mean_endpoint_rmse": 0.07693631947040558,
+      "mean_correction_cosine": 0.6099621057510376,
+      "mean_teacher_projection_recovery": 0.40478381514549255
+    },
+    "pyridine": {
+      "n": 5000,
+      "mean_endpoint_rmse": 0.07773666083812714,
+      "mean_correction_cosine": 0.6204252243041992,
+      "mean_teacher_projection_recovery": 0.430783748626709
+    },
+    "pyrimidine": {
+      "n": 5000,
+      "mean_endpoint_rmse": 0.07706921547651291,
+      "mean_correction_cosine": 0.6182235479354858,
+      "mean_teacher_projection_recovery": 0.4070921540260315
+    },
+    "diazine": {
+      "n": 5000,
+      "mean_endpoint_rmse": 0.0758257731795311,
+      "mean_correction_cosine": 0.6141220927238464,
+      "mean_teacher_projection_recovery": 0.4155753552913666
+    },
+    "triazine": {
+      "n": 5000,
+      "mean_endpoint_rmse": 0.06729941070079803,
+      "mean_correction_cosine": 0.638097882270813,
+      "mean_teacher_projection_recovery": 0.48398593068122864
+    },
+    "azole": {
+      "n": 5000,
+      "mean_endpoint_rmse": 0.07421662658452988,
+      "mean_correction_cosine": 0.6341385841369629,
+      "mean_teacher_projection_recovery": 0.4564071297645569
+    },
+    "n_rich": {
+      "n": 5000,
+      "mean_endpoint_rmse": 0.06970196217298508,
+      "mean_correction_cosine": 0.6964560747146606,
+      "mean_teacher_projection_recovery": 0.5167430639266968
+    },
+    "strict_n_rich": {
+      "n": 5000,
+      "mean_endpoint_rmse": 0.07409681379795074,
+      "mean_correction_cosine": 0.6368119716644287,
+      "mean_teacher_projection_recovery": 0.44559383392333984
+    },
+    "n_rich_diazine": {
+      "n": 5000,
+      "mean_endpoint_rmse": 0.07415354996919632,
+      "mean_correction_cosine": 0.6287864446640015,
+      "mean_teacher_projection_recovery": 0.4371715784072876
+    },
+    "fused_aza": {
+      "n": 5000,
+      "mean_endpoint_rmse": 0.07480670511722565,
+      "mean_correction_cosine": 0.6445774435997009,
+      "mean_teacher_projection_recovery": 0.4531348645687103
+    }
+  }
+}

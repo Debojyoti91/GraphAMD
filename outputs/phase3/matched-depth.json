@@ -1,0 +1,286 @@
+{
+  "matched_depth": {
+    "archive_sha256": "77551978177e3b27dd88f3d7990bd3a49619cf573ad29cd80fa2922d1cba0787",
+    "depth_per_request": 200,
+    "method": "B_fixed_MLP",
+    "per_motif": {
+      "M26_diagonal": {
+        "aromatic_n": {
+          "lower_95_pct": 23.0,
+          "mean_pct": 27.3745,
+          "pool_attempts": 500,
+          "upper_95_pct": 32.0
+        },
+        "azole": {
+          "lower_95_pct": 18.5,
+          "mean_pct": 22.935,
+          "pool_attempts": 500,
+          "upper_95_pct": 27.5
+        },
+        "diazine": {
+          "lower_95_pct": 15.0,
+          "mean_pct": 18.9505,
+          "pool_attempts": 500,
+          "upper_95_pct": 23.0
+        },
+        "fused_aza": {
+          "lower_95_pct": 13.4875,
+          "mean_pct": 16.908,
+          "pool_attempts": 500,
+          "upper_95_pct": 21.0
+        },
+        "n_rich": {
+          "lower_95_pct": 75.5,
+          "mean_pct": 79.773,
+          "pool_attempts": 500,
+          "upper_95_pct": 84.0
+        },
+        "n_rich_diazine": {
+          "lower_95_pct": 15.5,
+          "mean_pct": 19.5575,
+          "pool_attempts": 500,
+          "upper_95_pct": 23.5
+        },
+        "pyridine": {
+          "lower_95_pct": 24.0,
+          "mean_pct": 28.8165,
+          "pool_attempts": 500,
+          "upper_95_pct": 33.5
+        },
+        "pyrimidine": {
+          "lower_95_pct": 16.0,
+          "mean_pct": 20.114,
+          "pool_attempts": 500,
+          "upper_95_pct": 24.5
+        },
+        "strict_n_rich": {
+          "lower_95_pct": 22.5,
+          "mean_pct": 26.455,
+          "pool_attempts": 500,
+          "upper_95_pct": 31.5
+        },
+        "triazine": {
+          "lower_95_pct": 10.0,
+          "mean_pct": 12.728,
+          "pool_attempts": 500,
+          "upper_95_pct": 15.5
+        }
+      },
+      "M26_source_negative": {
+        "aromatic_n": {
+          "lower_95_pct": 1.0,
+          "mean_pct": 1.7695,
+          "pool_attempts": 226,
+          "upper_95_pct": 2.0
+        },
+        "azole": {
+          "lower_95_pct": 0.0,
+          "mean_pct": 1.4785,
+          "pool_attempts": 2749,
+          "upper_95_pct": 3.0
+        },
+        "diazine": {
+          "lower_95_pct": 0.0,
+          "mean_pct": 0.9195,
+          "pool_attempts": 2655,
+          "upper_95_pct": 2.5
+        },
+        "fused_aza": {
+          "lower_95_pct": 0.0,
+          "mean_pct": 1.499,
+          "pool_attempts": 1716,
+          "upper_95_pct": 3.0
+        },
+        "n_rich": {
+          "lower_95_pct": 4.5,
+          "mean_pct": 6.6215,
+          "pool_attempts": 368,
+          "upper_95_pct": 8.5
+        },
+        "n_rich_diazine": {
+          "lower_95_pct": 0.0,
+          "mean_pct": 0.781,
+          "pool_attempts": 3087,
+          "upper_95_pct": 2.0
+        },
+        "pyridine": {
+          "lower_95_pct": 0.5,
+          "mean_pct": 2.1215,
+          "pool_attempts": 3514,
+          "upper_95_pct": 4.0
+        },
+        "pyrimidine": {
+          "lower_95_pct": 0.0,
+          "mean_pct": 0.2885,
+          "pool_attempts": 3193,
+          "upper_95_pct": 1.0
+        },
+        "strict_n_rich": {
+          "lower_95_pct": 0.0,
+          "mean_pct": 0.9605,
+          "pool_attempts": 594,
+          "upper_95_pct": 2.0
+        },
+        "triazine": {
+          "lower_95_pct": 0.0,
+          "mean_pct": 0.5285,
+          "pool_attempts": 4336,
+          "upper_95_pct": 1.5
+        }
+      },
+      "M26_source_positive": {
+        "aromatic_n": {
+          "lower_95_pct": 25.0,
+          "mean_pct": 30.8835,
+          "pool_attempts": 4774,
+          "upper_95_pct": 36.5
+        },
+        "azole": {
+          "lower_95_pct": 10.5,
+          "mean_pct": 14.917,
+          "pool_attempts": 2251,
+          "upper_95_pct": 20.0
+        },
+        "diazine": {
+          "lower_95_pct": 13.5,
+          "mean_pct": 18.313,
+          "pool_attempts": 2345,
+          "upper_95_pct": 23.0
+        },
+        "fused_aza": {
+          "lower_95_pct": 15.0,
+          "mean_pct": 20.517,
+          "pool_attempts": 3284,
+          "upper_95_pct": 26.0
+        },
+        "n_rich": {
+          "lower_95_pct": 76.0,
+          "mean_pct": 81.261,
+          "pool_attempts": 4632,
+          "upper_95_pct": 86.0
+        },
+        "n_rich_diazine": {
+          "lower_95_pct": 13.0,
+          "mean_pct": 17.3735,
+          "pool_attempts": 1913,
+          "upper_95_pct": 22.0
+        },
+        "pyridine": {
+          "lower_95_pct": 22.5,
+          "mean_pct": 27.3885,
+          "pool_attempts": 1486,
+          "upper_95_pct": 33.0
+        },
+        "pyrimidine": {
+          "lower_95_pct": 13.5,
+          "mean_pct": 17.9435,
+          "pool_attempts": 1807,
+          "upper_95_pct": 23.0
+        },
+        "strict_n_rich": {
+          "lower_95_pct": 22.5,
+          "mean_pct": 28.773,
+          "pool_attempts": 4406,
+          "upper_95_pct": 34.5
+        },
+        "triazine": {
+          "lower_95_pct": 9.0,
+          "mean_pct": 11.556,
+          "pool_attempts": 664,
+          "upper_95_pct": 14.5
+        }
+      },
+      "M26_switched_all": {
+        "aromatic_n": {
+          "lower_95_pct": 23.5,
+          "mean_pct": 29.978,
+          "pool_attempts": 4500,
+          "upper_95_pct": 36.5
+        },
+        "azole": {
+          "lower_95_pct": 3.0,
+          "mean_pct": 5.886,
+          "pool_attempts": 4500,
+          "upper_95_pct": 9.0
+        },
+        "diazine": {
+          "lower_95_pct": 5.0,
+          "mean_pct": 8.31,
+          "pool_attempts": 4500,
+          "upper_95_pct": 12.0
+        },
+        "fused_aza": {
+          "lower_95_pct": 9.5,
+          "mean_pct": 13.9965,
+          "pool_attempts": 4500,
+          "upper_95_pct": 18.5
+        },
+        "n_rich": {
+          "lower_95_pct": 69.5,
+          "mean_pct": 75.1815,
+          "pool_attempts": 4500,
+          "upper_95_pct": 81.0
+        },
+        "n_rich_diazine": {
+          "lower_95_pct": 3.0,
+          "mean_pct": 6.0375,
+          "pool_attempts": 4500,
+          "upper_95_pct": 9.5
+        },
+        "pyridine": {
+          "lower_95_pct": 4.5,
+          "mean_pct": 8.0555,
+          "pool_attempts": 4500,
+          "upper_95_pct": 11.5
+        },
+        "pyrimidine": {
+          "lower_95_pct": 3.0,
+          "mean_pct": 5.471,
+          "pool_attempts": 4500,
+          "upper_95_pct": 8.5
+        },
+        "strict_n_rich": {
+          "lower_95_pct": 20.0,
+          "mean_pct": 25.469,
+          "pool_attempts": 4500,
+          "upper_95_pct": 31.5
+        },
+        "triazine": {
+          "lower_95_pct": 0.0,
+          "mean_pct": 0.9785,
+          "pool_attempts": 4500,
+          "upper_95_pct": 2.5
+        }
+      }
+    },
+    "qualification": "archived flags",
+    "repetitions": 1000,
+    "seed": 20261231,
+    "summary": {
+      "M26_diagonal": {
+        "lower_95_pct": 26.05,
+        "mean_pct": 27.3612,
+        "pool_attempts": 5000,
+        "upper_95_pct": 28.7
+      },
+      "M26_source_negative": {
+        "lower_95_pct": 1.25,
+        "mean_pct": 1.6967999999999999,
+        "pool_attempts": 22438,
+        "upper_95_pct": 2.101249999999999
+      },
+      "M26_source_positive": {
+        "lower_95_pct": 25.348750000000003,
+        "mean_pct": 26.892599999999998,
+        "pool_attempts": 27562,
+        "upper_95_pct": 28.6
+      },
+      "M26_switched_all": {
+        "lower_95_pct": 16.65,
+        "mean_pct": 17.936349999999997,
+        "pool_attempts": 45000,
+        "upper_95_pct": 19.2
+      }
+    }
+  }
+}

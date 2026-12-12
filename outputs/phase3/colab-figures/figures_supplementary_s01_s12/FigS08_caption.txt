@@ -1,0 +1,1 @@
+Module 25 matched online budget (5,000 nominal calls per target; seed 42). REINVENT4 allocates online calls to adaptation and final sampling whereas CVAE–MLP directly samples. The separate three-seed comparison is not combined into this dataset.

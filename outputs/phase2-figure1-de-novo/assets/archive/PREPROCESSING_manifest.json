@@ -1,0 +1,55 @@
+{
+  "config_sha256": "76fe78c82e7a4bb6952b5c84237d2c8867e51022a295d5d0b9e332463893d83f",
+  "dataset_content_sha256": "c6b4fc26572840ae592179986844a8b85dd0998e271781d8017c919a8346c9e3",
+  "input_csv": "/content/drive/MyDrive/gen_CADD_data/zinc_ring_descriptors.csv",
+  "input_sha256": "a0de95420e3ef06505d7b8558a1bf00a4e09d5e48ea4db5cafb91231a31d2f60",
+  "outputs": {
+    "all_input_rows": "/content/drive/MyDrive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_PACKAGE_PREPROCESSING_V1/PREPROCESSING_all_input_rows.csv",
+    "config": "/content/drive/MyDrive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_PACKAGE_PREPROCESSING_V1/PREPROCESSING_config.json",
+    "failures": "/content/drive/MyDrive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_PACKAGE_PREPROCESSING_V1/PREPROCESSING_failures.csv",
+    "graph_arrays": "/content/drive/MyDrive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_PACKAGE_PREPROCESSING_V1/PREPROCESSING_graph_arrays.npz",
+    "graph_dataset": "/content/drive/MyDrive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_PACKAGE_PREPROCESSING_V1/PREPROCESSING_graph_dataset.csv",
+    "legacy_definition_changes": "/content/drive/MyDrive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_PACKAGE_PREPROCESSING_V1/PREPROCESSING_legacy_definition_changes.csv",
+    "motif_frequency": "/content/drive/MyDrive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_PACKAGE_PREPROCESSING_V1/PREPROCESSING_motif_frequency.csv",
+    "motif_overlap_matrix": "/content/drive/MyDrive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_PACKAGE_PREPROCESSING_V1/PREPROCESSING_motif_overlap_matrix.csv",
+    "n_rich_broad_only_examples": "/content/drive/MyDrive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_PACKAGE_PREPROCESSING_V1/PREPROCESSING_n_rich_broad_only_examples.csv",
+    "unique_standardized_molecules": "/content/drive/MyDrive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_PACKAGE_PREPROCESSING_V1/PREPROCESSING_unique_standardized_molecules.csv"
+  },
+  "rdkit_version": "2026.03.4",
+  "scope": "preprocessing_only_no_balancing_no_split_no_training",
+  "stage_counts": {
+    "broad_n_rich_rows": 39412,
+    "broad_only_n_rich_rows": 17376,
+    "canonicalization_or_reparse_rejected": 0,
+    "duplicates_removed_for_graph_identity": 429,
+    "graph_dataset_motif_positive_rows": 44700,
+    "graph_dataset_rows": 93814,
+    "legacy_definition_changed_rows": 6408,
+    "parse_rejected": 0,
+    "raw_rows": 94485,
+    "standardization_rejected": 1,
+    "standardized_rows_before_dedup": 94484,
+    "strict_n_rich_rows": 22036,
+    "unique_graph_eligible": 93814,
+    "unique_standardized_graph_identities": 94055
+  },
+  "status": "PASS",
+  "validation": {
+    "checks": {
+      "adjacency_one_hot": true,
+      "adjacency_shape": true,
+      "adjacency_symmetric": true,
+      "diagonal_is_no_bond": true,
+      "feature_shape": true,
+      "features_one_hot": true,
+      "motif_matrix_matches_csv": true,
+      "motif_shape": true,
+      "n_rich_diazine_implications": true,
+      "pyrimidine_implies_diazine": true,
+      "row_count_matches": true,
+      "strict_n_rich_implies_n_rich": true,
+      "unique_graph_keys": true
+    },
+    "status": "PASS"
+  }
+}

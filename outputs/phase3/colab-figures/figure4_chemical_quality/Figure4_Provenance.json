@@ -1,0 +1,25 @@
+{
+  "figure": 4,
+  "budget_per_request": 2500,
+  "source_reference_size": 93814,
+  "CVAE_MLP_qualified": 6737,
+  "Graph_DiT_qualified": 6744,
+  "globally_distinct_identities": 12352,
+  "request_wise_qualified_entries": 13481,
+  "fingerprint_radius": 2,
+  "fingerprint_bits": 2048,
+  "fingerprint_chirality": false,
+  "similarity_reference_subsampled": false,
+  "qualification_definition": "audited",
+  "productivity_timing": "Generation/readout only; separate final screening excluded.",
+  "benchmark_protocols_pooled": false,
+  "new_molecules_generated": false,
+  "model_retraining_performed": false,
+  "source_files": {
+    "/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/30B_CHEMICAL_QUALITY/QUALIFIED_MOLECULE_CHEMISTRY.csv.gz": "585bc1387f838a5f5e3540408b7df262ff13a4f5815feddada8f7ab57aa8a1c6",
+    "/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/30B_CHEMICAL_QUALITY/OVERALL_CHEMICAL_SUMMARY.csv": "a9a9462e399e0d58cf1c1e9bc656ee6fa779e0af23469a98e38f8963937786f8",
+    "/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MANUSCRIPT_FIGURES_SIMPLIFIED/Figure4_common_budget_source.csv": "d44fe11faea24ee1a72615d031506eabc4283514b31624806f9fd4fb84eb7796",
+    "/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_MODULE29G_A100_SCALING_V1/seed_20261215/MODULE29G_SCALING_REPORT.json": "de4f132c234e3516c2226c2e89187916af8b135bc56725c8e66de123fb5a43a3",
+    "/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/MODULE30_FINAL_SCIENTIFIC_REPORT.json": "8997e43cd17a3206e6580b39bffa355c8a612122e866aeffc4693ffa8467cdb7"
+  }
+}

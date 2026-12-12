@@ -1,0 +1,985 @@
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled64.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled21.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/GNN (1).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Copy of Untitled3.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled59.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/MD_Amber_BO_top_1.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled38.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled1 (1).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled40.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/CVAE_surfpro_NN_corrected.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled42.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled9.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled66.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled23.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/untitled14 (2).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled62.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled27.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled46.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled44.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled60.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled25.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled18.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Aza_hetorotam_dual_models_Ablations.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/GNN_Gen_Model1 (1).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled392.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled43.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/ablation_study_notebook 1 (1).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled22.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled67.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled8.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled58.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/AEM_BO_GEN_ttreshold_model2 (1).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled20.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled65.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled41.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled39.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled45.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/MD_Amber_BO_top_4.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Copy of Aza_hetorotam_independent_models.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled19.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled24.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled61.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled26.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled63.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/GNN_Gen_Model1 (3).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/GNN.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/AEM_post_process_BO.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled47.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Aza_hetorotam_dual_models.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/MD_Amber_BO_top_1 (1).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/MD_Amber_BO_top_3..ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/MD_amber_NN_top-1.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled76.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled33.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled0.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/motif_balanced_chembl_zinc_cvae_oracle_colab_MAX45.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled52.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled17.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/WaterAngle_degreedens_revPBED3_hydcl.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled28.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled2.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled50.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled15.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/motif_balanced_chembl_zinc_cvae_oracle_colab.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled74.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled31.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/AEM_BO_GEN_ttreshold_model2.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled49.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Chemical_analysis_BO.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled70.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled35.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Copy of Untitled75.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/CVAE_surfpro_qHVEI_BO_gaby.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Aza_hetorotam_dual_fixed-1(temp).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled69.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/GNN (2).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled54.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled11.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/GNN_Gen_Model1.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Copy of CVAE_surfpro_NN_corrected.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled6.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/External_validation_Mayr_scale.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Amber_PDBtoMD.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/untitled14 (1).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled56.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled13.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Aza_hetorotam_dual_models_Ablations_final.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled4.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/GNN_Gen_Model1 (4).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled72.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/oracle_decode_ceiling_smoke_colab.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled37.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Surf_AEM_gen_ablations.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/MD_Amber_BO-Top-5.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/MD_Amber_NN_top-5.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/CVAE_Bo_vs_NN_surfactants.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled14.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled51.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled3.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled29.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled48.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled30.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled-1.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled75.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/MD_amber_NN_top-2.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/ablation_study_notebook 1.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled32.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled77.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Aza_hetorotam_dual_fixed-2(temp).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/CVAE_surfpro_NN_2.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled16.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled53.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled1.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/aza_motif_only_chembl_zinc_cvae_oracle_MAX45_upload_ready.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled5.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled12.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled57.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/MD_Amber_NN_top-4.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/motif_balanced_chembl_zinc_cvae_oracle_colab_MAX45_FIXED.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled36.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled73.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/GNN_Gen_Model1 (2).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Chemical_analysis_NN.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/LogCMC_baseline_models.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled34.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled71.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled7.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled10.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled55.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/Untitled68.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks/MD_Amber_NN_top_3.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled255.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled210.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled99.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled154.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled111.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled64.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of Untitled238.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled21.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled348.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of  WGAN_scaffold_robust_latest_preli_best_model_sofar (3).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled330.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled375.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled388.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled169.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled59.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled295.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled268.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled194.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled314.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled351.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled80.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled209.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/ESM_fold_package_3D_structure.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled108.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled38.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled170.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled135.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled40.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled271.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled234.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled329.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled391.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled273.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled236.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled172.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled137.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled42.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of Untitled238 (1).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of Untitled303.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/ WGAN_scaffold_robust_latest_preli_best_model_sofar.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/ablation_study_notebook.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled316.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled353.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/surfactant_analysis_data1_best_Split70_20_10_R7.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/RL_model_ADC_conjugation_Bion_conj_paper_06_26_2025.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/external_data.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled82.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled9.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled332.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled377.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Descriptors_processing_2023.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled196.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled297.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled156.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled113.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled66.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled23.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled257.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled212.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/pdb_fixing_preprocessing.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/MLM_ag_news.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Gromacs_md_simulation_mdAnalysis.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled293.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled192.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled336.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled373.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of ADC_DATA_Preproces_May28.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled263 (1).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled253.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled216.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Doxorubicin_SHAP_analysis.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled152.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled117.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/PHF_protein_structure_preprocessing_finsl.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled62.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled27.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled176.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Bert-Sequence_pred_TF.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled133.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled46.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled277.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled232.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled86.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/runnin.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled312.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled357.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled149.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of Untitled225.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled79.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled84.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/CVAE_surfpro_NN_2 (1).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled248.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/JAK_STAT_scaffold_aware_VAE_Final.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled310.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled355.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled164 (1).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled368.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of  WGAN_scaffold_robust_latest_preli_best_model_sofar (1).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of RL_TD3_Final_corrected_new_dataset.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled189.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled275.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled230.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled288.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled174.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled131.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled328 (1).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled44.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/SFG_plot.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled309.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Results_case1.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled150.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled115.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled60.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled25.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Li_battery_prop_prediction_review_version_final.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of Protein_str_preprocess.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled251.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled214.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled229.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled190.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled128.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled18.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled291.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled334.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled371.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled83.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled352.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled317.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/ST_Jude_Test_ML_GNN.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of Results_case1.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled392.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled237.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled272.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Cystein_eng.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/JAK_STAT_WGAN_Zinc_ring_final.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled136.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled173.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled43.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled112.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled157.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled22.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled67.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled213.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled256.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled197.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of mat_informatic_battery_materials.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/GNN_multi_targets.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled296.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of Proj_1_Li_battery_initial.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled8.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/GNN_validation_dataset_fina.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled376.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled333.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled168.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled58.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/JAK_STAT_GAN_allring.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled294.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled269.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled195.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled374.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled331.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled389.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/MLM_smiles_TF.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled349.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled211.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled254.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled98.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled110.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled155.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Li_battery_validation_final_EDA.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled20.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled65.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled328.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled390.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled134.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled171.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled41.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled235.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled270.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled81.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled208.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of Li_battery_prop_prediction_review_version_final.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled109.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled39.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled350.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled315.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled188.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled231.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled274.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled289.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled130.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled175.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled45.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of  WGAN_scaffold_robust_latest_preli_best_model_sofar.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled369.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled354.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled311.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled148.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled78.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled85.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled249.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of WGAN_scaffold_robust_latest_preli.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled370.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled335.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled228.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/CVAE_Surfpro_NN_final.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled191.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled129.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled19.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Marwell_debug1.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled290.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled114.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled151.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled24.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled61.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/JAK-STAT_VAE.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled215.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled250.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled308.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled217.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled252.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled116.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled153.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled26.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled63.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled329 (1).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled372.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/GNN_multi_targets_Final.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled337.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled292.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled193.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of WGAN_scaffold_robust_latest_preli_additional.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/RL_TD3_Final_corrected_new_dataset.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled356.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled313.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Protein_str_preprocess.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled87.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled132.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled177.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled47.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/AEM_external_data.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled233.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled276.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of Proj_1_Li_battery_final.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled287.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of Untitled252.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled186.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled322.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled367.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/ML_adme.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled247.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled202.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled76.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled33.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled146.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled103.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled0.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Marwell_debug_2.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled383.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled52.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled17.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled162.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled127.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled263.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled226.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled92.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Binding_pocket_fpocket.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/St_jude_test_ML.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled306.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled343.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/WaterAngle_degreedens_revPBED3_hydcl.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled28.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of Untitled231.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled118.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of Li_battery_validation_dataset_final.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled90.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled219.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Jak_stat_data_inspection.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled304.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled341.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of Proj_1_Li_battery_final (1).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled2.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled381.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/HGARE.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/RL_radical_opt_new_dataset.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled339.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled261.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled224.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled50.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled15.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled160.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled125.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled358.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of  WGAN_scaffold_robust_latest_preli_best_model_sofar (2).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled74.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled31.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled144.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled101.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled245.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled200.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled89.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of Untitled114.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled278.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled184.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled49.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of Untitled250.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled179.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled285.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled320.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled365.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of Untitled88.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled241.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled204.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled70.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled35.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled140.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled105.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled319.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/MLM_bert.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled324.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled361.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/mat_informatic_battery_materials.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled138.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled281.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled239.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled180.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled300.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/ablation_study_notebook (1).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled345.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled94.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled258.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled69.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled159.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled298.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled54.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled11.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled164.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled121.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled199.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled265.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled220.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled378.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled6.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled385.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled267.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of Marwell_debug_2.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled222.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled14 (1).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled56.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled13.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled166.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled123.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled4.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled387.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled302.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of ESM-Fine_tuned_final.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled347.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Doxorubicin_interactive.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Visualization.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Surfactant_CVAE_latest.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled96.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled326.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled363.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled182.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled283.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled72.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled37.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled142.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Final_EDA_LI_battery.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled107.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/RL_CDFT_Chemical_motifs.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled243.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled206.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/RL_Radical_OPT_new_dataset_corrected.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Active_learning_Final.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled225.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled260.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/untitled14.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled51.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled124.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled161.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled380.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled3.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of  WGAN_scaffold_robust_latest_preli_best_model_sofar (4).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled338.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled340.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled305.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled29.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled119.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled91.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled218.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/external_data (1).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled364.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled321.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled279.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled185.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled70 (1).ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled48.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled178.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled284.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/GNN_training.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled30.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled75.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled100.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled145.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Graph_SMILES_Torch2.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/ADC_DATA_Preproces_May28.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled201.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled244.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled88.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled359.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/ablation_study_notebook 1.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled203.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled246.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled32.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled77.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled102.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled147.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/MLM_SMILES_pipelines.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled366.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled323.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/RL_radical_fine_tuning_final.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled286.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled187.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/RL_radical_fine_tuning.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/CVAE_surfpro_NN_2.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled342.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled307.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled93.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled16.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled53.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled126.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled163.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled227.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled262.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled382.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled1.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled97.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled346.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled303.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled386.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled5.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled223.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled266.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled12.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled57.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled122.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled167.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/JAK_STAT_WGAN_Scaffold_aware_preli.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled36.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled73.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled106.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled143.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Full_model_chem_transformer.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/GRAPH_smiles_GNN.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled207.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled242.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled183.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled282.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Proj_1_Li_battery_initial.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled362.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled327.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Copy of Untitled255.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/VAE_final_qed.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled139.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Li_battery_validation_dataset_final.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled280.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled238.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled181.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled325.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/ESM-Fine_tuned_final.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled318.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled205.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled240.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/newmodel.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled34.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled71.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled104.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled141.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Chemistry_transformer.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled379.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled384.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled7.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/JAK_STAT_WGAN_GP_Scaffold_aware_final.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled299.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled10.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled55.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled120.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled165.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled198.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Active_learning_validation_dataset_final.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled221.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled264.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled95.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled259.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled68.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled158.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/MLM_BERT_option2.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled344.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/Colab Notebooks (1)/Untitled301.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/FINAL_MultiMotif_OneCell_Colab.ipynb
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_MODULE16_EXTERNAL_ADAPTATION_V1/seed_42/embedded_runtime/step15_internal_residual_cfm_v1_colab.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MODULE30A_30F_FINAL_RESULTS.zip
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_MODULE16_EXTERNAL_ADAPTATION_V1/seed_42/embedded_runtime/__pycache__/step15_internal_residual_cfm_v1_colab.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V1_7/target-pyrimidine_seed-42_budget-256/__pycache__/reinvent4_external_pyrimidine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V1_7/target-pyrimidine_seed-42_budget-256/reinvent4_external_pyrimidine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/training_policy.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/condition_expansion.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/preprocessing.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/generation_evaluation.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/cvae_training.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/cvae_training.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/__init__.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/decoder_calibration.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/decoder_calibration.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/__init__.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/anchor_sampling.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/anchor_sampling.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/preprocessing.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/preprocessing.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/generation_evaluation.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/patched_decoder.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/pytorch_interface.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/pytorch_interface.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/patched_decoder.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/condition_expansion.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/motif_prior.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/motif_prior.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/condition_expansion.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/cvae_model.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/training_policy.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/training_policy.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/cvae_model.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/dataset_split.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__pycache__/dataset_split.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/dataset_split.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/__init__.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/pytorch_interface.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/cvae_training.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/motif_prior.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/anchor_sampling.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/decoder_calibration.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/version.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/cvae_model.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/src/multimotif_generator/patched_decoder.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/examples/01_run_preprocessing.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/test_cvae_model.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/test_pytorch_interface.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/test_patched_decoder.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/test_anchor_sampling.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/test_preprocessing.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/test_condition_expansion.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/test_training_policy.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/test_motif_prior.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/__pycache__/test_condition_expansion.cpython-312-pytest-8.4.2.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/__pycache__/test_cvae_model.cpython-312-pytest-8.4.2.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/__pycache__/test_dataset_split.cpython-312-pytest-8.4.2.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/__pycache__/test_decoder_calibration.cpython-312-pytest-8.4.2.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/__pycache__/test_patched_decoder.cpython-312-pytest-8.4.2.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/__pycache__/test_decoder_calibration.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/__pycache__/test_preprocessing.cpython-312-pytest-8.4.2.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/__pycache__/test_motif_prior.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/__pycache__/test_motif_prior.cpython-312-pytest-8.4.2.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/__pycache__/test_generation_evaluation.cpython-312-pytest-8.4.2.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/__pycache__/test_generation_evaluation.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/__pycache__/test_training_policy.cpython-312-pytest-8.4.2.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/__pycache__/test_patched_decoder.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/__pycache__/test_cvae_model.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/__pycache__/test_pytorch_interface.cpython-312-pytest-8.4.2.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/__pycache__/test_anchor_sampling.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/__pycache__/test_anchor_sampling.cpython-312-pytest-8.4.2.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/__pycache__/test_cvae_training.cpython-312-pytest-8.4.2.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/__pycache__/test_cvae_training.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/test_decoder_calibration.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/test_cvae_training.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/test_dataset_split.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_GENERATOR_PACKAGE/tests/test_generation_evaluation.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_STEP4C_OXO_THIO_MODULE14_ALIGNED_V2/STEP4_V2_COMMON.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_STEP4C_OXO_THIO_MODULE14_ALIGNED_V2/__pycache__/STEP4_V2_COMMON.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V1_8/target-pyrimidine_seed-42_budget-256/__pycache__/reinvent4_external_pyrimidine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V1_8/target-pyrimidine_seed-42_budget-256/reinvent4_external_pyrimidine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MANUSCRIPT_FIGURES_SIMPLIFIED_FINAL.zip
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/structural_control_extension.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MultiMotif_Final_Colab_Package.zip
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V2_0/three-motif_seed-42_rl-256_eval-256/target-pyrimidine/__pycache__/reinvent4_external_pyrimidine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V2_0/three-motif_seed-42_rl-256_eval-256/target-pyrimidine/reinvent4_external_pyrimidine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V2_0/three-motif_seed-42_rl-256_eval-256/target-fused_aza/__pycache__/reinvent4_external_fused_aza_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V2_0/three-motif_seed-42_rl-256_eval-256/target-fused_aza/reinvent4_external_fused_aza_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-20000_adapt-16000_holdout-4000/seed-42/target-pyrimidine/__pycache__/reinvent4_external_pyrimidine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-20000_adapt-16000_holdout-4000/seed-42/target-pyrimidine/reinvent4_external_pyrimidine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_STEP1_MULTI_SEED_CONFIRMATION_V1/reinvent4_vs_frozen_mlp_MULTISEED_V1.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V2_0/three-motif_seed-42_rl-256_eval-256/target-azole/reinvent4_external_azole_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-pyrimidine/__pycache__/reinvent4_external_pyrimidine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-pyrimidine/reinvent4_external_pyrimidine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V2_0/three-motif_seed-42_rl-256_eval-256/target-azole/__pycache__/reinvent4_external_azole_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MANUSCRIPT_FIGURES_SIMPLIFIED/Figure5_verified_continuation.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MOTIF_CVAE_PYTORCH_CLEAN/STEP18_FINAL_RESIDUAL_CFM_OPTIMIZED_BANK_JITTER/step18_residual_cfm_final_corrected_v2.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MOTIF_CVAE_PYTORCH_CLEAN/STEP18_FINAL_RESIDUAL_CFM_OPTIMIZED_BANK_JITTER/__pycache__/step18_residual_cfm_final_corrected_v2.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-20000_adapt-16000_holdout-4000/seed-42/target-pyridine/__pycache__/reinvent4_external_pyridine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-20000_adapt-16000_holdout-4000/seed-42/target-pyridine/reinvent4_external_pyridine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-n_rich/reinvent4_external_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-n_rich/__pycache__/reinvent4_external_n_rich_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_MODULE29G_A100_SCALING_V1/seed_20261215/VERIFIED_BENCHMARK_CONTINUATION.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-pyrimidine/__pycache__/reinvent4_external_pyrimidine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-pyrimidine/reinvent4_external_pyrimidine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_MODULE29B_GRAPHDIT_FULL_DATA_V1/run_20261209_053021/OFFICIAL_MODEL_IMPLEMENTATION.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-20000_adapt-16000_holdout-4000/seed-42/target-aromatic_n/__pycache__/reinvent4_external_aromatic_n_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-20000_adapt-16000_holdout-4000/seed-42/target-aromatic_n/reinvent4_external_aromatic_n_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-n_rich_diazine/reinvent4_external_n_rich_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-n_rich_diazine/__pycache__/reinvent4_external_n_rich_diazine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-n_rich/reinvent4_external_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-azole/reinvent4_external_azole_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/_runtime/__pycache__/MODULE25_PATCHED_V4_EQUAL_BUDGET_BENCHMARK.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/_runtime/MODULE25_PATCHED_V4_EQUAL_BUDGET_BENCHMARK.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-pyridine/__pycache__/reinvent4_external_pyridine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-pyridine/reinvent4_external_pyridine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-n_rich/__pycache__/reinvent4_external_n_rich_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-azole/__pycache__/reinvent4_external_azole_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_MODULE29E_GRAPHDIT_STRONG_V1/seed_42/OFFICIAL_IMPLEMENTATION.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-pyrimidine/__pycache__/reinvent4_external_pyrimidine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-pyrimidine/reinvent4_external_pyrimidine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-diazine/__pycache__/reinvent4_external_diazine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-diazine/reinvent4_external_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-diazine/__pycache__/reinvent4_external_diazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-diazine/reinvent4_external_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-n_rich_diazine/reinvent4_external_n_rich_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-aromatic_n/__pycache__/reinvent4_external_aromatic_n_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-aromatic_n/reinvent4_external_aromatic_n_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-n_rich_diazine/__pycache__/reinvent4_external_n_rich_diazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-n_rich/reinvent4_external_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-n_rich/__pycache__/reinvent4_external_n_rich_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-44/target-pyrimidine/__pycache__/reinvent4_external_pyrimidine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-44/target-pyrimidine/reinvent4_external_pyrimidine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-pyrimidine/__pycache__/reinvent4_external_pyrimidine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-pyrimidine/reinvent4_external_pyrimidine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-fused_aza/__pycache__/reinvent4_external_fused_aza_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-fused_aza/reinvent4_external_fused_aza_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-fused_aza/__pycache__/reinvent4_external_fused_aza_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-fused_aza/reinvent4_external_fused_aza_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-triazine/reinvent4_external_triazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-triazine/__pycache__/reinvent4_external_triazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-diazine/__pycache__/reinvent4_external_diazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-diazine/reinvent4_external_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/STEP1_MultiSeed_REINVENT4_vs_MLP_Colab.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-44/target-n_rich/reinvent4_external_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-n_rich/reinvent4_external_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-n_rich_diazine/reinvent4_external_n_rich_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-44/target-n_rich/__pycache__/reinvent4_external_n_rich_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-n_rich/__pycache__/reinvent4_external_n_rich_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-n_rich_diazine/__pycache__/reinvent4_external_n_rich_diazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-strict_n_rich/reinvent4_external_strict_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-triazine/__pycache__/reinvent4_external_triazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-triazine/reinvent4_external_triazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-strict_n_rich/reinvent4_external_strict_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-strict_n_rich/__pycache__/reinvent4_external_strict_n_rich_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-strict_n_rich/__pycache__/reinvent4_external_strict_n_rich_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-azole/__pycache__/reinvent4_external_azole_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-azole/reinvent4_external_azole_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-fused_aza/__pycache__/reinvent4_external_fused_aza_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-fused_aza/reinvent4_external_fused_aza_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-pyridine/reinvent4_external_pyridine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-pyridine/__pycache__/reinvent4_external_pyridine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-aromatic_n/reinvent4_external_aromatic_n_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-44/target-n_rich_diazine/reinvent4_external_n_rich_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-44/target-triazine/reinvent4_external_triazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-n_rich_diazine/reinvent4_external_n_rich_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-42/target-aromatic_n/__pycache__/reinvent4_external_aromatic_n_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-pyridine/__pycache__/reinvent4_external_pyridine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-pyridine/reinvent4_external_pyridine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-n_rich_diazine/__pycache__/reinvent4_external_n_rich_diazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-44/target-n_rich_diazine/__pycache__/reinvent4_external_n_rich_diazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-44/target-triazine/__pycache__/reinvent4_external_triazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-44/target-aromatic_n/__pycache__/reinvent4_external_aromatic_n_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-44/target-aromatic_n/reinvent4_external_aromatic_n_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-44/target-pyridine/reinvent4_external_pyridine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-strict_n_rich/reinvent4_external_strict_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-44/target-pyridine/__pycache__/reinvent4_external_pyridine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-44/target-azole/__pycache__/reinvent4_external_azole_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-43/target-strict_n_rich/__pycache__/reinvent4_external_strict_n_rich_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-44/target-azole/reinvent4_external_azole_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-44/target-diazine/reinvent4_external_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-44/target-diazine/__pycache__/reinvent4_external_diazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-aromatic_n/__pycache__/reinvent4_external_aromatic_n_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-aromatic_n/reinvent4_external_aromatic_n_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-44/target-strict_n_rich/reinvent4_external_strict_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V1_2/target-pyrimidine_seed-42_budget-256/reinvent4_external_pyrimidine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V1_2/target-pyrimidine_seed-42_budget-256/__pycache__/reinvent4_external_pyrimidine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V3_0/all-motifs_seeds-42-43-44_rl-5000_eval-5000/seed-44/target-strict_n_rich/__pycache__/reinvent4_external_strict_n_rich_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-diazine/reinvent4_external_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-diazine/__pycache__/reinvent4_external_diazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/FINAL_MultiMotif_OneCell_Colab.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-triazine/reinvent4_external_triazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MANUSCRIPT_FIGURES_4_5_FINAL.zip
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-triazine/__pycache__/reinvent4_external_triazine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-strict_n_rich/__pycache__/reinvent4_external_strict_n_rich_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-strict_n_rich/reinvent4_external_strict_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-fused_aza/__pycache__/reinvent4_external_fused_aza_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-fused_aza/reinvent4_external_fused_aza_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-pyrimidine/reinvent4_external_pyrimidine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-azole/reinvent4_external_azole_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-46/target-pyrimidine/__pycache__/reinvent4_external_pyrimidine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-46/target-pyrimidine/reinvent4_external_pyrimidine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-azole/reinvent4_external_azole_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-azole/__pycache__/reinvent4_external_azole_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-pyridine/__pycache__/reinvent4_external_pyridine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-43/target-azole/__pycache__/reinvent4_external_azole_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-pyridine/reinvent4_external_pyridine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-pyrimidine/__pycache__/reinvent4_external_pyrimidine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-46/target-pyridine/__pycache__/reinvent4_external_pyridine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-46/target-pyridine/reinvent4_external_pyridine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-n_rich/reinvent4_external_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-fused_aza/__pycache__/reinvent4_external_fused_aza_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-fused_aza/reinvent4_external_fused_aza_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-triazine/reinvent4_external_triazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-n_rich/__pycache__/reinvent4_external_n_rich_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-pyrimidine/__pycache__/reinvent4_external_pyrimidine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-pyrimidine/reinvent4_external_pyrimidine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-pyrimidine/__pycache__/reinvent4_external_pyrimidine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-pyrimidine/reinvent4_external_pyrimidine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-triazine/__pycache__/reinvent4_external_triazine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-pyridine/__pycache__/reinvent4_external_pyridine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-pyridine/reinvent4_external_pyridine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-aromatic_n/reinvent4_external_aromatic_n_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-aromatic_n/__pycache__/reinvent4_external_aromatic_n_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-strict_n_rich/reinvent4_external_strict_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-pyrimidine/__pycache__/reinvent4_external_pyrimidine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-pyrimidine/reinvent4_external_pyrimidine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-strict_n_rich/__pycache__/reinvent4_external_strict_n_rich_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-strict_n_rich/reinvent4_external_strict_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-n_rich/reinvent4_external_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-46/target-aromatic_n/__pycache__/reinvent4_external_aromatic_n_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-46/target-aromatic_n/reinvent4_external_aromatic_n_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-n_rich_diazine/reinvent4_external_n_rich_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-azole/reinvent4_external_azole_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-aromatic_n/reinvent4_external_aromatic_n_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-n_rich/reinvent4_external_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-triazine/reinvent4_external_triazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-strict_n_rich/__pycache__/reinvent4_external_strict_n_rich_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-n_rich/__pycache__/reinvent4_external_n_rich_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-triazine/reinvent4_external_triazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-n_rich_diazine/__pycache__/reinvent4_external_n_rich_diazine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-azole/__pycache__/reinvent4_external_azole_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-aromatic_n/__pycache__/reinvent4_external_aromatic_n_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-n_rich/__pycache__/reinvent4_external_n_rich_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-10000_adapt-8000_holdout-2000/seed-42/target-triazine/__pycache__/reinvent4_external_triazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-fused_aza/__pycache__/reinvent4_external_fused_aza_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-fused_aza/reinvent4_external_fused_aza_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-triazine/__pycache__/reinvent4_external_triazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-pyridine/__pycache__/reinvent4_external_pyridine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-pyridine/reinvent4_external_pyridine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-n_rich/reinvent4_external_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-n_rich/__pycache__/reinvent4_external_n_rich_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-n_rich_diazine/reinvent4_external_n_rich_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-azole/reinvent4_external_azole_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-n_rich_diazine/__pycache__/reinvent4_external_n_rich_diazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-n_rich_diazine/reinvent4_external_n_rich_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-azole/reinvent4_external_azole_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-strict_n_rich/reinvent4_external_strict_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-diazine/__pycache__/reinvent4_external_diazine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-45/target-diazine/reinvent4_external_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-aromatic_n/__pycache__/reinvent4_external_aromatic_n_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-aromatic_n/reinvent4_external_aromatic_n_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-azole/__pycache__/reinvent4_external_azole_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-pyridine/__pycache__/reinvent4_external_pyridine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-pyridine/reinvent4_external_pyridine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-n_rich_diazine/reinvent4_external_n_rich_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-strict_n_rich/__pycache__/reinvent4_external_strict_n_rich_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-diazine/reinvent4_external_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-n_rich_diazine/__pycache__/reinvent4_external_n_rich_diazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-azole/__pycache__/reinvent4_external_azole_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-pyrimidine/__pycache__/reinvent4_external_pyrimidine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-pyrimidine/reinvent4_external_pyrimidine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-diazine/__pycache__/reinvent4_external_diazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-n_rich_diazine/__pycache__/reinvent4_external_n_rich_diazine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-aromatic_n/__pycache__/reinvent4_external_aromatic_n_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-aromatic_n/reinvent4_external_aromatic_n_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-fused_aza/__pycache__/reinvent4_external_fused_aza_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-fused_aza/reinvent4_external_fused_aza_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-n_rich/__pycache__/reinvent4_external_n_rich_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-triazine/reinvent4_external_triazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-n_rich/reinvent4_external_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-aromatic_n/__pycache__/reinvent4_external_aromatic_n_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-aromatic_n/reinvent4_external_aromatic_n_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-triazine/__pycache__/reinvent4_external_triazine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-fused_aza/__pycache__/reinvent4_external_fused_aza_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-fused_aza/reinvent4_external_fused_aza_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-diazine/reinvent4_external_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-strict_n_rich/reinvent4_external_strict_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-44/target-diazine/__pycache__/reinvent4_external_diazine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-pyrimidine/reinvent4_external_pyrimidine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-strict_n_rich/__pycache__/reinvent4_external_strict_n_rich_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-n_rich_diazine/reinvent4_external_n_rich_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-n_rich_diazine/__pycache__/reinvent4_external_n_rich_diazine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-triazine/reinvent4_external_triazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-diazine/__pycache__/reinvent4_external_diazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-diazine/reinvent4_external_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-pyridine/__pycache__/reinvent4_external_pyridine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-pyridine/reinvent4_external_pyridine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-diazine/reinvent4_external_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-strict_n_rich/reinvent4_external_strict_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-triazine/__pycache__/reinvent4_external_triazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-diazine/__pycache__/reinvent4_external_diazine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-strict_n_rich/__pycache__/reinvent4_external_strict_n_rich_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-aromatic_n/__pycache__/reinvent4_external_aromatic_n_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-aromatic_n/reinvent4_external_aromatic_n_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-azole/reinvent4_external_azole_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-n_rich/reinvent4_external_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-strict_n_rich/reinvent4_external_strict_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-n_rich_diazine/reinvent4_external_n_rich_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-triazine/reinvent4_external_triazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-triazine/__pycache__/reinvent4_external_triazine_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-fused_aza/__pycache__/reinvent4_external_fused_aza_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-fused_aza/reinvent4_external_fused_aza_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-aromatic_n/__pycache__/reinvent4_external_aromatic_n_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-aromatic_n/reinvent4_external_aromatic_n_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-azole/reinvent4_external_azole_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_BENCHMARK_V4_0/all-motifs_seeds-42-43-44-45-46_total-5000_adapt-4000_holdout-1000/seed-42/target-azole/__pycache__/reinvent4_external_azole_scorer.cpython-313.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-pyrimidine/__pycache__/reinvent4_external_pyrimidine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-azole/reinvent4_external_azole_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-n_rich/__pycache__/reinvent4_external_n_rich_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-azole/__pycache__/reinvent4_external_azole_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-triazine/reinvent4_external_triazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-n_rich_diazine/__pycache__/reinvent4_external_n_rich_diazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-strict_n_rich/__pycache__/reinvent4_external_strict_n_rich_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-pyridine/__pycache__/reinvent4_external_pyridine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-pyridine/reinvent4_external_pyridine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-triazine/__pycache__/reinvent4_external_triazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-1000_adapt-800_holdout-200/seed-42/target-azole/__pycache__/reinvent4_external_azole_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-pyridine/reinvent4_external_pyridine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-diazine/reinvent4_external_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-triazine/__pycache__/reinvent4_external_triazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-triazine/reinvent4_external_triazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-fused_aza/reinvent4_external_fused_aza_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-pyridine/__pycache__/reinvent4_external_pyridine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-pyrimidine/__pycache__/reinvent4_external_pyrimidine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-pyrimidine/reinvent4_external_pyrimidine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-fused_aza/__pycache__/reinvent4_external_fused_aza_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-azole/reinvent4_external_azole_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-fused_aza/__pycache__/reinvent4_external_fused_aza_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-fused_aza/reinvent4_external_fused_aza_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-diazine/reinvent4_external_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-azole/__pycache__/reinvent4_external_azole_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-pyridine/reinvent4_external_pyridine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-aromatic_n/reinvent4_external_aromatic_n_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-n_rich_diazine/reinvent4_external_n_rich_diazine_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-strict_n_rich/reinvent4_external_strict_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-pyridine/__pycache__/reinvent4_external_pyridine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-2500_adapt-2000_holdout-500/seed-42/target-diazine/__pycache__/reinvent4_external_diazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-aromatic_n/__pycache__/reinvent4_external_aromatic_n_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-diazine/__pycache__/reinvent4_external_diazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-n_rich/reinvent4_external_n_rich_scorer.py
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-strict_n_rich/__pycache__/reinvent4_external_strict_n_rich_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-n_rich_diazine/__pycache__/reinvent4_external_n_rich_diazine_scorer.cpython-312.pyc
+/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/all-motifs_seeds-42_total-5000_adapt-4000_holdout-1000/seed-42/target-n_rich/__pycache__/reinvent4_external_n_rich_scorer.cpython-312.pyc

@@ -1,0 +1,1 @@
+Decoded fidelity on 49,997 matched teacher–MLP pairs. Morgan similarity is mean Tanimoto × 100, not an identity rate. Intervals are archived pair-bootstrap 95% confidence intervals.

@@ -1,0 +1,24 @@
+outputs/figure1-fresh/assets/archive/MODULE21_NOVELTY_AUDIT.csv.gz
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.coverage*
+htmlcov/
+build/
+dist/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Large computational archives
+MANUSCRIPT_FIGURES_4_5_FINAL.zip
+STEP2_SHUFFLED_CONTROL_TEST_LATENTS.npz
+
+# Internal development artifacts
+/outputs/release-prep/
+/reproducibility 2*/
+site-packages/
+*.log

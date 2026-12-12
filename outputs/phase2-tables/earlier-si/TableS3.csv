@@ -1,0 +1,8 @@
+Acceptance outcome,Operational definition,Counting basis
+Chemically valid output,Decoded graph accepted by chemistry sanitization,Attempt
+Motif-matched output,Chemically valid output containing the requested ring motif,Attempt
+Source-novel motif-matched output,Motif-matched output absent as an exact canonical SMILES from the original ZINC source,Attempt
+Property qualification,Lipinski rule-of-five limits and QED ≥ 0.25,Boolean
+Qualified output,Source-novel motif-matched output satisfying the property qualification,Attempt
+Distinct qualified molecule,Number of different canonical qualified molecules per method and requested condition,Method × target (primary matched metric)
+Globally distinct qualified molecule,Different qualified canonical molecules after deduplication across all requested conditions,Different secondary metric

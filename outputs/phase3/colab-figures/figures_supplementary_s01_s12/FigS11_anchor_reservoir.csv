@@ -1,0 +1,11 @@
+target,source_exact_disjoint,generic_scaffold_disjoint,selected_exact_anchors,selected_generic_anchors
+oxo_any_ring,55024,34896,1000,1000
+oxo_aromatic_five,6538,4833,1000,1000
+oxo_fused_aromatic,3089,2166,1000,1000
+oxo_saturated_five,9790,4962,1000,1000
+oxo_saturated_six,9775,6810,1000,1000
+oxo_dioxa_five,3444,2589,1000,1000
+thio_any_ring,4739,3405,1000,1000
+thio_aromatic_five,3283,2586,1000,1000
+thio_saturated_five,335,183,335,183
+thio_saturated_six,199,165,199,165

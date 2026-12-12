@@ -1,0 +1,7 @@
+Endpoint estimator,Mean standardized endpoint RMSE,Mean correction cosine,Mean projection recovered
+Optimization teacher (identity reference),0.00000,1.00000,1.00000
+Direct residual MLP,0.03090,0.94678,0.93602
+Residual CFM,0.05338,0.83427,0.61133
+Target-mean residual,0.07259,0.65108,0.44531
+Shuffled-teacher-label MLP,0.07418,0.63416,0.44513
+Unoptimized zero correction,0.09614,0.00000,0.00000

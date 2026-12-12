@@ -1,0 +1,74 @@
+{
+  "inputs": {
+    "reinvent": {
+      "path": "/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_REINVENT4_RESIDUAL_MLP_SCALING_V2/SCALING_ANALYSIS_FINAL/TABLES/MODULE25_FINAL_METHOD_BUDGET_SUMMARY.csv",
+      "sha256": "0b65ac9e1bfef7a9a3cbc41fbf138d4d7a8f3c09cf3940c8212c81cd4d66bfa5"
+    },
+    "a100": {
+      "path": "/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_MODULE29G_A100_SCALING_V1/seed_20261215/MODULE29G_SCALING_REPORT.json",
+      "sha256": "de4f132c234e3516c2226c2e89187916af8b135bc56725c8e66de123fb5a43a3"
+    },
+    "chemistry": {
+      "path": "/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/30B_CHEMICAL_QUALITY/QUALIFIED_MOLECULE_CHEMISTRY.csv.gz",
+      "sha256": "585bc1387f838a5f5e3540408b7df262ff13a4f5815feddada8f7ab57aa8a1c6"
+    },
+    "m27": {
+      "path": "/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_MODULE27_DECODER_AWARE_TRANSPORT_V1/run_20261208_092442/ALL_ATTEMPTS.csv.gz",
+      "sha256": "711f05e72c61a0a23291cf0efcbaad7f90eafbca024aa8dff2b7e0bfc42d223a"
+    },
+    "chem5": {
+      "path": "/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MULTIMOTIF_MODULE30_FINAL_VALIDATION_V1/30B_CHEMICAL_QUALITY/FIGURE5_CHEMISTRY_AUDIT.csv",
+      "sha256": "6b59e5cc152f4b395253d78f944cd38e16a6082030118bf85b48a9bb36f25287"
+    },
+    "old5": {
+      "path": "/Users/ddas/Library/CloudStorage/GoogleDrive-debojyotidas44@gmail.com/My Drive/gen_CADD_data/druglike_CVAE_WGAN_motifseeded_MANUSCRIPT_FINAL/MANUSCRIPT_FIGURES_SIMPLIFIED/Figure5_actual_molecular_structures.csv",
+      "sha256": "0b7941bc258b96bdba6e0f0f0a8ef146c63eefb0781a8785bbcedc92e2bc09ee"
+    }
+  },
+  "outputs": {
+    "Figure4_Final.pdf": "73006a9825a1693be8937f9905d9e633146efeaefe2f598a728c78bb350802d1",
+    "Figure4_Final.png": "e6a0a9efcef3f40f4e0399f8a9de06bef42db20dc2f5e444df3bb8869334a1f3",
+    "Figure4_Final.svg": "b5bb6a6310c597eb34bb21be4a55c9b89e1ac58af6cceb8d61de6f6ac3b00581",
+    "Figure4_Final.tiff": "e250cf11bc24f0cafa566bf93f912f847ce3cf8424240522a70ad173bdfdea3c",
+    "Figure4_chemical_source.csv.gz": "9d8d951f7aa4d48f94bcedb7543b3a050e3e8f0aef4ae79e2167265d345585a1",
+    "Figure4_common_budget_source.csv": "a4fcf2c3826e3cfd548154ea52bb822c5d542bfc1ab4a039413f1365a214985f",
+    "Figure4_scaling_source.csv": "e8f5fffa4864e1a0b9adda0c6f98f22e7cf61ef930348f914a6a2f5db06846b3",
+    "Figure5_Final.pdf": "b05451319ed9b9949c54a400b8812e03c7de60d58843fcd7e5d73ddbde52d1b9",
+    "Figure5_Final.png": "52a9fe72cc19d052c9191874ba0d5a34c4bebc2c28fcf5709bf4462e124194c2",
+    "Figure5_Final.svg": "a520eb5302bef506182ec3494482317ea24aed69d0e76c1d946e37c75a23c2e3",
+    "Figure5_Final.tiff": "5a4466aa8acc6ebcf0451355738e9bbb8a8fc47e0a323484b8699de4d61938be",
+    "Figure5_molecular_identities.json": "d77f3de16cb77df8e57bb4d74d09bc049eaca3a94c3415e44b7f26b69db990e3",
+    "Figure5_quantitative_source.csv": "9b6ed4161281cefc2b29507bdf1a91431e7fc1771d78cd4564cc3bce3a359855",
+    "Figure5_selected_molecules.csv": "1f16201bb2124446dac4f580668b7839721fe7d503fa9869053e1026742d6e44",
+    "Figure_captions.txt": "e5affda4b7d9577dc699afee9fc3b416be715c8f90b420d9b684d05c99e31bba"
+  },
+  "figure4": {
+    "number_of_panels": 6,
+    "common_budget": 2500,
+    "benchmark_protocols_pooled": false,
+    "unmeasured_budgets_extrapolated": false,
+    "productivity_timing": "Generation/readout only; separate final screening excluded.",
+    "CVAE_MLP_qualified": 6737,
+    "Graph_DiT_qualified": 6744,
+    "globally_distinct_qualified_identities": 12352,
+    "source_reference_size": 93814,
+    "fingerprint_radius": 2,
+    "fingerprint_bits": 2048,
+    "fingerprint_chirality": false
+  },
+  "figure5": {
+    "module27_anchor": 30082,
+    "eligible_origins": 35,
+    "distinct_molecular_products": 10,
+    "donor_novel": 3,
+    "selected_donor_matches": 5,
+    "secondary_qualified": 7,
+    "RDKit": "2026.09.3",
+    "coordinate_engine": "CoordGen preferred; native RDKit for bridged N-rich diazine.",
+    "molecular_graphs_modified": false,
+    "vector_molecular_rendering": true
+  },
+  "new_molecular_generation": false,
+  "model_retraining": false,
+  "simulated_data": false
+}

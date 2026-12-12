@@ -1,0 +1,7 @@
+method,source,mean_endpoint_rmse,median_endpoint_rmse,mean_correction_cosine,mean_teacher_projection_recovery
+Unoptimized bank jitter,fresh locked-test evaluation,0.0961421653628349,0.0969565585255622,0.0,0.0
+Target-mean correction,fresh locked-test evaluation,0.0725870132446289,0.0723795294761657,0.6510816812515259,0.4453088343143463
+Shuffled-label MLP,fresh locked-test evaluation,0.0741843059659004,0.0739034116268158,0.6341601014137268,0.4451271891593933
+Optimization teacher,reference endpoint,0.0,0.0,1.0,1.0
+Direct residual MLP,original locked-test evaluation,0.030900927260518,0.0310878306627273,0.9467799067497252,0.9360170364379884
+Residual CFM,original locked-test evaluation,0.053384892642498,0.0525237098336219,0.8342657685279846,0.6113321185112

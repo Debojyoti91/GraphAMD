@@ -1,0 +1,1 @@
+Paired ten-target contrasts under identical 5,000-attempt budgets. Intervals bootstrap related target conditions, which overlap chemically; they are not variation across independently retrained models.
