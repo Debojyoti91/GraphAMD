@@ -1,1 +1,0 @@
-Held-out native-latent evaluation of 50,000 teacher–MLP pairs. The archived endpoint-RMSE contract yields a 0.03090 mean. Boxplots omit visual fliers; the density panel uses a fixed 9,000-pair display sample. This is not dimensionality-reduced projection.

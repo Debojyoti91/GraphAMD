@@ -1,1 +1,0 @@
-The original source has overlapping motif definitions. The selected production CVAE was trained with one-hot target conditions; source-label cardinality does not imply training on mixed multi-hot requests.

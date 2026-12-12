@@ -1,7 +1,0 @@
-Method,Attempts,Validity (%),Requested motif (%),Distinct qualified,Distinct qualified yield (%),Within-request distinct scaffolds
-baseline_bank_std_jitter,50000,99.996,32.138,8719,17.438,4407
-target_mean_residual_control,50000,99.998,32.562,8909,17.818,4406
-within_target_shuffled_mlp,50000,99.998,32.58,8892,17.784,4440
-residual_cfm_student,50000,100.0,33.528,9089,18.178,4618
-optimized_bank_jitter_teacher,50000,99.998,33.628,9296,18.592,4754
-direct_residual_mlp,50000,99.994,33.802,9331,18.662,4758

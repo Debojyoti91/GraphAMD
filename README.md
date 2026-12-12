@@ -1,6 +1,6 @@
 # Amortized molecular generation
 
-Research software for **Structural controllability and molecular novelty in property-guided de novo generation of drug-like aza-heterocycles**.
+Train a motif- and property-guided molecular generator from your own CSV. The package also preserves the research implementation for **Structural controllability and molecular novelty in property-guided de novo generation of drug-like aza-heterocycles**.
 
 A shared conditional graph variational autoencoder (CVAE) represents molecules for ten overlapping aza-heterocycle requests. An offline ensemble of surrogate rankers guides bounded optimization of class-associated latent starts. A residual MLP learns the teacher’s endpoint corrections and applies them in a single forward pass. The same decoder converts either endpoint to atom and bond probabilities, and the selected ring-first reconstruction builds candidate molecules for chemical evaluation.
 
@@ -31,7 +31,28 @@ Use `.[training]` for PyTorch and the model interfaces, `.[visualization]` for p
 
 Historical chemistry uses a specific conda-forge RDKit 2026.09.3 build. The PyPI wheel for that version fails Murcko scaffold extraction on the tested Apple Silicon environments. [Environment compatibility and installation instructions](reproducibility/ENVIRONMENT_COMPATIBILITY.md).
 
-## Checkpoint-based generation
+## A. General-purpose training with your own data
+
+Install the training extra and run the included CPU example from a source checkout.
+
+```sh
+python -m pip install '.[training]'
+amortized-molgen run --config examples/general-purpose/config.json
+```
+
+The example writes to `examples/general-purpose/run/`. The workflow trains all models from the supplied CSV and runs without historical datasets, checkpoints, or a Zenodo download. The 30-molecule example is a functional smoke test. Point `dataset.csv` at your own data, then configure the ordered motifs, property objectives, graph vocabulary and model dimensions in JSON. Exact novelty is reported only against an explicit `qualification.reference_csv`.
+
+The Python entry point is `amortized_molgen.workflow`. Individual CLI stages are `preprocess`, `train-cvae`, `train-surrogates`, `optimize`, `train-student`, `generate` and `evaluate`. [Configuration, Python API and graph limitations](docs/workflow.md).
+
+## B. Historical manuscript reproduction with Zenodo artifacts
+
+The historical manuscript workflow uses the frozen model artifacts and experimental records staged for a separate Zenodo deposit. The DOI is pending. With an authorized copy of the staged files, preserve the archive directory layout and set `AMG_ARCHIVE_ROOT` to its root. The replay command reaggregates the recorded results, including the prototype-assisted FiLM common-origin analysis. [Deposit inventory and verification](docs/zenodo.md).
+
+```sh
+amortized-molgen reproduce "$AMG_ARCHIVE_ROOT" --analysis common_origin
+```
+
+### Historical checkpoint-based generation
 
 Set the variables below to authorized local copies of the frozen epoch-three CVAE, Module 21 student, target-normalization NPZ, starting-coordinate NPY and graph-eligible source CSV.
 
@@ -45,7 +66,7 @@ python examples/generate_from_starts.py \
 
 `STARTS_NPY` is a NumPy `(N, 128)` array of base coordinates. The example applies the historical student and reconstruction to the supplied starts. Use the recorded target-associated bank with the locked initialization settings for historical generation. It emits one qualification record per attempt, including invalid outputs. The scientific analyses deduplicate by canonical identity within each request.
 
-## Qualification and interpretation
+### Historical qualification and interpretation
 
 | Quantity | Operational meaning |
 | --- | --- |
@@ -70,6 +91,8 @@ python -m pytest tests/unit tests/integration
 ```
 
 Archive replay uses row-level records. Repeating training and generation requires the original inputs, compatible checkpoints and runtime. Archive-dependent regressions use `AMG_ARCHIVE_ROOT` and the flags documented in the guide. Research archives, datasets, checkpoints, manuscript files and publication artwork are separate from the software distribution. [Reproduction guide](reproducibility/REPRODUCTION_GUIDE.md) · [Known limitations](reproducibility/KNOWN_LIMITATIONS.md) · [Benchmark protocols](docs/benchmarks.md).
+
+`amortized-molgen reproduce ARCHIVE_ROOT` uses the historical replay path. The existing `audit` command and positional `preprocess SOURCE_CSV OUTPUT_ROOT` invocation remain available. [Historical artifact and Zenodo staging guide](docs/zenodo.md).
 
 ## Citation and license
 

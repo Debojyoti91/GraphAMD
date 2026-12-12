@@ -1,7 +1,0 @@
-Method,Attempts,Validity (%),Requested-motif hit (%),Distinct qualified molecules (n),Distinct qualified yield (%)
-Unoptimized anchor,"50,000",99.996,32.138,"8,719",17.438
-Optimized teacher,"50,000",99.998,33.628,"9,296",18.592
-Residual CFM,"50,000",100.000,33.528,"9,089",18.178
-Direct residual MLP,"50,000",99.994,33.802,"9,331",18.662
-Target-mean control,"50,000",99.998,32.562,"8,909",17.818
-Within-target shuffled MLP,"50,000",99.998,32.580,"8,892",17.784

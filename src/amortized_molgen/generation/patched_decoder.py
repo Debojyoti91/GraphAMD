@@ -58,10 +58,15 @@ class PatchedDecoderConfig:
     require_real_prob_beats_no_bond: bool = True
     max_bonds_considered_per_atom: int = 6
     relaxed_repair: bool = False
+    min_atoms: int = 3
+    standardization_policy: str = "cleanup_parent_uncharge"
+    extra_valence_limits: Optional[Mapping[str, float]] = None
 
 
-def _standardize_decoded(mol: Chem.Mol) -> Optional[Chem.Mol]:
-    standardized, reason, _ = standardize_mol(mol, "cleanup_parent_uncharge")
+def _standardize_decoded(
+    mol: Chem.Mol, policy: str = "cleanup_parent_uncharge"
+) -> Optional[Chem.Mol]:
+    standardized, reason, _ = standardize_mol(mol, policy)
     return standardized if reason == "ok" else None
 
 
@@ -285,10 +290,11 @@ def _build_atom_skeleton(
     atom_types: Sequence[str],
     pad_index: int,
     unknown_index: int,
+    min_atoms: int = 3,
 ):
     atom_idx = np.argmax(feature_probability, axis=-1)
     used = [i for i, value in enumerate(atom_idx) if int(value) != int(pad_index)]
-    if len(used) < 3:
+    if len(used) < min_atoms:
         return None, {}, {}, "too_few_atoms"
     rw = Chem.RWMol()
     old_to_new: Dict[int, int] = {}
@@ -304,7 +310,7 @@ def _build_atom_skeleton(
             old_symbols[int(old_idx)] = str(symbol)
         except Exception:
             continue
-    if len(old_to_new) < 3:
+    if len(old_to_new) < min_atoms:
         return None, {}, {}, "too_few_valid_atoms"
     return rw, old_to_new, old_symbols, "ok"
 
@@ -335,10 +341,13 @@ def _can_add_bond_prefilter(
         if int(aromatic_degree[ni]) >= 3 or int(aromatic_degree[nj]) >= 3:
             stats["reject_aromatic_degree_cap"] += 1
             return False, "aromatic_degree_cap"
-    if float(used_valence[ni]) + order > max_valence_for_symbol(first_symbol) + 1.0e-6:
+    extra_limits = config.extra_valence_limits or {}
+    first_limit = extra_limits.get(first_symbol, max_valence_for_symbol(first_symbol))
+    second_limit = extra_limits.get(second_symbol, max_valence_for_symbol(second_symbol))
+    if float(used_valence[ni]) + order > first_limit + 1.0e-6:
         stats["reject_valence"] += 1
         return False, "valence"
-    if float(used_valence[nj]) + order > max_valence_for_symbol(second_symbol) + 1.0e-6:
+    if float(used_valence[nj]) + order > second_limit + 1.0e-6:
         stats["reject_valence"] += 1
         return False, "valence"
     return True, "ok"
@@ -354,7 +363,9 @@ def _add_bond(rw: Chem.RWMol, ni: int, nj: int, channel: int) -> None:
             bond.SetIsAromatic(True)
 
 
-def _sanitize_largest_fragment(rw: Chem.RWMol) -> Tuple[Optional[Chem.Mol], str]:
+def _sanitize_largest_fragment(
+    rw: Chem.RWMol, min_atoms: int = 3, policy: str = "cleanup_parent_uncharge"
+) -> Tuple[Optional[Chem.Mol], str]:
     try:
         mol = rw.GetMol()
         error = rdmolops.SanitizeMol(mol, catchErrors=True)
@@ -375,17 +386,17 @@ def _sanitize_largest_fragment(rw: Chem.RWMol) -> Tuple[Optional[Chem.Mol], str]
                 reason += ":" + fallback_reason
                 return None, reason
             mol = fixed
-        mol = _standardize_decoded(mol)
+        mol = _standardize_decoded(mol, policy)
         if mol is None:
             return None, "standardize_failed"
         fragments = Chem.GetMolFrags(mol, asMols=True, sanitizeFrags=True)
         if not fragments:
             return None, "no_fragment"
         mol = max(fragments, key=lambda item: item.GetNumAtoms())
-        mol = _standardize_decoded(mol)
+        mol = _standardize_decoded(mol, policy)
         if mol is None:
             return None, "largest_fragment_standardize_failed"
-        if mol.GetNumAtoms() < 3:
+        if mol.GetNumAtoms() < min_atoms:
             return None, "too_small_after_fragment"
         return mol, "ok"
     except Exception as exc:
@@ -420,6 +431,7 @@ def decode_graph_probabilities(
         atom_types=atom_types,
         pad_index=pad_index,
         unknown_index=unknown_index,
+        min_atoms=config.min_atoms,
     )
     if rw is None:
         stats["skeleton_failed"] += 1
@@ -544,7 +556,9 @@ def decode_graph_probabilities(
             attempt(candidate, repair=True, relaxed=bool(config.relaxed_repair))
 
     stats["selected_bond_count"] = len(selected)
-    molecule, final_reason = _sanitize_largest_fragment(rw)
+    molecule, final_reason = _sanitize_largest_fragment(
+        rw, config.min_atoms, config.standardization_policy
+    )
     stats["sanitize_ok_final" if molecule is not None else "sanitize_failed_final"] += 1
     return molecule, final_reason, selected, stats
 

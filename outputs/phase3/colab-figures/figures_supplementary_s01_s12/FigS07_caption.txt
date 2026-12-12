@@ -1,1 +1,0 @@
-Panel a is network-only latent inference, panels b–c are online generation. Linear residuals refer only to four measured budgets; preprocessing, offline training and subsequent chemistry scoring are not included in the same timers.

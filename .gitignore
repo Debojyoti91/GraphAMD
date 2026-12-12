@@ -18,7 +18,13 @@ MANUSCRIPT_FIGURES_4_5_FINAL.zip
 STEP2_SHUFFLED_CONTROL_TEST_LATENTS.npz
 
 # Internal development artifacts
-/outputs/release-prep/
+/outputs/
 /reproducibility 2*/
+/examples/general-purpose/run/
+/molgen-run/
+*.pt
+*.pth
+*.npz
+*.npy
 site-packages/
 *.log
