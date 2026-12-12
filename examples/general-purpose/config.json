@@ -1,0 +1,71 @@
+{
+  "workdir": "run",
+  "seed": 42,
+  "device": "cpu",
+  "cpu_threads": 1,
+  "dataset": {
+    "csv": "molecules.csv",
+    "smiles_column": "smiles",
+    "split": "molecule",
+    "fractions": [0.6, 0.2, 0.2]
+  },
+  "graph": {
+    "max_atoms": 10,
+    "atom_types": ["PAD", "C", "N", "O", "S"]
+  },
+  "conditions": [
+    {"name": "carbon", "kind": "smarts", "value": "[#6]"},
+    {"name": "nitrogen_or_oxygen", "kind": "smarts", "value": "[#7,#8]"}
+  ],
+  "properties": [
+    {"name": "example_measurement", "column": "measurement"}
+  ],
+  "objectives": [
+    {"name": "qed", "goal": "maximize", "weight": 0.5},
+    {"name": "example_measurement", "goal": "range", "minimum": 0.25, "maximum": 0.45}
+  ],
+  "cvae": {
+    "latent_dim": 8,
+    "encoder_hidden": 32,
+    "decoder_hidden": 32,
+    "condition_embed_dim": 8,
+    "auxiliary_hidden": 16,
+    "batch_size": 8,
+    "epochs": 3,
+    "kl_warmup_epochs": 3
+  },
+  "surrogates": {
+    "ensemble_size": 2,
+    "hidden_dim": 24,
+    "condition_embed_dim": 8,
+    "layers": 2,
+    "batch_size": 8,
+    "epochs": 2,
+    "outcomes_per_condition": 12,
+    "validation_outcomes_per_condition": 6,
+    "test_outcomes_per_condition": 6
+  },
+  "teacher": {
+    "candidate_count": 5,
+    "gradient_steps": 2,
+    "pairs_per_condition": 12,
+    "validation_pairs_per_condition": 6,
+    "test_pairs_per_condition": 6
+  },
+  "student": {
+    "hidden_dim": 24,
+    "residual_blocks": 2,
+    "batch_size": 8,
+    "epochs": 3
+  },
+  "generation": {
+    "count": 5,
+    "requests": ["nitrogen_or_oxygen"],
+    "methods": ["base", "teacher", "student"],
+    "threshold": 0.2
+  },
+  "qualification": {
+    "reference_csv": "molecules.csv",
+    "require_novel": true
+  }
+}

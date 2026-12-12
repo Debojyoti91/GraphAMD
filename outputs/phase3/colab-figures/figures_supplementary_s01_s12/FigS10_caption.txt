@@ -1,1 +1,0 @@
-Held-out adapted-domain O/S evaluation on ZINC. Norm-matched random perturbations and chemically distinct categories are retained; the model was adapted, not transferred zero-shot.

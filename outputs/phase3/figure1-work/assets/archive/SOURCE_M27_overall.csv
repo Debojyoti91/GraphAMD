@@ -1,5 +1,0 @@
-method,raw_hit_pct,donor_novel_hit_pct,all_ten_pct,all_ten_distinct_pct,mean_distinct_successes
-A_frozen_CVAE,18.5,15.26,0,0.0,0.998
-B_residual_FiLM,31.92,21.54,0,0.0,2.948
-C_nearest_prototype,100.0,0.0,100,24.8,8.542
-D_prototype_residual_FiLM,90.3,4.4,37,7.0,7.724

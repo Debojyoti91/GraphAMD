@@ -1,7 +1,0 @@
-Priority and claim,Recorded verification,Critical interpretation limit
-1. Unified multi-motif control,One selected ten-condition CVAE checkpoint; same decoder and target-wise outputs across all nitrogen-heterocycle requests,No arbitrary multi-hot conjunction or recorded mixed full-decoder batch timing
-2. Point-wise teacher optimization,"Bounded optimized anchors 9,296 vs baseline 8,719 distinct qualified / 50,000","Surrogate-bounded local endpoints, not proven global optima"
-3. Amortized optimized latent points,"MLP 9,331 qualified-molecule; endpoint RMSE 0.03090; mean/shuffled controls 17.818% / 17.784%",Student advantage over teacher is small and nonsignificant
-4. Computational scalability,1.58M MLP-only corrections/s; 133.8–178.2 generated attempts/s; R²=0.99959,"Output-count finite-range timing, not condition-count scaling"
-5. REINVENT4 deployment trade-off,5.30× lower online time at 5k; 2.54× greater candidate/min in three seeds,REINVENT4 greater candidate yield per attempted evaluation
-6. Cross-heteroatom portability,Adapted ten oxygen/sulfur target workflow; original source-scaffold-disjoint ChEMBL37 test,Not zero-shot and not decisive versus norm-matched random controls

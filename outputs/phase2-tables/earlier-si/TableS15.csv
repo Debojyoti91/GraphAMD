@@ -1,8 +1,0 @@
-Study / method,Published or measured throughput,Hardware and molecule domain,Timing scope / direct comparability
-MoLeR (ICLR 2022) [9],34.2 molecules s−1,Tesla K80; GuacaMol drug-like sampling,Published unconditioned/scaffold-capable graph-model sample rate; not tested on our ten classes
-"CGVAE [9, Table 1]",1.4 molecules s−1,Tesla K80; MoLeR paper comparison,"Same publication/hardware as MoLeR, not our experiment"
-"JT-VAE [9, Table 1]",3.4 molecules s−1,Tesla K80; MoLeR paper comparison,Multi-threaded implementation used by MoLeR authors
-"HierVAE [9, Table 1]",12.3 molecules s−1,Tesla K80; MoLeR paper comparison,Published graph-generation sampling rate
-cG-SchNet (Nat. Commun. 2022) [24],9 ms per structure (~111 s−1),"NVIDIA A100, batches of 1,250; QM9 small 3D structures","Different size, geometry, and conditioning; not strict target-condition qualification criteria"
-Present CVAE–MLP generation/readout timing study,"166.6 attempts s−1 at 5,000 attempts",Original study runtime; ten separately executed nitrogen-heterocycle conditions,Frozen latent inference + graph generation/readout; separate chemical screening
-REINVENT4 in same generation/readout timing study protocol [17],"31.5 attempts s−1 at 5,000 attempts",Original study runtime; same ten nitrogen-heterocycle conditions,Directly matched online adaptation/oracle + sampling; no offline model-training cost

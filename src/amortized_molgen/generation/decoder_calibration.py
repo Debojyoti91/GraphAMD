@@ -145,6 +145,7 @@ def decode_graph_probabilities_with_budget(
         atom_types=atom_types,
         pad_index=pad_index,
         unknown_index=unknown_index,
+        min_atoms=config.min_atoms,
     )
     if rw is None:
         stats["skeleton_failed"] += 1
@@ -281,7 +282,9 @@ def decode_graph_probabilities_with_budget(
             attempt(candidate, repair=True, relaxed=bool(config.relaxed_repair))
 
     stats["selected_bond_count"] = len(selected)
-    molecule, final_reason = decoder._sanitize_largest_fragment(rw)
+    molecule, final_reason = decoder._sanitize_largest_fragment(
+        rw, config.min_atoms, config.standardization_policy
+    )
     stats["sanitize_ok_final" if molecule is not None else "sanitize_failed_final"] += 1
     return molecule, final_reason, selected, stats
 

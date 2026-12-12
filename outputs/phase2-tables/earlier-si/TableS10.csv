@@ -1,7 +1,0 @@
-Seed,Method,Validity (%),Target-condition distinct qualified molecules,Online time (s),distinct qualified molecules per online minute
-42,Direct MLP,99.984,"13,053",314.71,"2,488.61"
-42,REINVENT4,95.296,"25,854","1,550.28","1,000.62"
-43,Direct MLP,99.978,"13,085",318.27,"2,466.76"
-43,REINVENT4,95.398,"25,143","1,556.75",969.06
-44,Direct MLP,99.982,"13,169",318.47,"2,481.03"
-44,REINVENT4,95.482,"24,946","1,560.27",959.30

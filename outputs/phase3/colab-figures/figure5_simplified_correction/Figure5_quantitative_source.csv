@@ -1,5 +1,0 @@
-method,raw_hit_pct,donor_novel_hit_pct,absent_hit_pct,all_ten_anchors,ten_distinct_anchors
-A_frozen_CVAE,18.5,15.260000000000002,1.5220700152207,0,0
-B_residual_FiLM,31.919999999999998,21.54,22.488584474885844,0,0
-C_nearest_prototype,100.0,0.0,100.0,500,124
-D_prototype_residual_FiLM,90.3,4.3999999999999995,88.20395738203958,185,35

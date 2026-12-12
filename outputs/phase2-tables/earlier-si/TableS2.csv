@@ -1,5 +1,0 @@
-Conditioning design,Condition–molecule rows,Training representation,Use in reported model
-earlier nine-class single-condition design,"121,512",Nine-class compatibility single-class training design,Not selected
-ten-class single-condition design,"143,548",One active request among all ten classes,Selected
-ten-class multi-label design,"44,700",Full observed truth-vector conditions,"Prepared, not selected"
-combined single-condition and multi-label design,"170,319","All singleton rows plus 26,771 full multi-hot rows","Prepared, not selected"

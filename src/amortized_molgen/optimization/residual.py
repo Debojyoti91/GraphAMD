@@ -39,17 +39,22 @@ class MLPResidualBlock(nn.Module):
 class DirectConditionalResidualMLP(nn.Module):
     """Directly predicts the standardized optimized residual from base latent + target."""
 
-    def __init__(self, cfg: ResidualConfig) -> None:
+    def __init__(
+        self, cfg: ResidualConfig, *, latent_dim: int = LATENT_DIM,
+        n_targets: int = len(MOTIF_NAMES),
+    ) -> None:
         super().__init__()
+        if latent_dim < 1 or n_targets < 1:
+            raise ValueError("Residual latent dimension and condition count must be positive")
         self.config = {
-            "latent_dim": LATENT_DIM,
-            "n_targets": len(MOTIF_NAMES),
+            "latent_dim": latent_dim,
+            "n_targets": n_targets,
             "hidden_dim": cfg.hidden_dim,
             "residual_blocks": cfg.residual_blocks,
             "dropout": cfg.dropout,
         }
         self.input = nn.Sequential(
-            nn.Linear(LATENT_DIM + len(MOTIF_NAMES), cfg.hidden_dim),
+            nn.Linear(latent_dim + n_targets, cfg.hidden_dim),
             nn.SiLU(),
             nn.LayerNorm(cfg.hidden_dim),
         )
@@ -59,12 +64,12 @@ class DirectConditionalResidualMLP(nn.Module):
                 for _ in range(cfg.residual_blocks)
             ]
         )
-        self.output = nn.Linear(cfg.hidden_dim, LATENT_DIM)
+        self.output = nn.Linear(cfg.hidden_dim, latent_dim)
 
     def forward(
         self, z_base_standardized: torch.Tensor, target_idx: torch.Tensor
     ) -> torch.Tensor:
-        target_one_hot = F.one_hot(target_idx.long(), num_classes=len(MOTIF_NAMES)).to(
+        target_one_hot = F.one_hot(target_idx.long(), num_classes=self.config["n_targets"]).to(
             dtype=z_base_standardized.dtype
         )
         hidden = self.input(torch.cat([z_base_standardized, target_one_hot], dim=1))
@@ -134,15 +139,16 @@ class ResidualConditionalFlow(nn.Module):
 
 
 def compute_target_normalization(
-    train_pairs: Mapping[str, np.ndarray], minimum_scale: float
+    train_pairs: Mapping[str, np.ndarray], minimum_scale: float, *,
+    target_names=MOTIF_NAMES, latent_dim: int = LATENT_DIM,
 ) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:
     z_base = np.asarray(train_pairs["z_base"], dtype=np.float32)
     z_opt = np.asarray(train_pairs["z_optimized"], dtype=np.float32)
     target = np.asarray(train_pairs["target_idx"], dtype=np.int64)
-    means = np.zeros((len(MOTIF_NAMES), LATENT_DIM), dtype=np.float32)
+    means = np.zeros((len(target_names), latent_dim), dtype=np.float32)
     scales = np.zeros_like(means)
     mean_residual_std = np.zeros_like(means)
-    for target_index, target_name in enumerate(MOTIF_NAMES):
+    for target_index, target_name in enumerate(target_names):
         mask = target == target_index
         rows = z_base[mask]
         if len(rows) < 2:
@@ -205,6 +211,8 @@ def latent_recovery_metrics(
     pairs: Mapping[str, np.ndarray],
     z_prediction: np.ndarray,
     scales: np.ndarray,
+    *,
+    target_names=None,
 ) -> dict[str, Any]:
     z_base = np.asarray(pairs["z_base"], dtype=np.float32)
     z_teacher = np.asarray(pairs["z_optimized"], dtype=np.float32)
@@ -222,8 +230,12 @@ def latent_recovery_metrics(
         np.sum(teacher_delta**2, axis=1), 1.0e-12
     )
     per_target: dict[str, Any] = {}
-    for target_index, target_name in enumerate(MOTIF_NAMES):
+    names = MOTIF_NAMES if target_names is None else target_names
+    for target_index, target_name in enumerate(names):
         mask = target == target_index
+        if target_names is not None and not mask.any():
+            per_target[target_name] = {"n": 0}
+            continue
         per_target[target_name] = {
             "n": int(mask.sum()),
             "mean_endpoint_rmse": float(endpoint_rmse[mask].mean()),

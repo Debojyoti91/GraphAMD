@@ -1,1 +1,0 @@
-Two actual unique strict Tier-3 molecules per requested motif, selected from the locked MLP attempt record using a fixed QED-centered, fingerprint-diversity display rule. Examples are illustrative, not randomly sampled. The supplied condition is one-hot per generated molecule.

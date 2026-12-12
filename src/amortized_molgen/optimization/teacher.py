@@ -108,33 +108,41 @@ class ResidualBlock(nn.Module):
 
 
 class ConditionalLatentRanker(nn.Module):
-    def __init__(self) -> None:
+    def __init__(
+        self, *, cfg: Module14Config | None = None, latent_dim: int = LATENT_DIM,
+        n_targets: int = len(MOTIF_NAMES), property_dim: int = 0,
+    ) -> None:
         super().__init__()
+        cfg = CFG if cfg is None else cfg
         self.condition_embedding = nn.Embedding(
-            len(MOTIF_NAMES), CFG.ranker_condition_dim
+            n_targets, cfg.ranker_condition_dim
         )
         modules: List[nn.Module] = [
-            nn.Linear(LATENT_DIM + CFG.ranker_condition_dim, CFG.ranker_hidden_dim),
+            nn.Linear(latent_dim + cfg.ranker_condition_dim, cfg.ranker_hidden_dim),
             nn.SiLU(),
         ]
-        for _ in range(max(1, CFG.ranker_layers)):
-            modules.append(ResidualBlock(CFG.ranker_hidden_dim, CFG.ranker_dropout))
-        modules.append(nn.LayerNorm(CFG.ranker_hidden_dim))
+        for _ in range(max(1, cfg.ranker_layers)):
+            modules.append(ResidualBlock(cfg.ranker_hidden_dim, cfg.ranker_dropout))
+        modules.append(nn.LayerNorm(cfg.ranker_hidden_dim))
         self.trunk = nn.Sequential(*modules)
         self.classification_head = nn.Linear(
-            CFG.ranker_hidden_dim, len(CLASSIFICATION_HEADS)
+            cfg.ranker_hidden_dim, len(CLASSIFICATION_HEADS)
         )
-        self.qed_head = nn.Linear(CFG.ranker_hidden_dim, 1)
+        self.qed_head = nn.Linear(cfg.ranker_hidden_dim, 1)
+        self.property_head = nn.Linear(cfg.ranker_hidden_dim, property_dim) if property_dim else None
 
     def forward(
         self, normalized_z: torch.Tensor, target_idx: torch.Tensor
     ) -> Dict[str, torch.Tensor]:
         condition = self.condition_embedding(target_idx.long())
         hidden = self.trunk(torch.cat([normalized_z, condition], dim=-1))
-        return {
+        outputs = {
             "classification_logits": self.classification_head(hidden),
             "qed": torch.sigmoid(self.qed_head(hidden)).squeeze(-1),
         }
+        if self.property_head is not None:
+            outputs["properties"] = self.property_head(hidden)
+        return outputs
 
 
 def make_ranker_dataset(
@@ -163,17 +171,31 @@ def ranker_loss(
     y_qed: torch.Tensor,
     y_valid: torch.Tensor,
     positive_weight: torch.Tensor,
+    *,
+    class_mask: torch.Tensor | None = None,
+    property_truth: torch.Tensor | None = None,
+    property_mask: torch.Tensor | None = None,
 ) -> torch.Tensor:
-    classification_loss = F.binary_cross_entropy_with_logits(
-        outputs["classification_logits"], y_class, pos_weight=positive_weight
-    )
+    if class_mask is None:
+        classification_loss = F.binary_cross_entropy_with_logits(
+            outputs["classification_logits"], y_class, pos_weight=positive_weight
+        )
+    else:
+        classification_loss = F.binary_cross_entropy_with_logits(
+            outputs["classification_logits"], y_class, pos_weight=positive_weight, reduction="none"
+        )
+        classification_loss = (classification_loss * class_mask).sum() / class_mask.sum().clamp_min(1)
     mask = y_valid > 0.5
     qed_loss = (
         F.smooth_l1_loss(outputs["qed"][mask], y_qed[mask])
         if mask.any()
         else outputs["qed"].sum() * 0.0
     )
-    return classification_loss + 0.5 * qed_loss
+    result = classification_loss + 0.5 * qed_loss
+    if property_truth is not None and property_mask is not None:
+        property_loss = F.smooth_l1_loss(outputs["properties"], property_truth, reduction="none")
+        result = result + 0.5 * (property_loss * property_mask).sum() / property_mask.sum().clamp_min(1)
+    return result
 
 
 def ensemble_predictions(
@@ -181,19 +203,25 @@ def ensemble_predictions(
     normalized_z: torch.Tensor,
     target_idx: torch.Tensor,
 ) -> Dict[str, torch.Tensor]:
-    probability_stack, qed_stack = [], []
+    probability_stack, qed_stack, property_stack = [], [], []
     for model in models:
         outputs = model(normalized_z, target_idx)
         probability_stack.append(torch.sigmoid(outputs["classification_logits"]))
         qed_stack.append(outputs["qed"])
+        if "properties" in outputs:
+            property_stack.append(outputs["properties"])
     probabilities = torch.stack(probability_stack, dim=0)
     qeds = torch.stack(qed_stack, dim=0)
-    return {
+    result = {
         "prob_mean": probabilities.mean(0),
         "prob_std": probabilities.std(0, unbiased=False),
         "qed_mean": qeds.mean(0),
         "qed_std": qeds.std(0, unbiased=False),
     }
+    if property_stack:
+        properties = torch.stack(property_stack, dim=0)
+        result.update(property_mean=properties.mean(0), property_std=properties.std(0, unbiased=False))
+    return result
 
 
 def utility(
@@ -230,6 +258,8 @@ def predicted_utility_numpy(
     means,
     stds,
     device: torch.device,
+    *,
+    score_fn=utility,
 ) -> np.ndarray:
     target_indices = np.full(len(z), target_index, dtype=np.int64)
     normalized = normalize_latents(z, target_indices, means, stds)
@@ -242,7 +272,7 @@ def predicted_utility_numpy(
             torch.from_numpy(normalized).to(device),
             torch.from_numpy(target_indices).long().to(device),
         )
-        values = utility(prediction, torch.from_numpy(correction).to(device))
+        values = score_fn(prediction, torch.from_numpy(correction).to(device))
     return values.cpu().numpy().astype(np.float32)
 
 
@@ -255,8 +285,12 @@ def refine_selected_latents(
     means,
     stds,
     device: torch.device,
+    *,
+    cfg: Module14Config | None = None,
+    score_fn=utility,
 ) -> np.ndarray:
-    if not CFG.gradient_refine or CFG.gradient_steps <= 0:
+    cfg = CFG if cfg is None else cfg
+    if not cfg.gradient_refine or cfg.gradient_steps <= 0:
         return selected.astype(np.float32)
     base = torch.from_numpy(baseline.astype(np.float32)).to(device)
     bank_std_t = torch.from_numpy(bank_std.astype(np.float32)).to(device)[None, :]
@@ -271,28 +305,28 @@ def refine_selected_latents(
         ((selected - baseline) / bank_std[None, :]).astype(np.float32)
     ).to(device)
     delta.requires_grad_(True)
-    for _ in range(CFG.gradient_steps):
+    for _ in range(cfg.gradient_steps):
         z = base + delta * bank_std_t
         normalized = (z - mean_t) / std_t
         correction_rms = torch.sqrt(torch.mean(delta.square(), dim=1) + 1.0e-12)
         prediction = ensemble_predictions(models, normalized, target_t)
-        score = utility(prediction, correction_rms)
+        score = score_fn(prediction, correction_rms)
         gradient = torch.autograd.grad(score.sum(), delta, create_graph=False)[0]
         gradient_rms = torch.sqrt(
             torch.mean(gradient.square(), dim=1, keepdim=True) + 1.0e-12
         )
         with torch.no_grad():
-            delta.add_(CFG.gradient_step_size * gradient / gradient_rms)
+            delta.add_(cfg.gradient_step_size * gradient / gradient_rms)
             rms = torch.sqrt(torch.mean(delta.square(), dim=1, keepdim=True) + 1.0e-12)
-            factor = torch.clamp(CFG.max_correction_rms / rms, max=1.0)
+            factor = torch.clamp(cfg.max_correction_rms / rms, max=1.0)
             delta.mul_(factor)
         delta.requires_grad_(True)
     refined = (base + delta.detach() * bank_std_t).cpu().numpy().astype(np.float32)
     original_score = predicted_utility_numpy(
-        selected, baseline, target_index, bank_std, models, means, stds, device
+        selected, baseline, target_index, bank_std, models, means, stds, device, score_fn=score_fn
     )
     refined_score = predicted_utility_numpy(
-        refined, baseline, target_index, bank_std, models, means, stds, device
+        refined, baseline, target_index, bank_std, models, means, stds, device, score_fn=score_fn
     )
     use_refined = refined_score > original_score
     output = selected.copy()
@@ -309,25 +343,29 @@ def optimize_latents(
     stds: np.ndarray,
     seed: int,
     device: torch.device,
+    *,
+    cfg: Module14Config | None = None,
+    score_fn=utility,
 ) -> Tuple[np.ndarray, Dict[str, np.ndarray]]:
+    cfg = CFG if cfg is None else cfg
     baseline = np.asarray(baseline, dtype=np.float32)
     n, latent_dim = baseline.shape
     rng = np.random.RandomState(seed)
-    candidates = np.repeat(baseline[:, None, :], CFG.candidate_count, axis=1)
-    for candidate_index in range(1, CFG.candidate_count):
-        scale = CFG.candidate_local_scales[
-            (candidate_index - 1) % len(CFG.candidate_local_scales)
+    candidates = np.repeat(baseline[:, None, :], cfg.candidate_count, axis=1)
+    for candidate_index in range(1, cfg.candidate_count):
+        scale = cfg.candidate_local_scales[
+            (candidate_index - 1) % len(cfg.candidate_local_scales)
         ]
         epsilon = rng.normal(size=(n, latent_dim)).astype(np.float32)
         candidates[:, candidate_index, :] += float(scale) * epsilon * bank_std[None, :]
     delta_std = (candidates - baseline[:, None, :]) / bank_std[None, None, :]
     rms = np.sqrt(np.mean(delta_std**2, axis=-1) + 1.0e-12)
-    factor = np.minimum(1.0, CFG.max_correction_rms / np.maximum(rms, 1.0e-12))
+    factor = np.minimum(1.0, cfg.max_correction_rms / np.maximum(rms, 1.0e-12))
     candidates = (
         baseline[:, None, :] + delta_std * factor[:, :, None] * bank_std[None, None, :]
     )
     flattened = candidates.reshape(-1, latent_dim)
-    repeated_baseline = np.repeat(baseline, CFG.candidate_count, axis=0)
+    repeated_baseline = np.repeat(baseline, cfg.candidate_count, axis=0)
     scores = predicted_utility_numpy(
         flattened,
         repeated_baseline,
@@ -337,17 +375,18 @@ def optimize_latents(
         means,
         stds,
         device,
-    ).reshape(n, CFG.candidate_count)
+        score_fn=score_fn,
+    ).reshape(n, cfg.candidate_count)
     best_index = scores.argmax(axis=1)
     selected = candidates[np.arange(n), best_index].astype(np.float32)
     selected = refine_selected_latents(
-        selected, baseline, target_index, bank_std, models, means, stds, device
+        selected, baseline, target_index, bank_std, models, means, stds, device, cfg=cfg, score_fn=score_fn
     )
     base_utility = predicted_utility_numpy(
-        baseline, baseline, target_index, bank_std, models, means, stds, device
+        baseline, baseline, target_index, bank_std, models, means, stds, device, score_fn=score_fn
     )
     optimized_utility = predicted_utility_numpy(
-        selected, baseline, target_index, bank_std, models, means, stds, device
+        selected, baseline, target_index, bank_std, models, means, stds, device, score_fn=score_fn
     )
     correction_rms = np.sqrt(
         np.mean(((selected - baseline) / bank_std[None, :]) ** 2, axis=1)

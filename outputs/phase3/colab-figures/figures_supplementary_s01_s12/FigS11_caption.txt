@@ -1,1 +1,0 @@
-ChEMBL37 generic-scaffold-disjoint test. MLP improvements over baseline (+0.210 pp, p=0.127) and norm-matched random (+0.069 pp, p=0.584) are exploratory and statistically inconclusive. Rare sulfur categories reuse a limited anchor reservoir. Panel a uses a logarithmic ordinate to display all ten class yields.

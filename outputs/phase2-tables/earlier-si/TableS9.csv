@@ -1,5 +1,0 @@
-Budget,"MLP distinct qualified molecules per 1,000 attempts","REINVENT4 distinct qualified molecules per 1,000 attempts",MLP target-condition distinct qualified molecules per generation-second*
-"1,000",292.80,249.80,39.49
-"2,500",278.88,363.28,44.10
-"5,000",264.24,513.74,44.61
-"10,000",235.71,673.92,42.69

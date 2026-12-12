@@ -1,7 +1,0 @@
-Claim,Numerical evidence,Comparison type,Allowed interpretation
-Single-pass latent efficiency,"1,578,862 MLP versus 83,983 CFM corrections s−1 (50k profile)",Matched internal latent-only,18.80-fold latent-operator speedup; not molecules per second
-Finite-range graph-generation scaling,R² = 0.99959; 1k–10k attempts; 133.8–178.2 attempts s−1,Same CVAE–MLP protocol,Near-linear output-count scaling with fixed overhead; not distinct-motif scaling
-Online REINVENT4 speed,30.03 vs 158.99 s at 5k per condition; mean paired 5.30×,"Matched online protocol, one generation seed",Lower generation time under the tested adaptation/oracle budget
-Three-seed productive comparison,"2,478.77 vs 976.28 target-condition distinct qualified molecules min−1",Same study; stochastic seeds 42–44,2.54× higher qualified outputs per online minute; not model-training-seed replication
-Sample-normalized quality trade-off,"264.24 vs 513.74 unique target-specific qualified molecules per 1,000 at 5k",Matched online protocol,REINVENT4 retains higher acceptance/yield per evaluated molecule
-Published generator context,MoLeR 34.2 s−1 K80; cG-SchNet ~111 s−1 A100,Unmatched published sources,Architectural and computational context only; no numerical superiority claim
