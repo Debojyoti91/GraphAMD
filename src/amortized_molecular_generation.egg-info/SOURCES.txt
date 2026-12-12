@@ -1,7 +1,5 @@
 CHANGELOG.md
-CITATION.cff
 CONTRIBUTING.md
-LICENSE.PROPOSED.md
 MANIFEST.in
 README.md
 environment.yml
@@ -9,6 +7,10 @@ pyproject.toml
 configs/historical.json
 docs/benchmarks.md
 examples/generate_from_starts.py
+scripts/probe_rdkit_murcko.py
+scripts/replay_original_figures.py
+scripts/reproduce_figures.sh
+scripts/verify_artifacts.py
 src/amortized_molecular_generation.egg-info/PKG-INFO
 src/amortized_molecular_generation.egg-info/SOURCES.txt
 src/amortized_molecular_generation.egg-info/dependency_links.txt

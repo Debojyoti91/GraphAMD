@@ -4,7 +4,6 @@ Version: 0.1.0
 Summary: Research software for property-guided aza-heterocycle generation and archival analyses
 Requires-Python: >=3.10
 Description-Content-Type: text/markdown
-License-File: LICENSE.PROPOSED.md
 Requires-Dist: numpy>=1.24
 Requires-Dist: pandas>=2
 Requires-Dist: rdkit>=2025.3.1
@@ -27,7 +26,6 @@ Requires-Dist: build>=1; extra == "development"
 Requires-Dist: twine>=5; extra == "development"
 Requires-Dist: torch>=2.2; extra == "development"
 Requires-Dist: scikit-learn>=1.3; extra == "development"
-Dynamic: license-file
 
 # Amortized molecular generation
 
@@ -35,14 +33,15 @@ Research software for **Structural controllability and molecular novelty in prop
 
 A shared conditional graph variational autoencoder (CVAE) represents molecules for ten overlapping aza-heterocycle requests. An offline ensemble of surrogate rankers guides bounded optimization of class-associated latent starts. A residual MLP learns the teacher’s endpoint corrections and applies them in a single forward pass. The same decoder converts either endpoint to atom and bond probabilities, and the selected ring-first reconstruction builds candidate molecules for chemical evaluation.
 
-The latest Figure 1 shows the archived molecular graphs, encoded request, offline teacher search, student fit, and online qualification. The teacher landscape illustrates the optimization procedure. Its surface and trajectory are schematic. The separate prototype-assisted pathway in Figure 1 and Figure 5 tests whether a common origin can serve ten different single-class requests. Its result uses donor lookup and a FiLM-adapted decoder.
+## Install
 
-## Install and try the chemistry interface
+Run these commands from the repository root with Python 3.10 or later. The verified Apple Silicon profile uses Python 3.11 and the PyPI `rdkit==2025.9.6` wheel. On Apple Silicon, include `'rdkit==2025.9.6'` in the install command below.
 
 ```sh
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install -e .
+python -m pip install .
+amortized-molgen --help
 ```
 
 ```python
@@ -57,16 +56,16 @@ labels = motif_labels_from_summary(motif_summary_from_mol(molecule))
 print([motif for motif, present in labels.items() if present])
 ```
 
-Use `.[training]` for PyTorch and the original model interfaces, `.[visualization]` for plotting, `.[benchmarks]` for the Graph DiT dependency, and `.[development]` for the test and build stack. Normal installation uses no research archive or model weights.
+Use `.[training]` for PyTorch and the model interfaces, `.[visualization]` for plotting, `.[benchmarks]` for the Graph DiT dependency, and `.[development]` for tests and packaging. Install with `-e` if you are editing the package. You can install the package and run the example above without the research archive or model weights.
 
-On macOS arm64 with Python 3.11, use `python -m pip install 'rdkit==2025.9.6' -e .` for ordinary use. Use the recorded conda-forge RDKit 2026.09.3 build for historical chemistry. The PyPI 2026.9.3 wheel fails Murcko scaffold extraction on the tested macOS builds. [Environment compatibility and installation instructions](reproducibility/ENVIRONMENT_COMPATIBILITY.md).
+Historical chemistry uses a specific conda-forge RDKit 2026.09.3 build. The PyPI wheel for that version fails Murcko scaffold extraction on the tested Apple Silicon environments. [Environment compatibility and installation instructions](reproducibility/ENVIRONMENT_COMPATIBILITY.md).
 
 ## Checkpoint-based generation
 
-With authorized copies of the frozen epoch-three CVAE, Module 21 student, target normalization and graph-eligible source CSV, run:
+Set the variables below to authorized local copies of the frozen epoch-three CVAE, Module 21 student, target-normalization NPZ, starting-coordinate NPY and graph-eligible source CSV.
 
 ```sh
-python -m pip install -e ".[training]"
+python -m pip install '.[training]'
 python examples/generate_from_starts.py \
   --cvae "$CVAE_CHECKPOINT" --student "$MLP_CHECKPOINT" \
   --normalization "$TARGET_NORMALIZATION" --starts "$STARTS_NPY" \
@@ -92,17 +91,15 @@ The historical model uses a non-isomeric graph identity. A later restandardizati
 
 ## Reproduce and test
 
-Mode A reads an authorized local archive and reaggregates row-level outcomes. Mode B uses the original compatible models, input data and runtime. See the [reproduction guide](reproducibility/REPRODUCTION_GUIDE.md) for both modes, checkpoint checksums, archive layouts, figure and table commands, and runtime boundaries.
+From the repository root, install the test dependencies and run the CPU suite. On Apple Silicon, include the same RDKit pin when installing extras for ordinary use.
 
 ```sh
-amortized-molgen audit "$AMG_ARCHIVE_ROOT" --output outputs/scientific-results.json
-python -m pip install -e ".[development,visualization]"
-python -m pytest tests/unit tests/integration -v
-python -m pytest tests/regression -v
+python -m pip install -e '.[development,visualization]'
+python -m pytest tests/unit tests/integration
 ```
 
-The regression suite uses the archive when `AMG_ARCHIVE_ROOT` is set. The Graph DiT A100 comparison, REINVENT4 equal-total scaling, and REINVENT4 three-seed online comparison use separate protocols. Their budgets and timing scopes are documented in the [benchmark notes](docs/benchmarks.md).
+Archive replay uses row-level records. Repeating training and generation requires the original inputs, compatible checkpoints and runtime. Archive-dependent regressions use `AMG_ARCHIVE_ROOT` and the flags documented in the guide. Research archives, datasets, checkpoints, manuscript files and publication artwork are separate from the software distribution. [Reproduction guide](reproducibility/REPRODUCTION_GUIDE.md) · [Known limitations](reproducibility/KNOWN_LIMITATIONS.md) · [Benchmark protocols](docs/benchmarks.md).
 
-The [release checklist](reproducibility/RELEASE_CHECKLIST.md) records the remaining archival and approval requirements. The [test report](reproducibility/TEST_REPORT.md) and [regression results](reproducibility/SCIENTIFIC_REGRESSION_REPORT.json) report the local verification. See [CITATION.cff](CITATION.cff) for draft software citation metadata and [software citations](reproducibility/SOFTWARE_CITATIONS.md) for dependencies and methods.
+## Citation and license
 
-Research archives, draft manuscripts, checkpoint weights, and rendered publication assets are accessed locally from authorized copies. A public software license and data release require author approval.
+The dependency and method references are listed in [Software citations](reproducibility/SOFTWARE_CITATIONS.md) and [Manuscript citation additions](reproducibility/MISSING_MANUSCRIPT_CITATIONS.md). The project citation and license are pending owner approval. [Release checklist](reproducibility/RELEASE_CHECKLIST.md).
